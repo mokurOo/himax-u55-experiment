@@ -1,0 +1,18 @@
+/home/mokuroo/documents/himax_test/.himax-deps/mlek-22.02/resources_downloaded/env/lib/python3.10/site-packages/ethosu/vela/_version.py:16: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  import pkg_resources
+Traceback (most recent call last):
+  File "/home/mokuroo/documents/himax_test/.himax-deps/mlek-22.02/resources_downloaded/env/bin/vela", line 6, in <module>
+    sys.exit(main())
+  File "/home/mokuroo/documents/himax_test/.himax-deps/mlek-22.02/resources_downloaded/env/lib/python3.10/site-packages/ethosu/vela/vela.py", line 603, in main
+    nng = process(
+  File "/home/mokuroo/documents/himax_test/.himax-deps/mlek-22.02/resources_downloaded/env/lib/python3.10/site-packages/ethosu/vela/vela.py", line 80, in process
+    compiler_driver.compiler_driver(nng, arch, compiler_options, scheduler_options, network_type, output_basename)
+  File "/home/mokuroo/documents/himax_test/.himax-deps/mlek-22.02/resources_downloaded/env/lib/python3.10/site-packages/ethosu/vela/compiler_driver.py", line 192, in compiler_driver
+    scheduler.schedule_passes(nng, arch, options, scheduler_options)
+  File "/home/mokuroo/documents/himax_test/.himax-deps/mlek-22.02/resources_downloaded/env/lib/python3.10/site-packages/ethosu/vela/scheduler.py", line 1643, in schedule_passes
+    opt_max_schedule = scheduler.propose_schedule_buffering(max_schedule_template, 1 << 32)
+  File "/home/mokuroo/documents/himax_test/.himax-deps/mlek-22.02/resources_downloaded/env/lib/python3.10/site-packages/ethosu/vela/scheduler.py", line 644, in propose_schedule_buffering
+    self.propose_operator_buffering(sched_op, prev_op, buffered_schedule, ref_schedule, staging_limit_bytes)
+  File "/home/mokuroo/documents/himax_test/.himax-deps/mlek-22.02/resources_downloaded/env/lib/python3.10/site-packages/ethosu/vela/scheduler.py", line 667, in propose_operator_buffering
+    cost.slack_buffering_memory = staging_limit_bytes - ref_memory_usage
+OverflowError: Python integer 4294967296 out of bounds for int32

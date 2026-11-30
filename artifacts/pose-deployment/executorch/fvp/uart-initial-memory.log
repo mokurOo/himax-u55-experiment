@@ -1,0 +1,60 @@
+INFO - WARN - MPS3_SCC->CFG_ACLK reads 0. Assuming default clock of 32000000
+Processor internal clock: 32000000Hz
+INFO - V2M-MPS3 revision A
+
+INFO - Application Note AN228, Revision C
+INFO - MPS3 build 3
+INFO - MPS3 core clock has been set to: 32000000Hz
+INFO - CPU ID: 0x411fd220
+INFO - CPU: Cortex-M55 r1p0
+
+INFO - Enabling I-cache.
+INFO - Enabling D-cache.
+INFO - TA_SRAM readback: MAXR=8 MAXW=8 MAXRW=0 RLATENCY=32 WLATENCY=32 PULSE_ON=3999 PULSE_OFF=1 BWCAP=4000 MODE=1
+INFO - Configured TA_SRAM	@0x58103000
+INFO - TA_EXT readback: MAXR=2 MAXW=0 MAXRW=0 RLATENCY=64 WLATENCY=0 PULSE_ON=320 PULSE_OFF=80 BWCAP=50 MODE=1
+INFO - Configured TA_EXT	@0x58103200
+INFO - Initialising Ethos-U device@0x58102000
+INFO - Using Sram_Only/Shared_Sram memory mode
+INFO - Ethos-U device initialised
+INFO - Ethos-U version info:
+INFO - 	Arch:       v1.1.0
+INFO - 	Driver:     v2.0.0
+INFO - 	MACs/cc:    64
+INFO - 	Cmd stream: v0
+INFO - Target system design: Arm Corstone-300 - AN552
+INFO - Device MPS3 GLCD configured
+INFO - Resolution:    320 x 240
+INFO - Colour format: RGB565
+INFO - ARM ML Embedded Evaluation Kit
+INFO - Version 26.09.0 Build date: Nov 20 2026 @ 16:18:57
+INFO - Compiler: GNU-13.3.1
+INFO - Copyright 2021-2026 Arm Limited and/or its affiliates <open-source-office@arm.com>
+
+INFO - Initialising ExecuTorch runtime
+INFO - Model PTE file loaded. Size: 3178560 bytes.
+INFO - Model buffer loaded, has 1 methods
+INFO - Method found "forward"
+INFO - Setting up method allocator pool. Base: 0x31000000, size: 1310720 bytes.
+INFO - Setting up planned buffer 0, size 752640.
+INFO - Total planned memory allocated: 752640 bytes
+INFO - Setting up temporary allocator pool. Base: 0x31140000, size: 786432 bytes.
+I [ExecuTorch: EthosUBackend.cpp:114 init()] data:0x901e21d0
+I [ExecuTorch: EthosUBackend.cpp:114 init()] data:0x901bf1a0
+I [ExecuTorch: EthosUBackend.cpp:114 init()] data:0x90000070
+INFO - Method memory allocated: 2248 bytes
+INFO - Method forward loaded.
+INFO - Preparing inputs...
+E [ExecuTorch: memory_allocator.h:105 allocate()] Memory allocation failed: 602112B requested (adjusted for alignment), 555828B available
+F [ExecuTorch: EtModel.cc:558 PrepareInputTensors()] In function PrepareInputTensors(), assert failed (dataPtr != nullptr): Could not allocate memory for input buffers.
+
+Exception caught by function HardFault_Handler
+CTRL    : 0x0000000c
+IPSR    : 0x00000003
+APSR    : 0x20000000
+xPSR    : 0x20000003
+PSP     : 0x20080000
+MSP     : 0x2007fa60
+PRIMASK : 0x00000000
+BASEPRI : 0x00000000
+FAULTMSK: 0x00000000

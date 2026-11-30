@@ -1,0 +1,5 @@
+Compiling quantized PT2: /home/mokuroo/documents/python/pt2pte_toolchain/artifacts/yolo_hand_pose_1024_split/intermediate/yolo_hand_pose_dedicated_128k_MPS4_pt2e.pt2
+Performance log: /home/mokuroo/documents/himax_test/artifacts/pose-deployment/executorch/fvp/int8-control/hand_pose_int8_control_u55-64_My_Mem_M_128KiB_77d3a4c6/20261120-163351-370839/hand_pose_int8_control_u55-64_My_Mem_M_128KiB_77d3a4c6.performance.log
+PTE: /home/mokuroo/documents/himax_test/artifacts/pose-deployment/executorch/fvp/int8-control/hand_pose_int8_control_u55-64_My_Mem_M_128KiB_77d3a4c6/20261120-163351-370839/hand_pose_int8_control_u55-64_My_Mem_M_128KiB_77d3a4c6.pte
+Report: /home/mokuroo/documents/himax_test/artifacts/pose-deployment/executorch/fvp/int8-control/hand_pose_int8_control_u55-64_My_Mem_M_128KiB_77d3a4c6/20261120-163351-370839/hand_pose_int8_control_u55-64_My_Mem_M_128KiB_77d3a4c6.report.json
+Vela estimate: cycles_total=12276821, sram_memory_used=604.28125, dram_memory_used=0.0, dram_total_bytes=0

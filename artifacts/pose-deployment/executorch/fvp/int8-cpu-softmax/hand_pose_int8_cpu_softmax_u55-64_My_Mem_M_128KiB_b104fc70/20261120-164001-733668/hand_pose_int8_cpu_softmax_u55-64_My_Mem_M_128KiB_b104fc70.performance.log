@@ -1,0 +1,538 @@
+/usr/lib/python3.12/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+  return cls.__new__(cls, *args)
+/usr/lib/python3.12/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+  return cls.__new__(cls, *args)
+/usr/lib/python3.12/copyreg.py:99: FutureWarning: `isinstance(treespec, LeafSpec)` is deprecated, use `isinstance(treespec, TreeSpec) and treespec.is_leaf()` instead.
+  return cls.__new__(cls, *args)
+Error: Address out of bounds, address 16384, memory 'shram' with size 16384
+Error: Address offset out of bounds, address 16384, offset 256, memory 'shram' with size 16384
+Error: Address out of bounds, address 16384, memory 'shram' with size 16384
+Error: Address offset out of bounds, address 16384, offset 256, memory 'shram' with size 16384
+Error: Address out of bounds, address 16384, memory 'shram' with size 16384
+Error: Address offset out of bounds, address 16384, offset 256, memory 'shram' with size 16384
+Configuration files:
+   original = ['/home/mokuroo/documents/himax_test/artifacts/pose-deployment/executorch/fvp/int8-cpu-softmax/hand_pose_int8_cpu_softmax_u55-64_My_Mem_M_128KiB_b104fc70/20261120-164001-733668/vela.ini']
+   used = ['/home/mokuroo/documents/himax_test/artifacts/pose-deployment/executorch/fvp/int8-cpu-softmax/hand_pose_int8_cpu_softmax_u55-64_My_Mem_M_128KiB_b104fc70/20261120-164001-733668/vela.ini']
+System Configuration (My_Sys_Cfg):
+   core_clock = 400000000.0
+   axi0_port = Sram
+   axi1_port = OffChipFlash
+   Sram_clock_scales = 1.0
+   Sram_ports_used = 1
+   Sram_burst_length = 32
+   Sram_read_latency = 16
+   Sram_write_latency = 16
+   Dram_clock_scales = 1.0
+   Dram_ports_used = 1
+   Dram_burst_length = 1
+   Dram_read_latency = 0
+   Dram_write_latency = 0
+   OnChipFlash_clock_scales = 1.0
+   OnChipFlash_ports_used = 1
+   OnChipFlash_burst_length = 1
+   OnChipFlash_read_latency = 0
+   OnChipFlash_write_latency = 0
+   OffChipFlash_clock_scales = 0.015625
+   OffChipFlash_ports_used = 1
+   OffChipFlash_burst_length = 32
+   OffChipFlash_read_latency = 64
+   OffChipFlash_write_latency = 64
+Memory Mode (My_Mem_Mode_Parent):
+   const_mem_area = Axi1
+   arena_mem_area = Axi0
+   cache_mem_area = Axi0
+   arena_cache_size = 131072 from CLI option
+Architecture Settings:
+   permanent_storage_mem_area = OffChipFlash
+   feature_map_storage_mem_area = Sram
+   fast_storage_mem_area = Sram
+Warning: For SRAM Only and Shared SRAM memory modes with --optimise=Size, --arena-cache-size is ignored.
+
+################################################################################
+Performance for NPU Grap /home/mokuroo/documents/himax_test/artifacts/pose-deployment/executorch/fvp/int8-cpu-softmax/hand_pose_int8_cpu_softmax_u55-64_My_Mem_M_128KiB_b104fc70/20261120-164001-733668/intermediate/output/out
+Original Operator    NNG Operator         Target Staging Usage  Peak% (Staging)  Op Cycles Network% (cycles)        NPU    SRAM AC    DRAM AC OnFlash AC OffFlash AC  MAC Count Network% (MAC)  Util% (MAC) Name                 
+-------------------- -------------------- ------ ------------- ---------------- ---------- ----------------- ---------- ---------- ---------- ---------- ----------- ---------- -------------- ------------ -------------------- 
+Conv2D               Conv2D               NPU           296448            98.47     305348              4.00     305348      70202          0          0      164352    5419008           2.79        27.73 tosa_table_default   
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default   
+Conv2D               Conv2D               NPU           296448            98.47     302076              3.96     302076      69516          0          0      204544   14450688           7.45        74.75 tosa_table_default_1 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_1 
+Conv2D               Conv2D               NPU           202032            67.11     125440              1.64     101088      24990          0          0      125440    3211264           1.66        40.00 tosa_table_default_2 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_2 
+Conv2D               Conv2D               NPU           153120            50.86     151757              1.99     151757      15484          0          0       31360    7225344           3.72        74.39 tosa_table_default_3 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_3 
+Conv2D               Conv2D               NPU           203328            67.54     151757              1.99     151757      15582          0          0       31360    7225344           3.72        74.39 tosa_table_default_4 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_4 
+Add                  Add                  NPU           301056           100.00     150528              1.97     150528       9408          0          0           0          0           0.00         0.00 tosa_concat_default  
+Concat               MemoryCopy           NPU           250880            83.33     100798              1.32     100798       7000          0          0           0      50176           0.03         0.78 tosa_concat_default  
+Concat               MemoryCopy           NPU           250880            83.33     100798              1.32     100798       7000          0          0           0      50176           0.03         0.78 tosa_concat_default  
+Conv2D               Conv2D               NPU           252960            84.02     125440              1.64     101536      26460          0          0      125440    4816896           2.48        60.00 tosa_table_default_5 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_5 
+Conv2D               Conv2D               NPU           167856            55.76     226661              2.97     226661      72401          0          0       89600   14450688           7.45        99.62 tosa_table_default_6 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_6 
+Conv2D               Conv2D               NPU           105024            34.89      71680              0.94      51272      19600          0          0       71680    3211264           1.66        70.00 tosa_table_default_7 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_7 
+Conv2D               Conv2D               NPU            84000            27.90     114534              1.50     114534      19656          0          0       35840    7225344           3.72        98.57 tosa_table_default_8 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_8 
+Conv2D               Conv2D               NPU           109344            36.32     114534              1.50     114534      20104          0          0       35840    7225344           3.72        98.57 tosa_table_default_9 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_9 
+Add                  Add                  NPU            75264            25.00      75264              0.99      75264       6272          0          0           0          0           0.00         0.00 tosa_rescale_default_15 
+Conv2D               Conv2D               NPU           109344            36.32     114534              1.50     114534      20104          0          0       35840    7225344           3.72        98.57 tosa_table_default_10 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_10 
+Conv2D               Conv2D               NPU           134272            44.60     114534              1.50     114534      19824          0          0       35840    7225344           3.72        98.57 tosa_table_default_11 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_11 
+Add                  Add                  NPU           200704            66.67      75264              0.99      75264       4704          0          0           0          0           0.00         0.00 tosa_concat_default_1 
+Concat               MemoryCopy           NPU           175616            58.33      50622              0.66      50622       4144          0          0           0      25088           0.01         0.77 tosa_concat_default_1 
+Concat               MemoryCopy           NPU           150528            50.00      50645              0.66      50645       6720          0          0           0      25088           0.01         0.77 tosa_concat_default_1 
+Concat               MemoryCopy           NPU           150528            50.00      50645              0.66      50645       6720          0          0           0      25088           0.01         0.77 tosa_concat_default_1 
+Conv2D               Conv2D               NPU           158864            52.77     102160              1.34     102160      29827          0          0       89600    6422528           3.31        98.23 tosa_rescale_default_21 
+Transpose            Transpose            NPU           100352            33.33       9408              0.12       6288       9408          0          0           0          0           0.00         0.00 #1522                
+Transpose            Transpose            NPU           100352            33.33       9408              0.12       6288       9408          0          0           0          0           0.00         0.00 tosa_table_default_12 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_12 
+Transpose            Transpose            NPU           100352            33.33       9408              0.12       6288       9408          0          0           0          0           0.00         0.00 #1533                
+Transpose            Transpose            NPU           150528            50.00       9408              0.12       6288       9408          0          0           0          0           0.00         0.00 tosa_transpose_default_1 
+Conv2D               Conv2D               NPU           142416            47.31     291319              3.82     291319      77052          0          0      275968   14450688           7.45        77.51 tosa_table_default_13 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_13 
+Conv2D               Conv2D               NPU           115088            38.23      72832              0.95      51272      16790          0          0       72832    3211264           1.66        68.89 tosa_table_default_14 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_14 
+Conv2D               Conv2D               NPU           104944            34.86     159673              2.09     159673      20988          0          0      115712    7225344           3.72        70.70 tosa_table_default_15 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_15 
+Conv2D               Conv2D               NPU           117648            39.08     137792              1.80     137792      21090          0          0      116096    7225344           3.72        81.93 tosa_table_default_16 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_16 
+Add                  Add                  NPU            87808            29.17      37632              0.49      37632       2352          0          0           0          0           0.00         0.00 tosa_rescale_default_28 
+Conv2D               Conv2D               NPU           117664            39.08     130113              1.70     130113      21128          0          0      116608    7225344           3.72        86.77 tosa_table_default_17 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_17 
+Conv2D               Conv2D               NPU           130064            43.20     136448              1.79     136448      20955          0          0      115520    7225344           3.72        82.74 tosa_table_default_18 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_18 
+Add                  Add                  NPU           150528            50.00      37632              0.49      37632       2352          0          0           0          0           0.00         0.00 tosa_concat_default_2 
+Concat               MemoryCopy           NPU           137984            45.83      25606              0.34      25606       1864          0          0           0      12544           0.01         0.77 tosa_concat_default_2 
+Concat               MemoryCopy           NPU           125440            41.67      25633              0.34      25633       2944          0          0           0      12544           0.01         0.76 tosa_concat_default_2 
+Concat               MemoryCopy           NPU           125440            41.67      25633              0.34      25633       2944          0          0           0      12544           0.01         0.76 tosa_concat_default_2 
+Conv2D               Conv2D               NPU           148912            49.46     140224              1.84     112791      27321          0          0      140224    6422528           3.31        71.57 tosa_rescale_default_34 
+Transpose            Transpose            NPU           100352            33.33       4704              0.06       3152       4704          0          0           0          0           0.00         0.00 #1608                
+Transpose            Transpose            NPU           100352            33.33       6272              0.08       3152       6272          0          0           0          0           0.00         0.00 tosa_table_default_19 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_19 
+Transpose            Transpose            NPU           100352            33.33       6272              0.08       3152       6272          0          0           0          0           0.00         0.00 #1619                
+Transpose            Transpose            NPU           125440            41.67       6272              0.08       3152       6272          0          0           0          0           0.00         0.00 tosa_transpose_default_3 
+Conv2D               Conv2D               NPU           146448            48.64    1054108             13.81    1054108     102153          0          0     1001600   14450688           7.45        21.42 tosa_table_default_20 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_20 
+Conv2D               Conv2D               NPU           116240            38.61     246400              3.23     239628      19820          0          0      246400    3211264           1.66        20.36 tosa_table_default_21 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_21 
+Conv2D               Conv2D               NPU           160976            53.47     549042              7.19     549042      26941          0          0      474176    7225344           3.72        20.56 tosa_table_default_22 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_22 
+Conv2D               Conv2D               NPU           165696            55.04     521024              6.82     521024      26250          0          0      461184    7225344           3.72        21.67 tosa_table_default_23 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_23 
+Add                  Add                  NPU           112896            37.50      18816              0.25      18816       1176          0          0           0          0           0.00         0.00 tosa_concat_default_3 
+Concat               MemoryCopy           NPU           106624            35.42      13728              0.18      13728        904          0          0           0       6272           0.00         0.71 tosa_concat_default_3 
+Concat               MemoryCopy           NPU           106624            35.42      13728              0.18      13728        904          0          0           0       6272           0.00         0.71 tosa_concat_default_3 
+Conv2D               Conv2D               NPU           129584            43.04     355843              4.66     355843      27782          0          0      351872    4816896           2.48        21.15 tosa_table_default_24 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_24 
+Conv2D               Conv2D               NPU           117584            39.06     123776              1.62     123776       8482          0          0      114944    1605632           0.83        20.27 tosa_rescale_default_43 
+MaxPool              MaxPool              NPU            87808            29.17      81078              1.06      81078        784          0          0           0     156800           0.08         3.02 tosa_max_pool2d_default 
+MaxPool              MaxPool              NPU            94080            31.25      81078              1.06      81078        784          0          0           0     156800           0.08         3.02 tosa_max_pool2d_default_1 
+MaxPool              MaxPool              NPU           119168            39.58      81078              1.06      81078        784          0          0           0     156800           0.08         3.02 tosa_concat_default_4 
+Concat               MemoryCopy           NPU           119168            39.58      13728              0.18      13728        904          0          0           0       6272           0.00         0.71 tosa_concat_default_4 
+Concat               MemoryCopy           NPU           112896            37.50      13728              0.18      13728        904          0          0           0       6272           0.00         0.71 tosa_concat_default_4 
+Concat               MemoryCopy           NPU           106624            35.42      13728              0.18      13728        904          0          0           0       6272           0.00         0.71 tosa_concat_default_4 
+Conv2D               Conv2D               NPU           158096            52.51     488196              6.39     488196      33876          0          0      460544    6422528           3.31        20.56 tosa_rescale_default_44 
+Transpose            Transpose            NPU           100352            33.33       2352              0.03       1584       2352          0          0           0          0           0.00         0.00 #1697                
+Transpose            Transpose            NPU           100352            33.33       6272              0.08       3152       6272          0          0           0          0           0.00         0.00 tosa_table_default_25 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_25 
+
+Network summary for out
+Accelerator configuration                Ethos_U55_64
+System configuration                       My_Sys_Cfg
+Memory mode                        My_Mem_Mode_Parent
+Accelerator clock                                 400 MHz
+Design peak SRAM bandwidth                       2.98 GB/s
+Design peak Off-chip Flash bandwidth             0.05 GB/s
+
+Total SRAM used                                294.00 KiB
+Total Off-chip Flash used                     1143.78 KiB
+
+CPU operators = 0 (0.0%)
+NPU operators = 59 (100.0%)
+
+Average SRAM bandwidth                           0.84 GB/s
+Input   SRAM bandwidth                           5.71 MB/batch
+Weight  SRAM bandwidth                           7.72 MB/batch
+Output  SRAM bandwidth                           2.28 MB/batch
+Total   SRAM bandwidth                          16.04 MB/batch
+Total   SRAM bandwidth            per input     16.04 MB/inference (batch size 1)
+
+Average Off-chip Flash bandwidth                 0.06 GB/s
+Input   Off-chip Flash bandwidth                 0.00 MB/batch
+Weight  Off-chip Flash bandwidth                 1.11 MB/batch
+Output  Off-chip Flash bandwidth                 0.00 MB/batch
+Total   Off-chip Flash bandwidth                 1.11 MB/batch
+Total   Off-chip Flash bandwidth  per input      1.11 MB/inference (batch size 1)
+
+Neural network macs                         193992960 MACs/batch
+
+Info: The numbers below are internal compiler estimates.
+For performance numbers the compiled network should be run on an FVP Model or FPGA.
+
+Network Tops/s                                   0.02 Tops/s
+
+NPU cycles                                    7482702 cycles/batch
+SRAM Access cycles                            1016626 cycles/batch
+DRAM Access cycles                                  0 cycles/batch
+On-chip Flash Access cycles                         0 cycles/batch
+Off-chip Flash Access cycles                  5140416 cycles/batch
+Total cycles                                  7634411 cycles/batch
+
+Batch Inference time                19.09 ms,   52.39 inferences/s (batch size 1)
+
+Configuration files:
+   original = ['/home/mokuroo/documents/himax_test/artifacts/pose-deployment/executorch/fvp/int8-cpu-softmax/hand_pose_int8_cpu_softmax_u55-64_My_Mem_M_128KiB_b104fc70/20261120-164001-733668/vela.ini']
+   used = ['/home/mokuroo/documents/himax_test/artifacts/pose-deployment/executorch/fvp/int8-cpu-softmax/hand_pose_int8_cpu_softmax_u55-64_My_Mem_M_128KiB_b104fc70/20261120-164001-733668/vela.ini']
+System Configuration (My_Sys_Cfg):
+   core_clock = 400000000.0
+   axi0_port = Sram
+   axi1_port = OffChipFlash
+   Sram_clock_scales = 1.0
+   Sram_ports_used = 1
+   Sram_burst_length = 32
+   Sram_read_latency = 16
+   Sram_write_latency = 16
+   Dram_clock_scales = 1.0
+   Dram_ports_used = 1
+   Dram_burst_length = 1
+   Dram_read_latency = 0
+   Dram_write_latency = 0
+   OnChipFlash_clock_scales = 1.0
+   OnChipFlash_ports_used = 1
+   OnChipFlash_burst_length = 1
+   OnChipFlash_read_latency = 0
+   OnChipFlash_write_latency = 0
+   OffChipFlash_clock_scales = 0.015625
+   OffChipFlash_ports_used = 1
+   OffChipFlash_burst_length = 32
+   OffChipFlash_read_latency = 64
+   OffChipFlash_write_latency = 64
+Memory Mode (My_Mem_Mode_Parent):
+   const_mem_area = Axi1
+   arena_mem_area = Axi0
+   cache_mem_area = Axi0
+   arena_cache_size = 131072 from CLI option
+Architecture Settings:
+   permanent_storage_mem_area = OffChipFlashError: Address out of bounds, address 16384, memory 'shram' with size 16384
+Error: Address offset out of bounds, address 16384, offset 256, memory 'shram' with size 16384
+Error: Address out of bounds, address 16384, memory 'shram' with size 16384
+Error: Address offset out of bounds, address 16384, offset 256, memory 'shram' with size 16384
+Error: Address out of bounds, address 16384, memory 'shram' with size 16384
+Error: Address offset out of bounds, address 16384, offset 256, memory 'shram' with size 16384
+
+   feature_map_storage_mem_area = Sram
+   fast_storage_mem_area = Sram
+Warning: For SRAM Only and Shared SRAM memory modes with --optimise=Size, --arena-cache-size is ignored.
+
+################################################################################
+Performance for NPU Grap /home/mokuroo/documents/himax_test/artifacts/pose-deployment/executorch/fvp/int8-cpu-softmax/hand_pose_int8_cpu_softmax_u55-64_My_Mem_M_128KiB_b104fc70/20261120-164001-733668/intermediate/output/out
+Original Operator    NNG Operator         Target Staging Usage  Peak% (Staging)  Op Cycles Network% (cycles)        NPU    SRAM AC    DRAM AC OnFlash AC OffFlash AC  MAC Count Network% (MAC)  Util% (MAC) Name                 
+-------------------- -------------------- ------ ------------- ---------------- ---------- ----------------- ---------- ---------- ---------- ---------- ----------- ---------- -------------- ------------ -------------------- 
+Concat               MemoryCopy           NPU           150528           100.00      57638              6.65      57638       6548          0          0           0      25088           0.09         0.68 tosa_concat_default  
+Concat               MemoryCopy           NPU           125440            83.33     114982             13.27     114982      13097          0          0           0      50176           0.17         0.68 tosa_concat_default  
+Transpose            Transpose            NPU           150528           100.00      18816              2.17       9424      18816          0          0           0          0           0.00         0.00 #2437                
+Transpose            Transpose            NPU           150528           100.00      18816              2.17       9424      18816          0          0           0          0           0.00         0.00 tosa_transpose_default 
+Conv2D               Conv2D               NPU           123264            81.89     213376             24.62     188552      44144          0          0      213376    9633792          33.22        70.55 tosa_table_default   
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default   
+Conv2D               Conv2D               NPU            54464            36.18     143593             16.57     143593      20655          0          0      113216    7225344          24.91        78.62 tosa_table_default_1 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_1 
+Conv2D               Conv2D               NPU            92096            61.18     134336             15.50     134336      20719          0          0      113472    7225344          24.91        84.04 tosa_concat_default_1 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_concat_default_1 
+Concat               MemoryCopy           NPU            62720            41.67      25633              2.96      25633       2944          0          0           0      12544           0.04         0.76 tosa_concat_default_1 
+Concat               MemoryCopy           NPU            62720            41.67      25633              2.96      25633       2944          0          0           0      12544           0.04         0.76 tosa_concat_default_1 
+Conv2D               Conv2D               NPU            80768            53.66     102912             11.87     100147      21187          0          0      102912    4816896          16.61        73.13 tosa_rescale_default_3 
+Transpose            Transpose            NPU            50176            33.33       4704              0.54       3152       4704          0          0           0          0           0.00         0.00 #2479                
+Transpose            Transpose            NPU            50176            33.33       6272              0.72       3152       6272          0          0           0          0           0.00         0.00 tosa_table_default_3 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_3 
+
+Network summary for out
+Accelerator configuration                Ethos_U55_64
+System configuration                       My_Sys_Cfg
+Memory mode                        My_Mem_Mode_Parent
+Accelerator clock                                 400 MHz
+Design peak SRAM bandwidth                       2.98 GB/s
+Design peak Off-chip Flash bandwidth             0.05 GB/s
+
+Total SRAM used                                147.00 KiB
+Total Off-chip Flash used                      134.23 KiB
+
+CPU operators = 0 (0.0%)
+NPU operators = 12 (100.0%)
+
+Average SRAM bandwidth                           1.30 GB/s
+Input   SRAM bandwidth                           1.16 MB/batch
+Weight  SRAM bandwidth                           0.95 MB/batch
+Output  SRAM bandwidth                           0.67 MB/batch
+Total   SRAM bandwidth                           2.81 MB/batch
+Total   SRAM bandwidth            per input      2.81 MB/inference (batch size 1)
+
+Average Off-chip Flash bandwidth                 0.06 GB/s
+Input   Off-chip Flash bandwidth                 0.00 MB/batch
+Weight  Off-chip Flash bandwidth                 0.13 MB/batch
+Output  Off-chip Flash bandwidth                 0.00 MB/batch
+Total   Off-chip Flash bandwidth                 0.13 MB/batch
+Total   Off-chip Flash bandwidth  per input      0.13 MB/inference (batch size 1)
+
+Neural network macs                          29001728 MACs/batch
+
+Info: The numbers below are internal compiler estimates.
+For performance numbers the compiled network should be run on an FVP Model or FPGA.
+
+Network Tops/s                                   0.03 Tops/s
+
+NPU cycles                                     815666 cycles/batch
+SRAM Access cycles                             180846 cycles/batch
+DRAM Access cycles                                  0 cycles/batch
+On-chip Flash Access cycles                         0 cycles/batch
+Off-chip Flash Access cycles                   542976 cycles/batch
+Total cycles                                   866711 cycles/batch
+
+Batch Inference time                 2.17 ms,  461.51 inferences/s (batch size 1)
+
+Configuration files:
+   original = ['/home/mokuroo/documents/himax_test/artifacts/pose-deployment/executorch/fvp/int8-cpu-softmax/hand_pose_int8_cpu_softmax_u55-64_My_Mem_M_128KiB_b104fc70/20261120-164001-733668/vela.ini']
+   used = ['/home/mokuroo/documents/himax_test/artifacts/pose-deployment/executorch/fvp/int8-cpu-softmax/hand_pose_int8_cpu_softmax_u55-64_My_Mem_M_128KiB_b104fc70/20261120-164001-733668/vela.ini']
+System Configuration (My_Sys_Cfg):
+   core_clock = 400000000.0
+   axi0_port = Sram
+   axi1_port = OffChipFlash
+   Sram_clock_scales = 1.0
+   Sram_ports_used = 1
+   Sram_burst_length = 32
+   Sram_read_latency = 16
+   Sram_write_latency = 16
+   Dram_clock_scales = 1.0
+   Dram_ports_used = 1
+   Dram_burst_length = 1
+   Dram_read_latency = 0
+   Dram_write_latency = 0
+   OnChipFlash_clock_scales = 1.0
+   OnChipFlash_ports_used = 1
+   OnChipFlash_burst_length = 1
+   OnChipFlash_read_latency = 0
+   OnChipFlash_write_latency = 0
+   OffChipFlash_clock_scales = 0.015625
+   OffChipFlash_ports_used = 1
+   OffChipFlash_burst_length = 32
+   OffChipFlash_read_latency = 64
+   OffChipFlash_write_latency = 64
+Memory Mode (My_Mem_Mode_Parent):
+   const_mem_area = Axi1
+   arena_mem_area = Axi0
+   cache_mem_area = Axi0
+   arena_cache_size = 131072 from CLI option
+Architecture Settings:
+   permanent_storage_mem_area = OffChipFlash
+   feature_map_storage_mem_area = Sram
+   fast_storage_mem_area = Sram
+Warning: For SRAM Only and Shared SRAM memory modes with --optimise=Size, --arena-cache-size is ignored.
+
+################################################################################
+Performance for NPU Grap /home/mokuroo/documents/himax_test/artifacts/pose-deployment/executorch/fvp/int8-cpu-softmax/hand_pose_int8_cpu_softmax_u55-64_My_Mem_M_128KiB_b104fc70/20261120-164001-733668/intermediate/output/out
+Original Operator    NNG Operator         Target Staging Usage  Peak% (Staging)  Op Cycles Network% (cycles)        NPU    SRAM AC    DRAM AC OnFlash AC OffFlash AC  MAC Count Network% (MAC)  Util% (MAC) Name                 
+-------------------- -------------------- ------ ------------- ---------------- ---------- ----------------- ---------- ---------- ---------- ---------- ----------- ---------- -------------- ------------ -------------------- 
+Concat               MemoryCopy           NPU           338688            56.74     115180              0.94     115180      16576          0          0           0      50176           0.01         0.68 tosa_concat_default  
+Concat               MemoryCopy           NPU           288512            48.34     229868              1.88     229868      33152          0          0           0     100352           0.03         0.68 tosa_concat_default  
+Transpose            Transpose            NPU           338688            56.74      28224              0.23      18832      28224          0          0           0          0           0.00         0.00 #4928                
+Transpose            Transpose            NPU           338688            56.74      28224              0.23      18832      28224          0          0           0          0           0.00         0.00 tosa_transpose_default 
+Conv2D               Conv2D               NPU           250336            41.94     151638              1.24     151638      45488          0          0      104960    9633792           2.65        99.27 tosa_table_default   
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default   
+Conv2D               Conv2D               NPU           121600            20.37     114534              0.93     114534      19600          0          0       35840    7225344           1.98        98.57 tosa_table_default_1 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_1 
+Conv2D               Conv2D               NPU           196752            32.96     114534              0.93     114534      19404          0          0       35840    7225344           1.98        98.57 tosa_concat_default_1 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_concat_default_1 
+Concat               MemoryCopy           NPU           163072            27.32      50645              0.41      50645       6720          0          0           0      25088           0.01         0.77 tosa_concat_default_1 
+Concat               MemoryCopy           NPU           163072            27.32      50645              0.41      50645       6720          0          0           0      25088           0.01         0.77 tosa_concat_default_1 
+Conv2D               Conv2D               NPU           169488            28.40      76304              0.62      76304      22652          0          0       71680    4816896           1.32        98.64 tosa_table_default_3 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_3 
+Conv2D               Conv2D               NPU           133456            22.36     114440              0.93     114440      32448          0          0       81728    7225344           1.98        98.65 tosa_rescale_default_10 
+Transpose            Transpose            NPU           112896            18.91       2352              0.02       1584       2352          0          0           0          0           0.00         0.00 #4979                
+Transpose            Transpose            NPU           137984            23.12       3136              0.03       1584       3136          0          0           0          0           0.00         0.00 tosa_concat_default_2 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_concat_default_2 
+Concat               MemoryCopy           NPU           125440            21.02      57638              0.47      57638       6548          0          0           0      25088           0.01         0.68 tosa_concat_default_2 
+Transpose            Transpose            NPU           137984            23.12       9408              0.08       4720       9408          0          0           0          0           0.00         0.00 #4992                
+Transpose            Transpose            NPU           137984            23.12       9408              0.08       4720       9408          0          0           0          0           0.00         0.00 tosa_transpose_default_2 
+Conv2D               Conv2D               NPU           137488            23.04     113792              0.93     100120      23597          0          0      113792    4816896           1.32        66.14 tosa_table_default_5 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_5 
+Conv2D               Conv2D               NPU           117520            19.69     150265              1.23     150265      20756          0          0      113536    7225344           1.98        75.13 tosa_table_default_6 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_6 
+Conv2D               Conv2D               NPU           154784            25.93     136768              1.12     136768      20565          0          0      112832    7225344           1.98        82.55 tosa_concat_default_3 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_concat_default_3 
+Concat               MemoryCopy           NPU           125440            21.02      25633              0.21      25633       2944          0          0           0      12544           0.00         0.76 tosa_concat_default_3 
+Concat               MemoryCopy           NPU           125440            21.02      25633              0.21      25633       2944          0          0           0      12544           0.00         0.76 tosa_concat_default_3 
+Conv2D               Conv2D               NPU           137264            23.00     100736              0.82      87719      21678          0          0      100736    4816896           1.32        74.71 tosa_table_default_8 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_8 
+Conv2D               Conv2D               NPU           127808            21.41     525196              4.28     525196      40433          0          0      468160    7225344           1.98        21.50 tosa_rescale_default_15 
+Transpose            Transpose            NPU           100352            16.81       1176              0.01        800       1176          0          0           0          0           0.00         0.00 #5043                
+Transpose            Transpose            NPU           112896            18.91       3136              0.03       1584       3136          0          0           0          0           0.00         0.00 tosa_concat_default_4 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_concat_default_4 
+Concat               MemoryCopy           NPU           106624            17.86      28861              0.24      28861       7231          0          0           0      12544           0.00         0.68 tosa_concat_default_4 
+Transpose            Transpose            NPU           112896            18.91       9408              0.08       4720       9408          0          0           0          0           0.00         0.00 #5056                
+Transpose            Transpose            NPU           112896            18.91       9408              0.08       4720       9408          0          0           0          0           0.00         0.00 tosa_transpose_default_4 
+Conv2D               Conv2D               NPU           129936            21.77     371784              3.03     371784      28745          0          0      355392    4816896           1.32        20.24 tosa_table_default_10 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_10 
+Conv2D               Conv2D               NPU           160608            26.91     539186              4.40     539186      26608          0          0      468096    7225344           1.98        20.94 tosa_table_default_11 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_11 
+Conv2D               Conv2D               NPU           178224            29.86     519168              4.23     519168      26195          0          0      460480    7225344           1.98        21.75 tosa_concat_default_5 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_concat_default_5 
+Concat               MemoryCopy           NPU           106624            17.86      13728              0.11      13728        904          0          0           0       6272           0.00         0.71 tosa_concat_default_5 
+Concat               MemoryCopy           NPU           106624            17.86      13728              0.11      13728        904          0          0           0       6272           0.00         0.71 tosa_concat_default_5 
+Conv2D               Conv2D               NPU           129360            21.67     347267              2.83     347267      27564          0          0      347136    4816896           1.32        21.67 tosa_table_default_13 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_13 
+Conv2D               Conv2D               NPU           189184            31.70     546686              4.46     546686      25060          0          0      389888    7112448           1.95        20.33 tosa_table_default_30 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_30 
+Conv2D               Conv2D               NPU           119632            20.04     111680              0.91     111680       6591          0          0      104768    1750329           0.48        24.49 tosa_table_default_31 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_31 
+Conv2D               Conv2D               NPU            94032            15.75      18368              0.15       4148       1169          0          0       18368     194481           0.05        16.54 tosa_rescale_default_46 
+Transpose            Transpose            NPU            93984            15.75        578              0.00        401        578          0          0           0          0           0.00         0.00 #5125                
+Transpose            Transpose            NPU            93984            15.75       1543              0.01        787       1543          0          0           0          0           0.00         0.00 tosa_transpose_default_10 
+Concat               MemoryCopy           NPU           155728            26.09       7388              0.06       7388        845          0          0           0       3087           0.00         0.65 tosa_concat_default_8 
+Conv2D               Conv2D               NPU           198784            33.30     323142              2.64     323142      40363          0          0      211392   14224896           3.91        68.78 tosa_table_default_28 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_28 
+Conv2D               Conv2D               NPU           194656            32.61     114511              0.93     114511      20620          0          0      113280    7001316           1.92        95.53 tosa_table_default_29 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_29 
+Conv2D               Conv2D               NPU           181920            30.48      25600              0.21      14106       4723          0          0       25600     777924           0.21        47.48 tosa_rescale_default_43 
+Transpose            Transpose            NPU           177344            29.71       2315              0.02       1559       2315          0          0           0          0           0.00         0.00 #5159                
+Transpose            Transpose            NPU           177344            29.71       3087              0.03       1559       3087          0          0           0          0           0.00         0.00 tosa_transpose_default_9 
+Concat               MemoryCopy           NPU           164992            27.64      25532              0.21      25532       3381          0          0           0      12348           0.00         0.76 tosa_concat_default_8 
+Conv2D               Conv2D               NPU           236176            39.57     462570              3.77     462570      75355          0          0      168896   28449792           7.81        96.10 tosa_table_default_26 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_26 
+Conv2D               Conv2D               NPU           286032            47.92     454374              3.71     454374      73276          0          0       71680   28005264           7.69        96.30 tosa_table_default_27 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_27 
+Conv2D               Conv2D               NPU           256672            43.00      89600              0.73      51957      17899          0          0       89600    3111696           0.85        54.26 tosa_rescale_default_40 
+Transpose            Transpose            NPU           251424            42.12       9261              0.08       6190       9261          0          0           0          0           0.00         0.00 #5192                
+Transpose            Transpose            NPU           251424            42.12       9261              0.08       6190       9261          0          0           0          0           0.00         0.00 tosa_transpose_default_8 
+Concat               MemoryCopy           NPU           202032            33.85      99116              0.81      99116      13524          0          0           0      49392           0.01         0.78 tosa_concat_default_8 
+Slice                MemoryCopy           NPU           174256            29.20      43476              0.35      43476       5916          0          0           0      21609           0.01         0.78 tosa_table_default_35 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_35 
+Mul                  Mul                  NPU           217936            36.51      65520              0.53      65520       5431          0          0           0          0           0.00         0.00 tosa_rescale_default_69 
+Add                  Add                  NPU           153104            25.65     174720              1.43     131040       5460          0          0      174720          0           0.00         0.00 tosa_rescale_default_71 
+Mul                  Mul                  NPU           196336            32.89     174720              1.43      64827       8132          0          0      174720          0           0.00         0.00 tosa_reshape_default_15 
+Conv2D               Conv2D               NPU           247040            41.39     448239              3.66     448239      23469          0          0      367552    7225344           1.98        25.19 tosa_table_default_24 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_24 
+Conv2D               Conv2D               NPU           184016            30.83     109184              0.89     109184       6490          0          0      102912    1806336           0.50        25.85 tosa_table_default_25 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_25 
+Conv2D               Conv2D               NPU           155856            26.11        644              0.01        644        208          0          0         576       3136           0.00         7.61 tosa_rescale_default_37 
+Concat               MemoryCopy           NPU           153760            25.76        202              0.00        202          9          0          0           0         49           0.00         0.38 tosa_concat_default_7 
+Conv2D               Conv2D               NPU           199360            33.40     321891              2.63     321891      40323          0          0      209216   14450688           3.97        70.15 tosa_table_default_22 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_22 
+Conv2D               Conv2D               NPU           195872            32.82     114511              0.93     114511      20820          0          0      114176    7225344           1.98        98.59 tosa_table_default_23 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_23 
+Conv2D               Conv2D               NPU           166592            27.91       1945              0.02       1945        913          0          0         192      12544           0.00        10.08 tosa_rescale_default_34 
+Concat               MemoryCopy           NPU           153904            25.79        584              0.00        584         36          0          0           0        196           0.00         0.52 tosa_concat_default_7 
+Conv2D               Conv2D               NPU           237520            39.79     487902              3.98     487902      75871          0          0      169664   28901376           7.94        92.56 tosa_table_default_20 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_20 
+Conv2D               Conv2D               NPU           287056            48.09     454374              3.71     454374      73220          0          0       71680   28901376           7.94        99.39 tosa_table_default_21 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_21 
+Conv2D               Conv2D               NPU           204800            34.31       6718              0.05       6718       3636          0          0         640      50176           0.01        11.67 tosa_rescale_default_31 
+Concat               MemoryCopy           NPU           154480            25.88       1752              0.01       1752        147          0          0           0        784           0.00         0.70 tosa_concat_default_7 
+Table                LUT                  NPU           153696            25.75       2248              0.02       2248        192          0          0           0       1029           0.00         0.72 tosa_table_default_34 
+Conv2D               Conv2D               NPU           238224            39.91     461474              3.76     461474      21341          0          0      328128    7225344           1.98        24.46 tosa_table_default_18 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_18 
+Conv2D               Conv2D               NPU           170080            28.50      95616              0.78      95616       5900          0          0       92288    1806336           0.50        29.52 tosa_table_default_19 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_19 
+Conv2D               Conv2D               NPU           150816            25.27      16128              0.13      11182       1498          0          0       16128     200704           0.06        19.44 tosa_rescale_default_28 
+Transpose            Transpose            NPU           147424            24.70        588              0.00        408        588          0          0           0          0           0.00         0.00 #5320                
+Transpose            Transpose            NPU           147424            24.70       1568              0.01        800       1568          0          0           0          0           0.00         0.00 tosa_transpose_default_7 
+Concat               MemoryCopy           NPU           210144            35.21       8420              0.07       8420       1139          0          0           0       3136           0.00         0.58 tosa_concat_default_6 
+Conv2D               Conv2D               NPU           250864            42.03     299209              2.44     299209      38747          0          0      198976   14450688           3.97        75.46 tosa_table_default_16 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_16 
+Conv2D               Conv2D               NPU           222816            37.33     114511              0.93     114511      19843          0          0      107328    7225344           1.98        98.59 tosa_table_default_17 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_17 
+Conv2D               Conv2D               NPU           211728            35.47      25600              0.21      14130       4958          0          0       25600     802816           0.22        49.00 tosa_rescale_default_25 
+Transpose            Transpose            NPU           207008            34.68       2352              0.02       1584       2352          0          0           0          0           0.00         0.00 #5354                
+Transpose            Transpose            NPU           207008            34.68       3136              0.03       1584       3136          0          0           0          0           0.00         0.00 tosa_transpose_default_6 
+Concat               MemoryCopy           NPU           194464            32.58      26852              0.22      26852       4557          0          0           0      12544           0.00         0.73 tosa_concat_default_6 
+Conv2D               Conv2D               NPU           265296            44.45     462210              3.77     462210      75050          0          0      167296   28901376           7.94        97.70 tosa_table_default_14 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_14 
+Conv2D               Conv2D               NPU           264880            44.38     454374              3.71     454374      72828          0          0       71680   28901376           7.94        99.39 tosa_table_default_15 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_15 
+Conv2D               Conv2D               NPU           236640            39.65      89600              0.73      51984      18172          0          0       89600    3211264           0.88        56.00 tosa_rescale_default_22 
+Transpose            Transpose            NPU           232096            38.89       9408              0.08       6288       9408          0          0           0          0           0.00         0.00 #5387                
+Transpose            Transpose            NPU           232096            38.89       9408              0.08       6288       9408          0          0           0          0           0.00         0.00 tosa_transpose_default_5 
+Concat               MemoryCopy           NPU           181920            30.48     101604              0.83     101604      18228          0          0           0      50176           0.01         0.77 tosa_concat_default_6 
+Transpose            Transpose            NPU           197600            33.11      12348              0.10       8248      12348          0          0           0          0           0.00         0.00 tosa_transpose_default_11 
+ReduceMax            ReduceMax            NPU           135872            22.76      33372              0.27      33372       4630          0          0           0      65856           0.02         3.08 aten_amax_default    
+Rescale              Add                  NPU           152512            25.55      12480              0.10      12480       1297          0          0           0          0           0.00         0.00 aten_amax_default_int32 
+Rescale              Mul                  NPU           148384            24.86       6240              0.05       6240       2080          0          0         256          0           0.00         0.00 tosa_rescale_default_48 
+Rescale              Add                  NPU           314784            52.74     199680              1.63     199680      20756          0          0           0          0           0.00         0.00 tosa_transpose_default_11_int32 
+Rescale              Mul                  NPU           314784            52.74      99840              0.81      99840      33280          0          0         256          0           0.00         0.00 tosa_rescale_default_47 
+Sub                  Sub                  NPU           314784            52.74      99840              0.81      99840      49920          0          0           0          0           0.00         0.00 tosa_sub_default     
+Rescale              Mul                  NPU           314784            52.74      99840              0.81      99840      20800          0          0         256          0           0.00         0.00 tosa_table_default_32 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_32 
+Rescale              Add                  NPU           495712            83.05     199680              1.63     199680      20800          0          0           0          0           0.00         0.00 tosa_table_default_32_int32 
+Rescale              Mul                  NPU           495712            83.05      98784              0.81      98784      33104          0          0         256          0           0.00         0.00 tosa_rescale_default_50 
+ReduceSum            Transpose            NPU           592736            99.31      32928              0.27      16480      32928          0          0           0          0           0.00         0.00 tosa_rescale_default_50_transpose 
+ReduceSum            ReduceSum            NPU           596864           100.00      32989              0.27      32989      17493          0          0           0      65856           0.02         3.12 tosa_table_default_33 
+Table                LUT                  NPU                0             0.00          0              0.00          0          0          0          0           0          0           0.00       100.00 tosa_table_default_33 
+Rescale              Add                  NPU           350080            58.65      12480              0.10      12480       1297          0          0           0          0           0.00         0.00 tosa_table_default_33_int32 
+Rescale              Mul                  NPU           345952            57.96       6240              0.05       6240       2080          0          0         256          0           0.00         0.00 tosa_rescale_default_52 
+Mul                  Mul                  NPU           578208            96.87      99840              0.81      99840      49568          0          0           0          0           0.00         0.00 tosa_mul_default     
+Rescale              Mul                  NPU           578208            96.87      98784              0.81      98784      24872          0          0         256          0           0.00         0.00 tosa_rescale_default_53 
+Transpose            Transpose            NPU           197600            33.11      12348              0.10       8248      12348          0          0           0          0           0.00         0.00 #5445                
+Transpose            Transpose            NPU           197600            33.11      12348              0.10       8248      12348          0          0           0          0           0.00         0.00 tosa_transpose_default_12 
+Conv2D               Conv2D               NPU           135952            22.78      16840              0.14      16840       5385          0          0        2112      65856           0.02         6.11 tosa_rescale_default_54 
+Sub                  Sub                  NPU            72096            12.08       8232              0.07       6240        258          0          0        8232          0           0.00         0.00 tosa_rescale_default_57 
+Rescale              Add                  NPU            80416            13.47       6240              0.05       6240        650          0          0           0          0           0.00         0.00 tosa_rescale_default_57_int32 
+Rescale              Mul                  NPU            80416            13.47       3120              0.03       3120       1040          0          0         256          0           0.00         0.00 tosa_rescale_default_58_1 
+Add                  Add                  NPU            82496            13.82       8232              0.07       6240        258          0          0        8232          0           0.00         0.00 tosa_rescale_default_59 WARNING:executorch.exir.pass_manager:PassManager is deprecated. Please use ExportedProgramPassManager instead.
+
+Rescale              Add                  NPU            86688            14.52       6240              0.05       6240        650          0          0           0          0           0.00         0.00 tosa_rescale_default_59_int32 
+Rescale              Mul                  NPU            86688            14.52       3120              0.03       3120       1040          0          0         256          0           0.00         0.00 tosa_rescale_default_60_1 
+Sub                  Sub                  NPU            86688            14.52       3120              0.03       3120       1560          0          0           0          0           0.00         0.00 tosa_sub_default_2   
+Rescale              Mul                  NPU            82528            13.83       3120              0.03       3120        650          0          0         256          0           0.00         0.00 tosa_concat_default_9 
+Rescale              Add                  NPU            82528            13.83       6240              0.05       6240        650          0          0           0          0           0.00         0.00 tosa_rescale_default_59_int32 
+Rescale              Mul                  NPU            80448            13.48       3120              0.03       3120       1040          0          0         256          0           0.00         0.00 tosa_rescale_default_60_0 
+Rescale              Add                  NPU            88768            14.87       6240              0.05       6240        650          0          0           0          0           0.00         0.00 tosa_rescale_default_57_int32 
+Rescale              Mul                  NPU            86688            14.52       3120              0.03       3120       1040          0          0         256          0           0.00         0.00 tosa_rescale_default_58_0 
+Add                  Add                  NPU            86688            14.52       3120              0.03       3120       1560          0          0           0          0           0.00         0.00 tosa_add_default_1   
+Rescale              Mul                  NPU            80448            13.48       3120              0.03       3120        650          0          0         256          0           0.00         0.00 tosa_rescale_default_61 
+Mul                  Mul                  NPU            72128            12.08       3120              0.03       3120        260          0          0           0          0           0.00         0.00 tosa_concat_default_9 
+Mul                  Mul                  NPU            74176            12.43      16640              0.14       6174        774          0          0       16640          0           0.00         0.00 tosa_rescale_default_67 
+
+Network summary for out
+Accelerator configuration                Ethos_U55_64
+System configuration                       My_Sys_Cfg
+Memory mode                        My_Mem_Mode_Parent
+Accelerator clock                                 400 MHz
+Design peak SRAM bandwidth                       2.98 GB/s
+Design peak Off-chip Flash bandwidth             0.05 GB/s
+
+Total SRAM used                                582.88 KiB
+Total Off-chip Flash used                     1706.28 KiB
+
+CPU operators = 0 (0.0%)
+NPU operators = 122 (100.0%)
+
+Average SRAM bandwidth                           0.93 GB/s
+Input   SRAM bandwidth                           9.75 MB/batch
+Weight  SRAM bandwidth                          12.59 MB/batch
+Output  SRAM bandwidth                           5.92 MB/batch
+Total   SRAM bandwidth                          28.55 MB/batch
+Total   SRAM bandwidth            per input     28.55 MB/inference (batch size 1)
+
+Average Off-chip Flash bandwidth                 0.06 GB/s
+Input   Off-chip Flash bandwidth                 0.09 MB/batch
+Weight  Off-chip Flash bandwidth                 1.65 MB/batch
+Output  Off-chip Flash bandwidth                 0.00 MB/batch
+Total   Off-chip Flash bandwidth                 1.75 MB/batch
+Total   Off-chip Flash bandwidth  per input      1.75 MB/inference (batch size 1)
+
+Neural network macs                         364078624 MACs/batch
+
+Info: The numbers below are internal compiler estimates.
+For performance numbers the compiled network should be run on an FVP Model or FPGA.
+
+Network Tops/s                                   0.02 Tops/s
+
+NPU cycles                                   11857896 cycles/batch
+SRAM Access cycles                            1822165 cycles/batch
+DRAM Access cycles                                  0 cycles/batch
+On-chip Flash Access cycles                         0 cycles/batch
+Off-chip Flash Access cycles                  6585040 cycles/batch
+Total cycles                                 12259396 cycles/batch
+
+Batch Inference time                30.65 ms,   32.63 inferences/s (batch size 1)
+

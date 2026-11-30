@@ -1,0 +1,4 @@
+W1120 16:42:27.558000 7 torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1120 16:42:28.544000 7 torch/utils/_pytree.py:630] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Compiling quantized PT2: /home/mokuroo/documents/python/pt2pte_toolchain/artifacts/yolo_hand_pose_1024_split/intermediate/yolo_hand_pose_dedicated_128k_MPS4_pt2e.pt2
+Performance log: /home/mokuroo/documents/himax_test/artifacts/pose-deployment/executorch/fvp/int8-cpu-amax/hand_pose_int8_cpu_amax_u55-64_My_Mem_M_128KiB_048ac2a5/20261120-164229-106133/hand_pose_int8_cpu_amax_u55-64_My_Mem_M_128KiB_048ac2a5.performance.log

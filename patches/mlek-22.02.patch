@@ -1,0 +1,545 @@
+--- a/download_dependencies.py
++++ b/download_dependencies.py
+@@ -15,20 +15,20 @@
+ #  See the License for the specific language governing permissions and
+ #  limitations under the License.
+ 
+-# The script does effectively the same as "git submodule update --init" command.
+-
++"""This script does effectively the same as "git submodule update --init" command."""
+ import logging
+-import os
+ import sys
+ import tarfile
+ import tempfile
+ from urllib.request import urlopen
+ from zipfile import ZipFile
++from pathlib import Path
+ 
+-tf = "https://github.com/tensorflow/tflite-micro/archive/1a0287fc5fa81fa6aa1dcfb0c5b2e01f74164393.zip"
+-cmsis = "https://github.com/ARM-software/CMSIS_5/archive/9b5df640c777563919affb4e9201c96c657adbb2.zip"
+-ethos_u_core_driver = "https://git.mlplatform.org/ml/ethos-u/ethos-u-core-driver.git/snapshot/ethos-u-core-driver-22.02.tar.gz"
+-ethos_u_core_platform = "https://git.mlplatform.org/ml/ethos-u/ethos-u-core-platform.git/snapshot/ethos-u-core-platform-22.02.tar.gz"
++TF = "https://github.com/tensorflow/tflite-micro/archive/02715237c1fc0a23f465226364d206277f54ebce.zip"
++CMSIS = "https://github.com/ARM-software/CMSIS_5/archive/29615088b12e3ba8ce50d316cf7f38c1bd7fc620.zip"
++ETHOS_U_CORE_DRIVER = "https://gitlab.arm.com/artificial-intelligence/ethos-u/ethos-u-core-driver/-/archive/22.05-rc2/ethos-u-core-driver-22.05-rc2.tar.gz"
++ETHOS_U_CORE_PLATFORM = "https://gitlab.arm.com/artificial-intelligence/ethos-u/ethos-u-core-platform/-/archive/22.05/ethos-u-core-platform-22.05.tar.gz"
++
+ 
+ def download(url_file: str, post_process=None):
+     with urlopen(url_file) as response, tempfile.NamedTemporaryFile() as temp:
+@@ -46,10 +46,10 @@
+             archive_path.filename = archive_path.filename[archive_path.filename.find("/") + 1:]
+             if archive_path.filename:
+                 z.extract(archive_path, to_path)
+-                target_path = os.path.join(to_path, archive_path.filename)
++                target_path = to_path / archive_path.filename
+                 attr = archive_path.external_attr >> 16
+                 if attr != 0:
+-                    os.chmod(target_path, attr)
++                    target_path.chmod(attr)
+ 
+ 
+ def untar(file, to_path):
+@@ -63,29 +63,25 @@
+                 z.extract(archive_path, to_path)
+ 
+ 
+-def main(dependencies_path: str):
++def main(dependencies_path: Path):
+ 
+-    download(cmsis,
+-             lambda file: unzip(file.name,
+-                                to_path=os.path.join(dependencies_path, "cmsis")))
+-    download(ethos_u_core_driver,
+-             lambda file: untar(file.name,
+-                                to_path=os.path.join(dependencies_path, "core-driver")))
+-    download(ethos_u_core_platform,
+-             lambda file: untar(file.name,
+-                                to_path=os.path.join(dependencies_path, "core-platform")))
+-    download(tf,
+-             lambda file: unzip(file.name,
+-                                to_path=os.path.join(dependencies_path, "tensorflow")))
++    download(CMSIS,
++             lambda file: unzip(file.name, to_path=dependencies_path / "cmsis"))
++    download(ETHOS_U_CORE_DRIVER,
++             lambda file: untar(file.name, to_path=dependencies_path / "core-driver"))
++    download(ETHOS_U_CORE_PLATFORM,
++             lambda file: untar(file.name, to_path=dependencies_path / "core-platform"))
++    download(TF,
++             lambda file: unzip(file.name, to_path=dependencies_path / "tensorflow"))
+ 
+ 
+ if __name__ == '__main__':
+     logging.basicConfig(filename='download_dependencies.log', level=logging.DEBUG, filemode='w')
+     logging.getLogger().addHandler(logging.StreamHandler(sys.stdout))
+ 
+-    download_dir = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "dependencies"))
++    download_dir = Path(__file__).parent.resolve() / "dependencies"
+ 
+-    if os.path.isdir(download_dir):
++    if download_dir.is_dir():
+         logging.info(f'{download_dir} exists. Skipping download.')
+     else:
+         main(download_dir)
+--- a/set_up_default_resources.py
++++ b/set_up_default_resources.py
+@@ -370,7 +370,7 @@
+     )
+ 
+     metadata_dict = dict()
+-    vela_version = "3.3.0"
++    vela_version = "3.9.0"
+ 
+     setup_script_hash_verified = False
+     setup_script_hash = get_md5sum_for_file(os.path.abspath(__file__))
+@@ -400,7 +400,8 @@
+                             metadata_dict.get('set_up_script_md5sum') == setup_script_hash)
+         else:
+             raise
+-
++    #command = "unzip ../env.zip -d ./resources_downloaded/"
++    #call_command(command)
+     # 1.2 Does the virtual environment exist?
+     env_python = str(
+         os.path.abspath(os.path.join(download_dir, "env", "bin", "python3"))
+--- a/source/application/main/include/ClassificationResult.hpp
++++ b/source/application/main/include/ClassificationResult.hpp
+@@ -18,7 +18,7 @@
+ #define CLASSIFICATION_RESULT_HPP
+ 
+ #include <string>
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ 
+--- a/source/application/main/include/Classifier.hpp
++++ b/source/application/main/include/Classifier.hpp
+@@ -21,7 +21,7 @@
+ #include "TensorFlowLiteMicro.hpp"
+ 
+ #include <vector>
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ 
+--- a/source/profiler/include/Profiler.hpp
++++ b/source/profiler/include/Profiler.hpp
+@@ -22,7 +22,7 @@
+ #include <string>
+ #include <map>
+ #include <vector>
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ 
+--- a/source/use_case/ad/include/AdMelSpectrogram.hpp
++++ b/source/use_case/ad/include/AdMelSpectrogram.hpp
+@@ -18,7 +18,7 @@
+ #define ADMELSPECTROGRAM_HPP
+ 
+ #include "MelSpectrogram.hpp"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ namespace audio {
+--- a/source/use_case/ad/include/AdModel.hpp
++++ b/source/use_case/ad/include/AdModel.hpp
+@@ -18,7 +18,7 @@
+ #define AD_MODEL_HPP
+ 
+ #include "Model.hpp"
+-
++#include <cstdint>
+ extern const int g_FrameLength;
+ extern const int g_FrameStride;
+ extern const float g_ScoreThreshold;
+--- a/source/use_case/ad/include/UseCaseHandler.hpp
++++ b/source/use_case/ad/include/UseCaseHandler.hpp
+@@ -17,7 +17,7 @@
+ #ifndef AD_EVT_HANDLER_H
+ #define AD_EVT_HANDLER_H
+ #include "AppContext.hpp"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+     /**
+--- a/source/use_case/asr/include/AsrClassifier.hpp
++++ b/source/use_case/asr/include/AsrClassifier.hpp
+@@ -18,7 +18,7 @@
+ #define ASR_CLASSIFIER_HPP
+ 
+ #include "Classifier.hpp"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ 
+--- a/source/use_case/asr/include/AsrResult.hpp
++++ b/source/use_case/asr/include/AsrResult.hpp
+@@ -20,7 +20,7 @@
+ #include "ClassificationResult.hpp"
+ 
+ #include <vector>
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ namespace asr {
+--- a/source/use_case/asr/include/UseCaseHandler.hpp
++++ b/source/use_case/asr/include/UseCaseHandler.hpp
+@@ -18,7 +18,7 @@
+ #define ASR_EVT_HANDLER_HPP
+ 
+ #include "AppContext.hpp"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ 
+--- a/source/use_case/asr/include/Wav2LetterMfcc.hpp
++++ b/source/use_case/asr/include/Wav2LetterMfcc.hpp
+@@ -18,7 +18,7 @@
+ #define ASR_WAV2LETTER_MFCC_HPP
+ 
+ #include "Mfcc.hpp"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ namespace audio {
+--- a/source/use_case/asr/include/Wav2LetterModel.hpp
++++ b/source/use_case/asr/include/Wav2LetterModel.hpp
+@@ -18,7 +18,7 @@
+ #define ASR_WAV2LETTER_MODEL_HPP
+ 
+ #include "Model.hpp"
+-
++#include <cstdint>
+ extern const int g_FrameLength;
+ extern const int g_FrameStride;
+ extern const float g_ScoreThreshold;
+--- a/source/use_case/asr/include/Wav2LetterPostprocess.hpp
++++ b/source/use_case/asr/include/Wav2LetterPostprocess.hpp
+@@ -19,7 +19,7 @@
+ 
+ #include "TensorFlowLiteMicro.hpp" /* TensorFlow headers. */
+ #include "log_macros.h"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ namespace audio {
+--- a/source/use_case/asr/include/Wav2LetterPreprocess.hpp
++++ b/source/use_case/asr/include/Wav2LetterPreprocess.hpp
+@@ -22,7 +22,7 @@
+ #include "AudioUtils.hpp"
+ #include "DataStructures.hpp"
+ #include "log_macros.h"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ namespace audio {
+--- a/source/use_case/img_class/include/MobileNetModel.hpp
++++ b/source/use_case/img_class/include/MobileNetModel.hpp
+@@ -18,7 +18,7 @@
+ #define IMG_CLASS_MOBILENETMODEL_HPP
+ 
+ #include "Model.hpp"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ 
+--- a/source/use_case/img_class/include/UseCaseHandler.hpp
++++ b/source/use_case/img_class/include/UseCaseHandler.hpp
+@@ -18,7 +18,7 @@
+ #define IMG_CLASS_EVT_HANDLER_HPP
+ 
+ #include "AppContext.hpp"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ 
+--- a/source/use_case/inference_runner/include/TestModel.hpp
++++ b/source/use_case/inference_runner/include/TestModel.hpp
+@@ -18,7 +18,7 @@
+ #define INF_RUNNER_TESTMODEL_HPP
+ 
+ #include "Model.hpp"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ 
+--- a/source/use_case/inference_runner/include/UseCaseHandler.hpp
++++ b/source/use_case/inference_runner/include/UseCaseHandler.hpp
+@@ -18,7 +18,7 @@
+ #define INF_RUNNER_EVT_HANDLER_HPP
+ 
+ #include "AppContext.hpp"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ 
+--- a/source/use_case/kws/include/KwsResult.hpp
++++ b/source/use_case/kws/include/KwsResult.hpp
+@@ -20,7 +20,7 @@
+ #include "ClassificationResult.hpp"
+ 
+ #include <vector>
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ namespace kws {
+--- a/source/use_case/kws/include/MicroNetKwsMfcc.hpp
++++ b/source/use_case/kws/include/MicroNetKwsMfcc.hpp
+@@ -18,7 +18,7 @@
+ #define KWS_MICRONET_MFCC_HPP
+ 
+ #include "Mfcc.hpp"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ namespace audio {
+--- a/source/use_case/kws/include/MicroNetKwsModel.hpp
++++ b/source/use_case/kws/include/MicroNetKwsModel.hpp
+@@ -18,7 +18,7 @@
+ #define KWS_MICRONETMODEL_HPP
+ 
+ #include "Model.hpp"
+-
++#include <cstdint>
+ extern const int g_FrameLength;
+ extern const int g_FrameStride;
+ extern const float g_ScoreThreshold;
+--- a/source/use_case/kws/include/UseCaseHandler.hpp
++++ b/source/use_case/kws/include/UseCaseHandler.hpp
+@@ -18,7 +18,7 @@
+ #define KWS_EVT_HANDLER_HPP
+ 
+ #include "AppContext.hpp"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ 
+--- a/source/use_case/kws_asr/include/AsrClassifier.hpp
++++ b/source/use_case/kws_asr/include/AsrClassifier.hpp
+@@ -18,7 +18,7 @@
+ #define ASR_CLASSIFIER_HPP
+ 
+ #include "Classifier.hpp"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ 
+--- a/source/use_case/kws_asr/include/AsrResult.hpp
++++ b/source/use_case/kws_asr/include/AsrResult.hpp
+@@ -20,7 +20,7 @@
+ #include "ClassificationResult.hpp"
+ 
+ #include <vector>
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ namespace asr {
+--- a/source/use_case/kws_asr/include/KwsResult.hpp
++++ b/source/use_case/kws_asr/include/KwsResult.hpp
+@@ -20,7 +20,7 @@
+ #include "ClassificationResult.hpp"
+ 
+ #include <vector>
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ namespace kws {
+--- a/source/use_case/kws_asr/include/MicroNetKwsMfcc.hpp
++++ b/source/use_case/kws_asr/include/MicroNetKwsMfcc.hpp
+@@ -18,7 +18,7 @@
+ #define KWS_ASR_MICRONET_MFCC_HPP
+ 
+ #include "Mfcc.hpp"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ namespace audio {
+--- a/source/use_case/kws_asr/include/MicroNetKwsModel.hpp
++++ b/source/use_case/kws_asr/include/MicroNetKwsModel.hpp
+@@ -18,7 +18,7 @@
+ #define KWS_ASR_MICRONETMODEL_HPP
+ 
+ #include "Model.hpp"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ namespace kws {
+--- a/source/use_case/kws_asr/include/OutputDecode.hpp
++++ b/source/use_case/kws_asr/include/OutputDecode.hpp
+@@ -18,7 +18,7 @@
+ #define KWS_ASR_OUTPUT_DECODE_HPP
+ 
+ #include "AsrClassifier.hpp"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ namespace audio {
+--- a/source/use_case/kws_asr/include/UseCaseHandler.hpp
++++ b/source/use_case/kws_asr/include/UseCaseHandler.hpp
+@@ -18,7 +18,7 @@
+ #define KWS_ASR_EVT_HANDLER_HPP
+ 
+ #include "AppContext.hpp"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ 
+--- a/source/use_case/kws_asr/include/Wav2LetterMfcc.hpp
++++ b/source/use_case/kws_asr/include/Wav2LetterMfcc.hpp
+@@ -18,7 +18,7 @@
+ #define KWS_ASR_WAV2LET_MFCC_HPP
+ 
+ #include "Mfcc.hpp"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ namespace audio {
+--- a/source/use_case/kws_asr/include/Wav2LetterModel.hpp
++++ b/source/use_case/kws_asr/include/Wav2LetterModel.hpp
+@@ -18,7 +18,7 @@
+ #define KWS_ASR_WAV2LETTER_MODEL_HPP
+ 
+ #include "Model.hpp"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ namespace asr {
+--- a/source/use_case/kws_asr/include/Wav2LetterPostprocess.hpp
++++ b/source/use_case/kws_asr/include/Wav2LetterPostprocess.hpp
+@@ -18,7 +18,7 @@
+ #define KWS_ASR_WAV2LET_POSTPROC_HPP
+ 
+ #include "TensorFlowLiteMicro.hpp" /* TensorFlow headers */
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ namespace audio {
+--- a/source/use_case/kws_asr/include/Wav2LetterPreprocess.hpp
++++ b/source/use_case/kws_asr/include/Wav2LetterPreprocess.hpp
+@@ -22,7 +22,7 @@
+ #include "AudioUtils.hpp"
+ #include "DataStructures.hpp"
+ #include "log_macros.h"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ namespace audio {
+--- a/source/use_case/noise_reduction/include/RNNoiseModel.hpp
++++ b/source/use_case/noise_reduction/include/RNNoiseModel.hpp
+@@ -18,7 +18,7 @@
+ #define RNNOISE_MODEL_HPP
+ 
+ #include "Model.hpp"
+-
++#include <cstdint>
+ extern const uint32_t g_NumInputFeatures;
+ extern const uint32_t g_FrameLength;
+ extern const uint32_t g_FrameStride;
+--- a/source/use_case/noise_reduction/include/UseCaseHandler.hpp
++++ b/source/use_case/noise_reduction/include/UseCaseHandler.hpp
+@@ -19,7 +19,7 @@
+ 
+ #include "AppContext.hpp"
+ #include "Model.hpp"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ 
+--- a/source/use_case/object_detection/include/DetectionResult.hpp
++++ b/source/use_case/object_detection/include/DetectionResult.hpp
+@@ -17,7 +17,7 @@
+ #ifndef DETECTION_RESULT_HPP
+ #define DETECTION_RESULT_HPP
+ 
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ namespace object_detection {
+--- a/source/use_case/object_detection/include/DetectorPostProcessing.hpp
++++ b/source/use_case/object_detection/include/DetectorPostProcessing.hpp
+@@ -21,7 +21,7 @@
+ #include "ImageUtils.hpp"
+ #include "DetectionResult.hpp"
+ #include "YoloFastestModel.hpp"
+-
++#include <cstdint>
+ #include <forward_list>
+ 
+ namespace arm {
+--- a/source/use_case/object_detection/include/UseCaseHandler.hpp
++++ b/source/use_case/object_detection/include/UseCaseHandler.hpp
+@@ -18,7 +18,7 @@
+ #define OBJ_DET_HANDLER_HPP
+ 
+ #include "AppContext.hpp"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ 
+--- a/source/use_case/object_detection/include/YoloFastestModel.hpp
++++ b/source/use_case/object_detection/include/YoloFastestModel.hpp
+@@ -18,7 +18,7 @@
+ #define YOLO_FASTEST_MODEL_HPP
+ 
+ #include "Model.hpp"
+-
++#include <cstdint>
+ extern const int originalImageSize;
+ extern const int channelsImageDisplayed;
+ extern const float anchor1[];
+--- a/source/use_case/vww/include/UseCaseHandler.hpp
++++ b/source/use_case/vww/include/UseCaseHandler.hpp
+@@ -18,7 +18,7 @@
+ #define VISUAL_WAKE_WORD_HANDLER_HPP
+ 
+ #include "AppContext.hpp"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ 
+--- a/source/use_case/vww/include/VisualWakeWordModel.hpp
++++ b/source/use_case/vww/include/VisualWakeWordModel.hpp
+@@ -18,7 +18,7 @@
+ #define VISUAL_WAKE_WORD_MODEL_HPP
+ 
+ #include "Model.hpp"
+-
++#include <cstdint>
+ namespace arm {
+ namespace app {
+ 

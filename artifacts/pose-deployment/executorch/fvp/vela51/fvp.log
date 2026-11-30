@@ -1,0 +1,9 @@
+
+    Ethos-U rev 136b7d75 --- Apr  8 2024 21:45:17
+    (C) COPYRIGHT 2019-2024 Arm Limited
+    ALL RIGHTS RESERVED
+
+[critical][u_dut.u_npu.u_npu_cc.u_npu_cc_tsu.proc][26733111 ns] Op=4: Invalid data type, ifm=5 ofm=3
+
+Info: /OSCI/SystemC: Simulation stopped by user.
+[warning ][main@0][27685761 ns] Simulation stopped by user

@@ -1,0 +1,63 @@
+{
+  "mixed": {
+    "source": "/mnt/c/Users/MC/Documents/mlek-client/ml-embedded-evaluation-kit/resources_downloaded/yolov8_pose/hand_pose_u85-1024-ded-384KiB-mixed-20261117/hand_pose_mixed_pt2e.pt2",
+    "activation_quantization_nodes_by_dtype": {
+      "torch.int8": 134,
+      "torch.int16": 90
+    },
+    "shapes": [
+      [
+        1,
+        4,
+        1029
+      ],
+      [
+        1,
+        1,
+        1029
+      ],
+      [
+        1,
+        42,
+        1029
+      ],
+      [
+        1,
+        21,
+        1029
+      ]
+    ],
+    "peak_score": 0.9422146677970886,
+    "candidate_index": 1003
+  },
+  "control": {
+    "source": "/home/mokuroo/documents/python/pt2pte_toolchain/artifacts/yolo_hand_pose_1024_split/intermediate/yolo_hand_pose_dedicated_128k_MPS4_pt2e.pt2",
+    "activation_quantization_nodes_by_dtype": {
+      "torch.int8": 217
+    },
+    "shapes": [
+      [
+        1,
+        4,
+        1029
+      ],
+      [
+        1,
+        1,
+        1029
+      ],
+      [
+        1,
+        42,
+        1029
+      ],
+      [
+        1,
+        21,
+        1029
+      ]
+    ],
+    "peak_score": 0.9346769452095032,
+    "candidate_index": 885
+  }
+}

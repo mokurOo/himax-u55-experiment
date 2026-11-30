@@ -1,0 +1,381 @@
+904505 modify 2023-11-17
+WE2 Image Gen LOCAL Tool Ver: 0 . 11 . 1
+platform.system = Linux
+CHECK ALL SETTING...... 
+key <bootloader> part_type <0> enable <exec_addr> setting
+key <2nd_bootloader> part_type <1> enable <exec_addr> setting
+
+BOOTLOADER_PROCESSING
+Output image: /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_2nd_bootloader.bin
+***************** Add secureboot certificate header *****************
+2nd_bootloader flash addr: 0x00001000
+create_image_tbl file_name =/tmp/tmp.DiNzdvaSgF/common/2ndbl/EPII_FW_2NDBL_arm_epii_evb.bin
+create_image_tbl sram_addr =0x3401f000, flash_addr=0x3a0014ac, enc_flag=0
+sec_attr scheme = ICV
+Hx key cert: /tmp/tmp.DiNzdvaSgF/secureboot_tool/cert/ICVSBKey1.crt
+input file : Images.txt
+/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_2nd_bootloader.bin
+input base name : Images.txt
+[31msec_format = BLP[0m
+2026-11-20 11:36:49,101 - Content Certificate Generation Utility started (Logging to sb_content_cert.log)
+2026-11-20 11:36:49,101 - Parsing config file: cert/cfg/ICVSBContent.cfg
+2026-11-20 11:36:49,101 - Parsed config items:
+cert-keypair:	cert/key/ICVSBContent.pem
+cert-keypair-pwd:	cert/key/ICVSBContent.pwd
+load-verify-scheme:	0
+crypto-type:	0
+aes-ce-id:	0
+aes-enc-key:	cert/key/KCEICV.txt
+images-table:	cert/Images.txt
+nvcounter-val:	1
+cert-pkg:	cert/ICVSBContent.crt
+2026-11-20 11:36:49,102 - **** Creating Content Certificate ****
+2026-11-20 11:36:49,105 - **** Certificate file (context) creation has been completed successfully ****
+[96mfile path = /tmp/tmp.DiNzdvaSgF/common/2ndbl/[0m
+[31mboot_plain              /tmp/tmp.DiNzdvaSgF/common/2ndbl/EPII_FW_2NDBL_arm_epii_evb.bin[0m
+[31mboot                    /tmp/tmp.DiNzdvaSgF/common/2ndbl/EPII_FW_2NDBL_arm_epii_evb.bin[0m
+[31msecboot_cert_file       /tmp/tmp.DiNzdvaSgF/common/2ndbl/sign_formal_EPII_FW_2NDBL_arm_epii_evb.bin[0m
+boot list length = 1
+['/tmp/tmp.DiNzdvaSgF/common/2ndbl/EPII_FW_2NDBL_arm_epii_evb.bin']
+Copy file from [/tmp/tmp.DiNzdvaSgF/common/2ndbl/sign_formal_EPII_FW_2NDBL_arm_epii_evb.bin] to [/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_2nd_bootloader.bin] done
+exit status code: 0
+signed (or raw sec type) file name = sign_formal_2nd_bootloader.bin
+AddFlashAlignPadding
+Output image: /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_2nd_bootloader.bin
+Output image: /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_bootloader.bin
+***************** Add secureboot certificate header *****************
+bootloader flash addr: 0x00014000
+create_image_tbl file_name =/tmp/tmp.DiNzdvaSgF/common/bl/EPII_FW_BL_arm_epii_evb_xtal24rc96rc32k.bin
+create_image_tbl sram_addr =0x34005000, flash_addr=0x3a0144ac, enc_flag=0
+sec_attr scheme = ICV
+Hx key cert: /tmp/tmp.DiNzdvaSgF/secureboot_tool/cert/ICVSBKey1.crt
+input file : Images.txt
+/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_bootloader.bin
+input base name : Images.txt
+[31msec_format = BLP[0m
+2026-11-20 11:36:49,385 - Content Certificate Generation Utility started (Logging to sb_content_cert.log)
+2026-11-20 11:36:49,385 - Parsing config file: cert/cfg/ICVSBContent.cfg
+2026-11-20 11:36:49,386 - Parsed config items:
+cert-keypair:	cert/key/ICVSBContent.pem
+cert-keypair-pwd:	cert/key/ICVSBContent.pwd
+load-verify-scheme:	0
+crypto-type:	0
+aes-ce-id:	0
+aes-enc-key:	cert/key/KCEICV.txt
+images-table:	cert/Images.txt
+nvcounter-val:	1
+cert-pkg:	cert/ICVSBContent.crt
+2026-11-20 11:36:49,386 - **** Creating Content Certificate ****
+2026-11-20 11:36:49,391 - **** Certificate file (context) creation has been completed successfully ****
+[96mfile path = /tmp/tmp.DiNzdvaSgF/common/bl/[0m
+[31mboot_plain              /tmp/tmp.DiNzdvaSgF/common/bl/EPII_FW_BL_arm_epii_evb_xtal24rc96rc32k.bin[0m
+[31mboot                    /tmp/tmp.DiNzdvaSgF/common/bl/EPII_FW_BL_arm_epii_evb_xtal24rc96rc32k.bin[0m
+[31msecboot_cert_file       /tmp/tmp.DiNzdvaSgF/common/bl/sign_formal_EPII_FW_BL_arm_epii_evb_xtal24rc96rc32k.bin[0m
+boot list length = 1
+['/tmp/tmp.DiNzdvaSgF/common/bl/EPII_FW_BL_arm_epii_evb_xtal24rc96rc32k.bin']
+Copy file from [/tmp/tmp.DiNzdvaSgF/common/bl/sign_formal_EPII_FW_BL_arm_epii_evb_xtal24rc96rc32k.bin] to [/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_bootloader.bin] done
+exit status code: 0
+signed (or raw sec type) file name = sign_formal_bootloader.bin
+AddFlashAlignPadding
+Output image: /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_bootloader.bin
+
+APP_IMG_PREPROCESSING
+
+APP_IMG_PARTITION
+<app_info_key>: cm55m_s_application
+#######################
+code_rodata_items = 1, data_begin_items = 1
+#######################
+
+section_key = "IDX0_.table"
+section_item['output'] = output_case1_sec_wlcsp/inter_files/cm55m_s_application_idx0_.table.bin
+section type = 1
+
+section_len = 1984, raw_div = 4026530644, div_cnt = 1, vma_offset = 0
+not over division section_number = 1, parition_cnt = 1, part_align=0, sbs_payload=1984
+
+section_key = "IDX1_.text"
+section_item['output'] = output_case1_sec_wlcsp/inter_files/cm55m_s_application_idx1_.text.bin
+section type = 0
+
+section_len = 159048, raw_div = 4026530644, div_cnt = 1, vma_offset = 0
+not over division section_number = 2, parition_cnt = 1, part_align=0, sbs_payload=159048
+
+section_key = "IDX2_.rodata"
+section_item['output'] = output_case1_sec_wlcsp/inter_files/cm55m_s_application_idx2_.rodata.bin
+section type = 1
+
+section_len = 22708, raw_div = 4026530644, div_cnt = 1, vma_offset = 0
+not over division section_number = 3, parition_cnt = 1, part_align=0, sbs_payload=22708
+
+section_key = "IDX3_.ARM.exidx"
+section_item['output'] = output_case1_sec_wlcsp/inter_files/cm55m_s_application_idx3_.arm.exidx.bin
+section type = 1
+
+section_len = 8, raw_div = 4026530644, div_cnt = 1, vma_offset = 0
+not over division section_number = 4, parition_cnt = 1, part_align=0, sbs_payload=8
+
+section_key = "IDX4_.copy.table"
+section_item['output'] = output_case1_sec_wlcsp/inter_files/cm55m_s_application_idx4_.copy.table.bin
+section type = 2
+
+section_len = 12, raw_div = 4026530644, div_cnt = 1, vma_offset = 0
+not over division section_number = 1, parition_cnt = 2, part_align=0, sbs_payload=12
+
+section_key = "IDX5_.data"
+section_item['output'] = output_case1_sec_wlcsp/inter_files/cm55m_s_application_idx5_.data.bin
+section type = 2
+
+section_len = 1604, raw_div = 4026530644, div_cnt = 1, vma_offset = 0
+not over division section_number = 2, parition_cnt = 2, part_align=0, sbs_payload=1604
+
+section_key = "IDX6_.zero.table"
+section_item['output'] = output_case1_sec_wlcsp/inter_files/cm55m_s_application_idx6_.zero.table.bin
+section type = 2
+
+section_len = 8, raw_div = 4026530644, div_cnt = 1, vma_offset = 0
+not over division section_number = 3, parition_cnt = 2, part_align=0, sbs_payload=8
+
+>>>> max_parition_cnt = 2, code_rodata_sect_cnt = 4, data_sect_cnt = 3
+create_image_tbl file_name =/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p1_s1.img
+create_image_tbl sram_addr =0x10000000, flash_addr=0x3a029548, enc_flag=0
+create_image_tbl file_name =/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p1_s2.img
+create_image_tbl sram_addr =0x100007c0, flash_addr=0x3a029d08, enc_flag=0
+create_image_tbl file_name =/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p1_s3.img
+create_image_tbl sram_addr =0x30000000, flash_addr=0x3a050a50, enc_flag=0
+create_image_tbl file_name =/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p1_s4.img
+create_image_tbl sram_addr =0x10027508, flash_addr=0x3a056304, enc_flag=0
+***************** Add secureboot certificate header *****************
+### output_file: /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_cm55m_s_application_p1.img
+sec_attr scheme = ICV
+Hx key cert: /tmp/tmp.DiNzdvaSgF/secureboot_tool/cert/ICVSBKey1.crt
+input file : Images.txt
+/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_cm55m_s_application_p1.img
+input base name : Images.txt
+[31msec_format = BLP[0m
+2026-11-20 11:36:49,725 - Content Certificate Generation Utility started (Logging to sb_content_cert.log)
+2026-11-20 11:36:49,725 - Parsing config file: cert/cfg/ICVSBContent.cfg
+2026-11-20 11:36:49,726 - Parsed config items:
+cert-keypair:	cert/key/ICVSBContent.pem
+cert-keypair-pwd:	cert/key/ICVSBContent.pwd
+load-verify-scheme:	0
+crypto-type:	0
+aes-ce-id:	0
+aes-enc-key:	cert/key/KCEICV.txt
+images-table:	cert/Images.txt
+nvcounter-val:	1
+cert-pkg:	cert/ICVSBContent.crt
+2026-11-20 11:36:49,726 - **** Creating Content Certificate ****
+2026-11-20 11:36:49,732 - **** Certificate file (context) creation has been completed successfully ****
+[96mfile path = /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/[0m
+[31mboot_plain              /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p1_s1.img[0m
+[31mboot                    /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p1_s1.img[0m
+[31msecboot_cert_file       /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_cm55m_s_application_p1_s1.img[0m
+[96mfile path = /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/[0m
+[31mboot_plain              /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p1_s2.img[0m
+[31mboot                    /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p1_s2.img[0m
+[31msecboot_cert_file       /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_cm55m_s_application_p1_s2.img[0m
+[96mfile path = /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/[0m
+[31mboot_plain              /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p1_s3.img[0m
+[31mboot                    /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p1_s3.img[0m
+[31msecboot_cert_file       /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_cm55m_s_application_p1_s3.img[0m
+[96mfile path = /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/[0m
+[31mboot_plain              /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p1_s4.img[0m
+[31mboot                    /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p1_s4.img[0m
+[31msecboot_cert_file       /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_cm55m_s_application_p1_s4.img[0m
+boot list length = 4
+['/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p1_s1.img', '/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p1_s2.img', '/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p1_s3.img', '/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p1_s4.img']
+Copy file from [/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_cm55m_s_application_p1_s4.img] to [/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_cm55m_s_application_p1.img] done
+exit status code: 0
+signed (or raw sec type) file name = sign_formal_cm55m_s_application_p1.img
+AddFlashAlignPadding
+/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_cm55m_s_application_p1.img
+create_image_tbl file_name =/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p2_s1.img
+create_image_tbl sram_addr =0x10027510, flash_addr=0x3a057514, enc_flag=0
+create_image_tbl file_name =/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p2_s2.img
+create_image_tbl sram_addr =0x300058b8, flash_addr=0x3a057520, enc_flag=0
+create_image_tbl file_name =/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p2_s3.img
+create_image_tbl sram_addr =0x1002751c, flash_addr=0x3a057b64, enc_flag=0
+***************** Add secureboot certificate header *****************
+### output_file: /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_cm55m_s_application_p2.img
+sec_attr scheme = ICV
+Hx key cert: /tmp/tmp.DiNzdvaSgF/secureboot_tool/cert/ICVSBKey1.crt
+input file : Images.txt
+/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_cm55m_s_application_p2.img
+input base name : Images.txt
+[31msec_format = BLP[0m
+2026-11-20 11:36:49,989 - Content Certificate Generation Utility started (Logging to sb_content_cert.log)
+2026-11-20 11:36:49,989 - Parsing config file: cert/cfg/ICVSBContent.cfg
+2026-11-20 11:36:49,990 - Parsed config items:
+cert-keypair:	cert/key/ICVSBContent.pem
+cert-keypair-pwd:	cert/key/ICVSBContent.pwd
+load-verify-scheme:	0
+crypto-type:	0
+aes-ce-id:	0
+aes-enc-key:	cert/key/KCEICV.txt
+images-table:	cert/Images.txt
+nvcounter-val:	1
+cert-pkg:	cert/ICVSBContent.crt
+2026-11-20 11:36:49,991 - **** Creating Content Certificate ****
+2026-11-20 11:36:49,996 - **** Certificate file (context) creation has been completed successfully ****
+[96mfile path = /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/[0m
+[31mboot_plain              /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p2_s1.img[0m
+[31mboot                    /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p2_s1.img[0m
+[31msecboot_cert_file       /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_cm55m_s_application_p2_s1.img[0m
+[96mfile path = /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/[0m
+[31mboot_plain              /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p2_s2.img[0m
+[31mboot                    /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p2_s2.img[0m
+[31msecboot_cert_file       /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_cm55m_s_application_p2_s2.img[0m
+[96mfile path = /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/[0m
+[31mboot_plain              /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p2_s3.img[0m
+[31mboot                    /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p2_s3.img[0m
+[31msecboot_cert_file       /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_cm55m_s_application_p2_s3.img[0m
+boot list length = 3
+['/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p2_s1.img', '/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p2_s2.img', '/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/cm55m_s_application_p2_s3.img']
+Copy file from [/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_cm55m_s_application_p2_s3.img] to [/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_cm55m_s_application_p2.img] done
+exit status code: 0
+signed (or raw sec type) file name = sign_formal_cm55m_s_application_p2.img
+AddFlashAlignPadding
+/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_cm55m_s_application_p2.img
+Output image: output_case1_sec_wlcsp/cm55m_s_application.img
+There is no cfg or model section
+
+SEC_MEM_PREPROCESSING
+start_addr: 0x00000000, end_addr: 0x0003ffff
+start_addr: 0x20000000, end_addr: 0x2003ffff
+start_addr: 0x24000000, end_addr: 0x240fffff
+start_addr: 0x24100000, end_addr: 0x241fffff
+start_addr: 0x26000000, end_addr: 0x2605ffff
+start_addr: 0x2a000000, end_addr: 0x2affffff
+
+SEC MEM GEN DONE...
+
+SEC_MEM_PROCESSING
+
+SEC_MEM_PREPROCESSING_OTA
+start_addr: 0x00000000, end_addr: 0x0003ffff
+start_addr: 0x20000000, end_addr: 0x2003ffff
+start_addr: 0x24000000, end_addr: 0x240fffff
+start_addr: 0x24100000, end_addr: 0x241fffff
+start_addr: 0x26000000, end_addr: 0x2605ffff
+start_addr: 0x2a000000, end_addr: 0x2affffff
+
+SEC MEM GEN DONE...
+
+SEC_MEM_PROCESSING_OTA
+
+HX_MEM_DESCRIPTOR_PROCESSING
+Support: bootloader- part_1
+Support: 2nd_bootloader- part_2
+Support: hx_memory_descriptor- part_3
+Support: hx_memory_descriptor_ota- part_4
+Support: cm55m_s_application- part_5
+Support: cm55m_s_application- part_6
+['part_0'] mem_list: [81920, 163839] (bootloader)
+['part_1'] mem_list: [4096, 81919] (2nd_bootloader)
+['part_2'] mem_list: [0, 4095] (hx_memory_descriptor)
+['part_3'] mem_list: [163840, 167935] (hx_memory_descriptor_ota)
+['part_4'] mem_list: [167936, 356351] (cm55m_s_application)
+['part_5'] mem_list: [356352, 360447] (cm55m_s_application)
+header
+part_1
+part_2
+part_3
+part_4
+part_5
+part_6
+***************** Add secureboot certificate header *****************
+create_image_tbl file_name =/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/hx_layout.bin
+create_image_tbl sram_addr =0x34000000, flash_addr=0x3a0004ac, enc_flag=0
+sec_attr scheme = ICV
+Hx key cert: /tmp/tmp.DiNzdvaSgF/secureboot_tool/cert/ICVSBKey1.crt
+input file : Images.txt
+/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/sign_formal_hx_layout.bin
+input base name : Images.txt
+[31msec_format = BLP[0m
+2026-11-20 11:36:51,114 - Content Certificate Generation Utility started (Logging to sb_content_cert.log)
+2026-11-20 11:36:51,115 - Parsing config file: cert/cfg/ICVSBContent.cfg
+2026-11-20 11:36:51,115 - Parsed config items:
+cert-keypair:	cert/key/ICVSBContent.pem
+cert-keypair-pwd:	cert/key/ICVSBContent.pwd
+load-verify-scheme:	0
+crypto-type:	0
+aes-ce-id:	0
+aes-enc-key:	cert/key/KCEICV.txt
+images-table:	cert/Images.txt
+nvcounter-val:	1
+cert-pkg:	cert/ICVSBContent.crt
+2026-11-20 11:36:51,116 - **** Creating Content Certificate ****
+2026-11-20 11:36:51,121 - **** Certificate file (context) creation has been completed successfully ****
+[96mfile path = /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/[0m
+[31mboot_plain              /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/hx_layout.bin[0m
+[31mboot                    /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/hx_layout.bin[0m
+[31msecboot_cert_file       /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/sign_formal_hx_layout.bin[0m
+boot list length = 1
+['/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/hx_layout.bin']
+exit status code: 0
+signed (or raw sec type) file name = sign_formal_hx_layout.bin
+AddFlashAlignPadding
+Output image: output_case1_sec_wlcsp
+Output reference data: output_case1_sec_wlcsp/layout.xml
+Output reference data: output_case1_sec_wlcsp/layout.json
+header
+part_1
+part_2
+part_3
+part_4
+part_5
+part_6
+***************** Add secureboot certificate header *****************
+create_image_tbl file_name =/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/hx_layout_ota.bin
+create_image_tbl sram_addr =0x34000000, flash_addr=0x3a0284ac, enc_flag=0
+sec_attr scheme = ICV
+Hx key cert: /tmp/tmp.DiNzdvaSgF/secureboot_tool/cert/ICVSBKey1.crt
+input file : Images.txt
+/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/sign_formal_hx_layout_ota.bin
+input base name : Images.txt
+[31msec_format = BLP[0m
+2026-11-20 11:36:51,424 - Content Certificate Generation Utility started (Logging to sb_content_cert.log)
+2026-11-20 11:36:51,425 - Parsing config file: cert/cfg/ICVSBContent.cfg
+2026-11-20 11:36:51,425 - Parsed config items:
+cert-keypair:	cert/key/ICVSBContent.pem
+cert-keypair-pwd:	cert/key/ICVSBContent.pwd
+load-verify-scheme:	0
+crypto-type:	0
+aes-ce-id:	0
+aes-enc-key:	cert/key/KCEICV.txt
+images-table:	cert/Images.txt
+nvcounter-val:	1
+cert-pkg:	cert/ICVSBContent.crt
+2026-11-20 11:36:51,425 - **** Creating Content Certificate ****
+2026-11-20 11:36:51,431 - **** Certificate file (context) creation has been completed successfully ****
+[96mfile path = /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/[0m
+[31mboot_plain              /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/hx_layout_ota.bin[0m
+[31mboot                    /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/hx_layout_ota.bin[0m
+[31msecboot_cert_file       /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/sign_formal_hx_layout_ota.bin[0m
+boot list length = 1
+['/tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/hx_layout_ota.bin']
+exit status code: 0
+signed (or raw sec type) file name = sign_formal_hx_layout_ota.bin
+AddFlashAlignPadding
+Output image: output_case1_sec_wlcsp
+Output reference data: output_case1_sec_wlcsp/layout_ota.xml
+Output reference data: output_case1_sec_wlcsp/layout_ota.json
+
+GEN_WHOLE_IMAGE
+flash address = 0x14000, len of cur data = 0
+img = /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_bootloader.bin
+flash address = 0x1000, len of cur data = 163840
+img = /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_2nd_bootloader.bin
+flash address = 0x0, len of cur data = 163840
+img = /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/sign_formal_hx_layout.bin
+flash address = 0x28000, len of cur data = 163840
+img = /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/sign_formal_hx_layout_ota.bin
+flash address = 0x29000, len of cur data = 167936
+img = /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_cm55m_s_application_p1.img
+flash address = 0x57000, len of cur data = 356352
+img = /tmp/tmp.DiNzdvaSgF/output_case1_sec_wlcsp/inter_files/sign_formal_cm55m_s_application_p2.img
+Output image: output_case1_sec_wlcsp/output.img
+Output image: output_case1_sec_wlcsp/output.img
+
+IMAGE GEN DONE

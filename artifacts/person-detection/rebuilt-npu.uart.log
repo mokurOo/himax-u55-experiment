@@ -1,0 +1,169 @@
+INFO - WARN - MPS3_SCC->CFG_ACLK reads 0. Assuming default clock of 32000000
+Processor internal clock: 32000000Hz
+INFO - V2M-MPS3 revision A
+INFO - Application Note AN228, Revision C
+INFO - MPS3 build 3
+INFO - MPS3 core clock has been set to: 32000000Hz
+INFO - CPU ID: 0x411fd220
+INFO - CPU: Cortex-M55 r1p0
+INFO - Ethos-U device initialised
+INFO - Ethos-U version info:
+INFO - 	Arch:       v1.1.0
+INFO - 	Driver:     v0.16.0
+INFO - 	MACs/cc:    64
+INFO - 	Cmd stream: v0
+INFO - Target system design: Arm Corstone-300 - AN552
+INFO - Arm Corstone-300 - AN552 platform initialised
+INFO - ARM ML Embedded Evaluation Kit
+INFO - Version 22.2.0 Build date: Nov 19 2026 @ 16:44:12
+INFO - Copyright (C) ARM Ltd 2021-2022. All rights reserved.
+GetModelPointer(): 7002f400
+INFO - Added ethos-u support to op resolver
+INFO - Creating allocator using tensor arena in SRAM
+INFO - Allocating tensors
+INFO - Model INPUT tensors: 
+INFO - 	tensor type is INT8
+INFO - 	tensor occupies 9216 bytes with dimensions
+INFO - 		0:   1
+INFO - 		1:  96
+INFO - 		2:  96
+INFO - 		3:   1
+INFO - Quant dimension: 0
+INFO - Scale[0] = 0.007843
+INFO - ZeroPoint[0] = -1
+INFO - Model OUTPUT tensors: 
+INFO - 	tensor type is INT8
+INFO - 	tensor occupies 2 bytes with dimensions
+INFO - 		0:   1
+INFO - 		1:   2
+INFO - Quant dimension: 0
+INFO - Scale[0] = 0.003906
+INFO - ZeroPoint[0] = -128
+INFO - Activation buffer (a.k.a tensor arena) size used: 74948
+INFO - Number of operators: 1
+INFO - 	Operator 0: ethos-u
+
+User input required
+Enter option number from:
+  1. Classify next image
+  2. Classify image at chosen index
+  3. Run classification on all images
+  4. Show NN model info
+  5. List images
+  Choice: 
+INFO - Num of outputs: 1
+INFO - tensor input:col:96, row:96, ch:1
+INFO - inputTensor->dims: 4
+INFO - inputTensor->bytes: 9216
+INFO - IMAGE_DATA_SIZE: 9216
+
+INFO - Running inference on image 0 => 1_160x160.bmp
+INFO - output->type: 9
+INFO - output->bytes: 2
+INFO - person_score: 100 no_person_score: -100
+INFO - Profile for Inference:
+INFO - NPU AXI0_RD_DATA_BEAT_RECEIVED beats: 93311
+INFO - NPU AXI0_WR_DATA_BEAT_WRITTEN beats: 49173
+INFO - NPU AXI1_RD_DATA_BEAT_RECEIVED beats: 30265
+INFO - NPU ACTIVE cycles: 474866
+INFO - NPU IDLE cycles: 191
+INFO - NPU TOTAL cycles: 475057
+INFO - inputTensor->dims: 4
+INFO - inputTensor->bytes: 9216
+INFO - IMAGE_DATA_SIZE: 9216
+
+INFO - Running inference on image 1 => 2_160x160.bmp
+INFO - output->type: 9
+INFO - output->bytes: 2
+INFO - person_score: -88 no_person_score: 88
+INFO - Profile for Inference:
+INFO - NPU AXI0_RD_DATA_BEAT_RECEIVED beats: 93311
+INFO - NPU AXI0_WR_DATA_BEAT_WRITTEN beats: 49173
+INFO - NPU AXI1_RD_DATA_BEAT_RECEIVED beats: 30265
+INFO - NPU ACTIVE cycles: 474956
+INFO - NPU IDLE cycles: 101
+INFO - NPU TOTAL cycles: 475057
+INFO - inputTensor->dims: 4
+INFO - inputTensor->bytes: 9216
+INFO - IMAGE_DATA_SIZE: 9216
+
+INFO - Running inference on image 2 => 3_160x160.bmp
+INFO - output->type: 9
+INFO - output->bytes: 2
+INFO - person_score: 115 no_person_score: -115
+INFO - Profile for Inference:
+INFO - NPU AXI0_RD_DATA_BEAT_RECEIVED beats: 93311
+INFO - NPU AXI0_WR_DATA_BEAT_WRITTEN beats: 49173
+INFO - NPU AXI1_RD_DATA_BEAT_RECEIVED beats: 30265
+INFO - NPU ACTIVE cycles: 475046
+INFO - NPU IDLE cycles: 1011
+INFO - NPU TOTAL cycles: 476057
+INFO - inputTensor->dims: 4
+INFO - inputTensor->bytes: 9216
+INFO - IMAGE_DATA_SIZE: 9216
+
+INFO - Running inference on image 3 => 4_160x160.bmp
+INFO - output->type: 9
+INFO - output->bytes: 2
+INFO - person_score: -76 no_person_score: 76
+INFO - Profile for Inference:
+INFO - NPU AXI0_RD_DATA_BEAT_RECEIVED beats: 93311
+INFO - NPU AXI0_WR_DATA_BEAT_WRITTEN beats: 49173
+INFO - NPU AXI1_RD_DATA_BEAT_RECEIVED beats: 30265
+INFO - NPU ACTIVE cycles: 474936
+INFO - NPU IDLE cycles: 121
+INFO - NPU TOTAL cycles: 475057
+INFO - inputTensor->dims: 4
+INFO - inputTensor->bytes: 9216
+INFO - IMAGE_DATA_SIZE: 9216
+
+INFO - Running inference on image 4 => 5_160x160.bmp
+INFO - output->type: 9
+INFO - output->bytes: 2
+INFO - person_score: 113 no_person_score: -113
+INFO - Profile for Inference:
+INFO - NPU AXI0_RD_DATA_BEAT_RECEIVED beats: 93311
+INFO - NPU AXI0_WR_DATA_BEAT_WRITTEN beats: 49173
+INFO - NPU AXI1_RD_DATA_BEAT_RECEIVED beats: 30265
+INFO - NPU ACTIVE cycles: 475026
+INFO - NPU IDLE cycles: 1031
+INFO - NPU TOTAL cycles: 476057
+INFO - inputTensor->dims: 4
+INFO - inputTensor->bytes: 9216
+INFO - IMAGE_DATA_SIZE: 9216
+
+INFO - Running inference on image 5 => 6_no_person.bmp
+INFO - output->type: 9
+INFO - output->bytes: 2
+INFO - person_score: -78 no_person_score: 78
+INFO - Profile for Inference:
+INFO - NPU AXI0_RD_DATA_BEAT_RECEIVED beats: 93311
+INFO - NPU AXI0_WR_DATA_BEAT_WRITTEN beats: 49173
+INFO - NPU AXI1_RD_DATA_BEAT_RECEIVED beats: 30265
+INFO - NPU ACTIVE cycles: 474916
+INFO - NPU IDLE cycles: 141
+INFO - NPU TOTAL cycles: 475057
+INFO - inputTensor->dims: 4
+INFO - inputTensor->bytes: 9216
+INFO - IMAGE_DATA_SIZE: 9216
+
+INFO - Running inference on image 6 => 7_no_person.bmp
+INFO - output->type: 9
+INFO - output->bytes: 2
+INFO - person_score: -5 no_person_score: 5
+INFO - Profile for Inference:
+INFO - NPU AXI0_RD_DATA_BEAT_RECEIVED beats: 93311
+INFO - NPU AXI0_WR_DATA_BEAT_WRITTEN beats: 49173
+INFO - NPU AXI1_RD_DATA_BEAT_RECEIVED beats: 30265
+INFO - NPU ACTIVE cycles: 475006
+INFO - NPU IDLE cycles: 1051
+INFO - NPU TOTAL cycles: 476057
+
+User input required
+Enter option number from:
+  1. Classify next image
+  2. Classify image at chosen index
+  3. Run classification on all images
+  4. Show NN model info
+  5. List images
+  Choice: HIMAX_FVP_BATCH_COMPLETE

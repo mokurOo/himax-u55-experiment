@@ -1,0 +1,12 @@
+
+Info: /OSCI/SystemC: Simulation stopped by user.
+
+--- Corstone_SSE_320_Main statistics: -----------------------------------------
+Simulated time                          : 4.839974s
+User time                               : 338.852239s
+System time                             : 130.710050s
+Wall time                               : 91.921738s
+Performance index                       : 0.05
+mps4_board.subsystem.cpu0               :  21.04 MIPS (  1933901564 Inst)
+Memory highwater mark                   : 0x15e8a000 bytes ( 0.342 GB )
+-------------------------------------------------------------------------------

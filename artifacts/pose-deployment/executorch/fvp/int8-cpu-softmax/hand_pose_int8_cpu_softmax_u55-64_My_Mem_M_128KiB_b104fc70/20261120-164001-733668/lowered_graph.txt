@@ -1,0 +1,24 @@
+graph():
+    %x : [num_users=1] = placeholder[target=x]
+    %cortex_m_quantize_per_tensor_default : [num_users=1] = call_function[target=executorch.exir.dialects.edge._ops.cortex_m.quantize_per_tensor.default](args = (%x, 0.003919653594493866, -128, -128, 127, torch.int8), kwargs = {})
+    %lowered_module_0 : [num_users=1] = get_attr[target=lowered_module_0]
+    %executorch_call_delegate : [num_users=3] = call_function[target=torch.ops.higher_order.executorch_call_delegate](args = (%lowered_module_0, %cortex_m_quantize_per_tensor_default), kwargs = {})
+    %getitem : [num_users=1] = call_function[target=operator.getitem](args = (%executorch_call_delegate, 0), kwargs = {})
+    %getitem_1 : [num_users=1] = call_function[target=operator.getitem](args = (%executorch_call_delegate, 1), kwargs = {})
+    %getitem_2 : [num_users=2] = call_function[target=operator.getitem](args = (%executorch_call_delegate, 2), kwargs = {})
+    %aten_upsample_nearest2d_vec : [num_users=1] = call_function[target=executorch.exir.dialects.edge._ops.aten.upsample_nearest2d.vec](args = (%getitem_2, None, [2.0, 2.0]), kwargs = {})
+    %lowered_module_1 : [num_users=1] = get_attr[target=lowered_module_1]
+    %executorch_call_delegate_1 : [num_users=1] = call_function[target=torch.ops.higher_order.executorch_call_delegate](args = (%lowered_module_1, %getitem_1, %aten_upsample_nearest2d_vec), kwargs = {})
+    %getitem_3 : [num_users=2] = call_function[target=operator.getitem](args = (%executorch_call_delegate_1, 0), kwargs = {})
+    %aten_upsample_nearest2d_vec_1 : [num_users=1] = call_function[target=executorch.exir.dialects.edge._ops.aten.upsample_nearest2d.vec](args = (%getitem_3, None, [2.0, 2.0]), kwargs = {})
+    %lowered_module_2 : [num_users=1] = get_attr[target=lowered_module_2]
+    %executorch_call_delegate_2 : [num_users=4] = call_function[target=torch.ops.higher_order.executorch_call_delegate](args = (%lowered_module_2, %getitem, %getitem_2, %getitem_3, %aten_upsample_nearest2d_vec_1), kwargs = {})
+    %getitem_4 : [num_users=1] = call_function[target=operator.getitem](args = (%executorch_call_delegate_2, 0), kwargs = {})
+    %getitem_5 : [num_users=1] = call_function[target=operator.getitem](args = (%executorch_call_delegate_2, 1), kwargs = {})
+    %getitem_6 : [num_users=1] = call_function[target=operator.getitem](args = (%executorch_call_delegate_2, 2), kwargs = {})
+    %getitem_7 : [num_users=1] = call_function[target=operator.getitem](args = (%executorch_call_delegate_2, 3), kwargs = {})
+    %cortex_m_dequantize_per_tensor_default : [num_users=1] = call_function[target=executorch.exir.dialects.edge._ops.cortex_m.dequantize_per_tensor.default](args = (%getitem_4, 1.691514492034912, -100, -128, 127, torch.int8), kwargs = {})
+    %cortex_m_dequantize_per_tensor_default_1 : [num_users=1] = call_function[target=executorch.exir.dialects.edge._ops.cortex_m.dequantize_per_tensor.default](args = (%getitem_5, 0.0037688587326556444, -128, -128, 127, torch.int8), kwargs = {})
+    %cortex_m_dequantize_per_tensor_default_2 : [num_users=1] = call_function[target=executorch.exir.dialects.edge._ops.cortex_m.dequantize_per_tensor.default](args = (%getitem_6, 2.538259267807007, -29, -128, 127, torch.int8), kwargs = {})
+    %cortex_m_dequantize_per_tensor_default_3 : [num_users=1] = call_function[target=executorch.exir.dialects.edge._ops.cortex_m.dequantize_per_tensor.default](args = (%getitem_7, 0.003919653594493866, -128, -128, 127, torch.int8), kwargs = {})
+    return (cortex_m_dequantize_per_tensor_default, cortex_m_dequantize_per_tensor_default_1, cortex_m_dequantize_per_tensor_default_2, cortex_m_dequantize_per_tensor_default_3)

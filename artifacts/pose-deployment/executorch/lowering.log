@@ -1,0 +1,8 @@
+W1120 15:31:10.288000 10 torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+torch: 2.13.0+cpu (/home/mokuroo/documents/python/pt2pte_toolchain/.venv/lib/python3.12/site-packages/torch/__init__.py)
+torchao: 0.18.0+cpu (/home/mokuroo/documents/python/pt2pte_toolchain/.venv/lib/python3.12/site-packages/torchao/__init__.py)
+Compiling quantized PT2: /mnt/c/Users/MC/Documents/mlek-client/ml-embedded-evaluation-kit/resources_downloaded/yolov8_pose/hand_pose_u85-1024-ded-384KiB-mixed-20261117/hand_pose_mixed_pt2e.pt2
+Performance log: /home/mokuroo/documents/himax_test/artifacts/pose-deployment/executorch/hand_pose_u55-64_u55-64_My_Mem_M_128KiB_48b5492c/20261120-153111-150442/hand_pose_u55-64_u55-64_My_Mem_M_128KiB_48b5492c.performance.log
+PTE: /home/mokuroo/documents/himax_test/artifacts/pose-deployment/executorch/hand_pose_u55-64_u55-64_My_Mem_M_128KiB_48b5492c/20261120-153111-150442/hand_pose_u55-64_u55-64_My_Mem_M_128KiB_48b5492c.pte
+Report: /home/mokuroo/documents/himax_test/artifacts/pose-deployment/executorch/hand_pose_u55-64_u55-64_My_Mem_M_128KiB_48b5492c/20261120-153111-150442/hand_pose_u55-64_u55-64_My_Mem_M_128KiB_48b5492c.report.json
+Vela estimate: cycles_total=16318244, sram_memory_used=586.890625, dram_memory_used=0.0, dram_total_bytes=0

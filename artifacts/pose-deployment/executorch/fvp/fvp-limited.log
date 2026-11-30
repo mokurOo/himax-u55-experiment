@@ -1,0 +1,10 @@
+
+    Ethos-U rev 136b7d75 --- Apr  8 2024 21:45:17
+    (C) COPYRIGHT 2019-2024 Arm Limited
+    ALL RIGHTS RESERVED
+
+
+Info: Simulation is stopping. Reason: Simulated time has been exceeded.
+
+Info: /OSCI/SystemC: Simulation stopped by user.
+[warning ][main@0][2377 ns] Simulation stopped by user

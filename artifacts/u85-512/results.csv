@@ -1,0 +1,3 @@
+model,u55_npu_cycles,u55_npu_ms_at_400mhz,u85_npu_cycles,u85_npu_ms_at_400mhz,u55_to_u85_npu_ratio,u85_invoke_cpu_elapsed_cycles,u85_invoke_ms_at_400mhz,u55_arena_used_bytes,u85_arena_used_bytes,u85_vela_estimate_cycles,u85_fvp_cycles_reproduced
+hand-pose,22297066,55.742665,5055089,12.6377225,4.410815714619465,7737977,19.3449425,1137040,1137024,6333900,True
+qrcode,8603066,21.507665,2084089,5.2102225,4.127974381132476,2615979,6.5399475,471984,471968,2538139,True

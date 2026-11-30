@@ -1,0 +1,23 @@
+{
+  "max_score_fvp": 0.22990038990974426,
+  "max_score_host": 0.9422146677970886,
+  "fvp_reports_invalid_data_type": true,
+  "differences_per_output": [
+    {
+      "changed_elements": 3927,
+      "max_abs_error": 125.17207336425781
+    },
+    {
+      "changed_elements": 395,
+      "max_abs_error": 0.9422146677970886
+    },
+    {
+      "changed_elements": 39500,
+      "max_abs_error": 147.2190399169922
+    },
+    {
+      "changed_elements": 21436,
+      "max_abs_error": 0.9054399728775024
+    }
+  ]
+}

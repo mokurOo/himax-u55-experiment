@@ -1,0 +1,12 @@
+telnetterminal0: Listening for serial connection on port 5000
+telnetterminal1: Listening for serial connection on port 5001
+
+    Ethos-U rev 136b7d75 --- Apr  8 2024 21:45:17
+    (C) COPYRIGHT 2019-2024 Arm Limited
+    ALL RIGHTS RESERVED
+
+telnetterminal2: Listening for serial connection on port 5002
+telnetterminal5: Listening for serial connection on port 5003
+
+Info: /OSCI/SystemC: Simulation stopped by user.
+[warning ][main@0][01 ns] Simulation stopped by user

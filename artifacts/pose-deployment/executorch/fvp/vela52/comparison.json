@@ -1,0 +1,36 @@
+{
+  "application_exited": true,
+  "detections": 0,
+  "peak_score": 0.22990038990974426,
+  "candidate_index": 58,
+  "critical_errors": 18,
+  "invalid_data_type": 1,
+  "activation_ofm_type_mismatch": 17,
+  "npu_total_cycles_with_errors": 28020132,
+  "raw_output_comparison": {
+    "boxes": {
+      "elements": 4116,
+      "nonfinite_elements": 0,
+      "changed_elements": 3916,
+      "max_abs_error": 355.21803855895996
+    },
+    "scores": {
+      "elements": 1029,
+      "nonfinite_elements": 0,
+      "changed_elements": 395,
+      "max_abs_error": 0.9422146677970886
+    },
+    "keypoint_xy": {
+      "elements": 43218,
+      "nonfinite_elements": 0,
+      "changed_elements": 39500,
+      "max_abs_error": 147.2190442085266
+    },
+    "keypoint_scores": {
+      "elements": 21609,
+      "nonfinite_elements": 0,
+      "changed_elements": 21436,
+      "max_abs_error": 0.9054399654269218
+    }
+  }
+}

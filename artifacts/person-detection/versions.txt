@@ -1,0 +1,10 @@
+Himax ML_FVP_EVALUATION revision: bb77a7664a717c96b7a1031a684702660670b28b
+MLEK source release: 22.02
+Himax CMSIS revision: 29615088b12e3ba8ce50d316cf7f38c1bd7fc620
+Himax TFLite Micro revision: 02715237c1fc0a23f465226364d206277f54ebce
+Himax Ethos-U driver release: 22.05-rc2
+Himax core platform release: 22.05
+Vela: 5.2.0
+Arm GNU: 13.3.1
+cmake version 3.28.3
+Corstone-300 FVP: [11.27.42 (Dec  9 2024)]

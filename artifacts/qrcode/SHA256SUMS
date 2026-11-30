@@ -1,0 +1,2 @@
+1786a47dad01c69b3eabd8b47949a4f6e201ec3c8930f70331eafbdbeca10778  vela/model_int8_vela.tflite
+436e0efefe9e045d136990cbe99967b5971b3d9717c7b04077a9a7429deb4887  fvp-build/bin/ethos-u-inference_runner.axf

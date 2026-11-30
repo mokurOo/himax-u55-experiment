@@ -1,0 +1,15 @@
+
+Info: /OSCI/SystemC: Simulation stopped by user.
+
+Warning: memory dump error: target instance 'Corstone_SSE_320_Main.cpu0' not found
+In file: /work/conan_build/fastsim/Framework/Engine/SCXSimulationEngine.cpp:5343
+
+--- Corstone_SSE_320_Main statistics: -----------------------------------------
+Simulated time                          : 4.839974s
+User time                               : 380.682668s
+System time                             : 145.085014s
+Wall time                               : 105.196239s
+Performance index                       : 0.05
+mps4_board.subsystem.cpu0               :  18.38 MIPS (  1933901564 Inst)
+Memory highwater mark                   : 0x15e3c000 bytes ( 0.342 GB )
+-------------------------------------------------------------------------------

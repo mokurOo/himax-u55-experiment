@@ -1,0 +1,105 @@
+INFO - WARN - MPS3_SCC->CFG_ACLK reads 0. Assuming default clock of 32000000
+Processor internal clock: 32000000Hz
+INFO - V2M-MPS3 revision A
+
+INFO - Application Note AN228, Revision C
+INFO - MPS3 build 3
+INFO - MPS3 core clock has been set to: 32000000Hz
+INFO - CPU ID: 0x411fd220
+INFO - CPU: Cortex-M55 r1p0
+
+INFO - Enabling I-cache.
+INFO - Enabling D-cache.
+INFO - TA_SRAM readback: MAXR=8 MAXW=8 MAXRW=0 RLATENCY=32 WLATENCY=32 PULSE_ON=3999 PULSE_OFF=1 BWCAP=4000 MODE=1
+INFO - Configured TA_SRAM	@0x58103000
+INFO - TA_EXT readback: MAXR=2 MAXW=0 MAXRW=0 RLATENCY=64 WLATENCY=0 PULSE_ON=320 PULSE_OFF=80 BWCAP=50 MODE=1
+INFO - Configured TA_EXT	@0x58103200
+INFO - Initialising Ethos-U device@0x58102000
+INFO - Using Sram_Only/Shared_Sram memory mode
+INFO - Ethos-U device initialised
+INFO - Ethos-U version info:
+INFO - 	Arch:       v1.1.0
+INFO - 	Driver:     v2.0.0
+INFO - 	MACs/cc:    64
+INFO - 	Cmd stream: v0
+INFO - Target system design: Arm Corstone-300 - AN552
+INFO - Device MPS3 GLCD configured
+INFO - Resolution:    320 x 240
+INFO - Colour format: RGB565
+INFO - ARM ML Embedded Evaluation Kit
+INFO - Version 26.09.0 Build date: Nov 20 2026 @ 16:24:56
+INFO - Compiler: GNU-13.3.1
+INFO - Copyright 2021-2026 Arm Limited and/or its affiliates <open-source-office@arm.com>
+
+INFO - Initialising ExecuTorch runtime
+INFO - Model PTE file loaded. Size: 3187984 bytes.
+INFO - Model buffer loaded, has 1 methods
+INFO - Method found "forward"
+INFO - Setting up method allocator pool. Base: 0x70024c70, size: 2097152 bytes.
+INFO - Setting up planned buffer 0, size 752640.
+INFO - Total planned memory allocated: 752640 bytes
+INFO - Setting up temporary allocator pool. Base: 0x31000000, size: 1048576 bytes.
+I [ExecuTorch: EthosUBackend.cpp:114 init()] data:0x901e4600
+I [ExecuTorch: EthosUBackend.cpp:114 init()] data:0x901c15d0
+I [ExecuTorch: EthosUBackend.cpp:114 init()] data:0x90000070
+INFO - Method memory allocated: 2248 bytes
+INFO - Method forward loaded.
+INFO - Preparing inputs...
+INFO - Inputs allocated: 602116 bytes.
+INFO - Preparing outputs; count: 4
+INFO - Outputs prepared
+INFO - Number of input tensors:  1
+INFO - Tensor: 602112 bytes; 150528 elements
+INFO - 	Shape:	[1, 3, 224, 224]
+INFO - 	Type:	fp32
+INFO - Number of output tensors: 4
+INFO - Tensor: 16464 bytes; 4116 elements
+INFO - 	Shape:	[1, 4, 1029]
+INFO - 	Type:	fp32
+INFO - Tensor: 4116 bytes; 1029 elements
+INFO - 	Shape:	[1, 1, 1029]
+INFO - 	Type:	fp32
+INFO - Tensor: 172872 bytes; 43218 elements
+INFO - 	Shape:	[1, 42, 1029]
+INFO - 	Type:	fp32
+INFO - Tensor: 86436 bytes; 21609 elements
+INFO - 	Shape:	[1, 21, 1029]
+INFO - 	Type:	fp32
+INFO - Number of operators: 3
+INFO - 	Operator 0: cortex_m::quantize_per_tensor.out
+INFO - 	Operator 1: aten::upsample_nearest2d.vec_out
+INFO - 	Operator 2: cortex_m::dequantize_per_tensor.out
+INFO - Delegate calls:
+INFO - 	Inst 1: EthosUBackend
+INFO - 	Inst 3: EthosUBackend
+INFO - 	Inst 5: EthosUBackend
+INFO - NPU memory mode: My_Mem_Mode_Parent
+INFO - 	Method memory: Used: 1357004; Peak: 1357004; Available: 2097152
+INFO - 	Temp memory: Used: 0; Peak: 108; Available: 1048576
+INFO - Model initialisation complete
+INFO - YOLOv8 pose output contract: split, pixel coordinates
+INFO - Running pose image 0: input.png
+INFO - Pose raw output bytes: 279888
+INFO - Profile for Inference:
+INFO - NPU ACTIVE: 28019088 cycles
+INFO - NPU AXI0_RD_DATA_BEAT_RECEIVED: 4953466 beats
+INFO - NPU AXI0_WR_DATA_BEAT_WRITTEN: 2319268 beats
+INFO - NPU AXI1_RD_DATA_BEAT_RECEIVED: 399118 beats
+INFO - NPU IDLE: 1044 cycles
+INFO - NPU TOTAL: 28020132 cycles
+INFO - Profile for Post-processing:
+INFO - NPU ACTIVE: 0 cycles
+INFO - NPU AXI0_RD_DATA_BEAT_RECEIVED: 0 beats
+INFO - NPU AXI0_WR_DATA_BEAT_WRITTEN: 0 beats
+INFO - NPU AXI1_RD_DATA_BEAT_RECEIVED: 0 beats
+INFO - NPU IDLE: 0 cycles
+INFO - NPU TOTAL: 0 cycles
+INFO - Profile for Pre-processing:
+INFO - NPU ACTIVE: 0 cycles
+INFO - NPU AXI0_RD_DATA_BEAT_RECEIVED: 0 beats
+INFO - NPU AXI0_WR_DATA_BEAT_WRITTEN: 0 beats
+INFO - NPU AXI1_RD_DATA_BEAT_RECEIVED: 0 beats
+INFO - NPU IDLE: 0 cycles
+INFO - NPU TOTAL: 0 cycles
+INFO - Hand Pose Results: 0 detections after NMS image=input.png
+INFO - YOLOv8 pose use case terminated successfully

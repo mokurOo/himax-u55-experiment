@@ -1,0 +1,2 @@
+W1120 16:16:29.722000 3 torch/utils/_pytree.py:630] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+{'candidate': 1003, 'score': 0.9422146677970886, 'box_cxcywh': [57.51149368286133, 120.09752655029297, 86.26724243164062, 142.08721923828125]}

@@ -1,0 +1,30 @@
+[
+  {
+    "name": "hand-pose",
+    "file": "models/hand_pose.tflite",
+    "original_path": "/home/mokuroo/documents/python/yolo_hand/results/runs/yolo_hand_pose_224/export/model_int8_pixel_split_branchwise.tflite",
+    "bytes": 3753784,
+    "sha256": "888c1757d780746594bd1a11185759609d6eef03dbb87fdafd8e6e5770efbdf9"
+  },
+  {
+    "name": "qrcode",
+    "file": "models/qrcode.tflite",
+    "original_path": "/home/mokuroo/documents/python/zint_gen/usr_quant_nhwc_angle3d/tflite/model_int8.tflite",
+    "bytes": 1671176,
+    "sha256": "a29a4f56fc3994046a1024d86d61646a594d260c3e144f8b0d4009769f283784"
+  },
+  {
+    "name": "pose-mixed-pt2",
+    "file": "models/hand_pose_mixed.pt2",
+    "original_path": "/mnt/c/Users/MC/Documents/mlek-client/ml-embedded-evaluation-kit/resources_downloaded/yolov8_pose/hand_pose_u85-1024-ded-384KiB-mixed-20261117/hand_pose_mixed_pt2e.pt2",
+    "bytes": 7816752,
+    "sha256": "7fcaad32285a18ba60fbdb38ae3cd52c9db45cb15289c41a9ca6ee23328da25f"
+  },
+  {
+    "name": "hand-pose-b",
+    "file": "models/hand_pose_b.tflite",
+    "original_path": "/home/mokuroo/documents/python/yolo_hand/results/runs/yolo_hand_pose_224/export/model_int8_pixel_split.tflite",
+    "bytes": 3752728,
+    "sha256": "b484456bf6762361af239b52b946d7725f06bec510fae3341b2f35b09eb18ae3"
+  }
+]

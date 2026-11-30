@@ -1,0 +1,14 @@
+
+Info: FVP_MPS3_Corstone_SSE_300: Creating EthosU55 with config H64
+
+    Ethos-U rev 136b7d75 --- Apr  8 2024 21:45:17
+    (C) COPYRIGHT 2019-2024 Arm Limited
+    ALL RIGHTS RESERVED
+
+
+Info: FVP_MPS3_Corstone_SSE_300: Power-On-Reset Privilege Level (PORPL) default to sg::Signal::Clear
+
+Info: FVP_MPS3_Corstone_SSE_300: Power-On-Reset Security Level (PORSL) default to sg::Signal::Set
+
+Info: /OSCI/SystemC: Simulation stopped by user.
+[warning ][main@0][22297531 ns] Simulation stopped by user

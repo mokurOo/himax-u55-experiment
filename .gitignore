@@ -1,0 +1,12 @@
+.himax-deps/
+ML_FVP_EVALUATION/
+Seeed_Grove_Vision_AI_Module_V2/
+SSCMA-Micro/
+mlek-mc/
+artifacts/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.vscode/

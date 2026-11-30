@@ -1,0 +1,1 @@
+ethos-u-vela==5.2.0

@@ -1,0 +1,121 @@
+diff --git a/source/use_case/img_person_detect/src/UseCaseHandler.cc b/source/use_case/img_person_detect/src/UseCaseHandler.cc
+index c342bfc..ceef5f6 100644
+--- a/source/use_case/img_person_detect/src/UseCaseHandler.cc
++++ b/source/use_case/img_person_detect/src/UseCaseHandler.cc
+@@ -16,13 +16,15 @@
+  */
+ #include "UseCaseHandler.hpp"
+ 
+-#include "Classifier.hpp"
+ #include "InputFiles.hpp"
+ #include "Person_Detect_Model.hpp"
+ #include "UseCaseCommonUtils.hpp"
+ #include "hal.h"
+ 
+ #include <inttypes.h>
++#include <cstdio>
++#include <cstring>
++#include <limits>
+ /* Helper macro to convert RGB888 to RGB565 format. */
+ #define RGB888_TO_RGB565(R8,G8,B8)  ((((R8>>3) & 0x1F) << 11) |     \
+                                      (((G8>>2) & 0x3F) << 5)  |     \
+@@ -32,8 +34,6 @@ constexpr uint16_t COLOR_BLACK  = 0;
+ constexpr uint16_t COLOR_GREEN  = RGB888_TO_RGB565(  0, 255,  0); // 2016;
+ constexpr uint16_t COLOR_YELLOW = RGB888_TO_RGB565(255, 255,  0); // 65504;
+ 
+-using ImgClassClassifier = arm::app::Classifier;
+-
+ namespace arm {
+ namespace app {
+ 
+@@ -93,10 +93,9 @@ namespace app {
+         constexpr uint32_t dataPsnImgStartX = 10;
+         constexpr uint32_t dataPsnImgStartY = 35;
+ 
+-        constexpr uint32_t dataPsnTxtInfStartX = 150;
+-        constexpr uint32_t dataPsnTxtInfStartY = 40;
+-
+-        platform.data_psn->clear(COLOR_BLACK);
++        constexpr uint32_t resultX = 117;
++        constexpr uint32_t resultY = 45;
++        constexpr uint32_t lineHeight = 15;
+ 
+         auto& model = ctx.Get<Model&>("model");
+ 
+@@ -131,11 +130,11 @@ namespace app {
+         const uint32_t nRows = inputShape->data[arm::app::Person_Detect_Model::ms_inputRowsIdx];
+         const uint32_t nChannels = inputShape->data[arm::app::Person_Detect_Model::ms_inputChannelsIdx];
+          info("tensor input:col:%d, row:%d, ch:%d\n", nCols,nRows,nChannels);
+-        std::vector<ClassificationResult> results;
+-
+         do {
+-            /* Strings for presentation/logging. */
+-            std::string str_inf{"Running inference... "};
++            platform.data_psn->clear(COLOR_BLACK);
++            const char* filename = get_filename(ctx.Get<uint32_t>("imgIndex"));
++            platform.data_psn->set_text_color(COLOR_YELLOW);
++            platform.data_psn->present_data_text(filename, std::strlen(filename), 9, 15, false);
+ 
+             /* Copy over the data. */
+             LoadRGBTOGREYImageIntoTensor(ctx.Get<uint32_t>("imgIndex"), inputTensor);
+@@ -151,45 +150,39 @@ namespace app {
+             }
+             printf("\n"); 
+             /* Display message on the LCD - inference running. */
+-            platform.data_psn->present_data_text(str_inf.c_str(), str_inf.size(),
+-                                    dataPsnTxtInfStartX, dataPsnTxtInfStartY, 0);
++            constexpr char running[] = "Running...";
++            platform.data_psn->present_data_text(running, sizeof(running) - 1, resultX, resultY, false);
+ 
+             /* Run inference over this image. */
+             info("Running inference on image %" PRIu32 " => %s\n", ctx.Get<uint32_t>("imgIndex"),
+-                get_filename(ctx.Get<uint32_t>("imgIndex")));
++                filename);
+ 
+             if (!RunInference(model, profiler)) {
+                 return false;
+             }
+ 
+-            /* Erase. */
+-            str_inf = std::string(str_inf.size(), ' ');
+-            platform.data_psn->present_data_text(str_inf.c_str(), str_inf.size(),
+-                                    dataPsnTxtInfStartX, dataPsnTxtInfStartY, 0);
+-
+             info("output->type: %d\n",output->type);
+             info("output->bytes: %d\n",output->bytes);
+             int8_t person_score = output->data.int8[1];
+             int8_t no_person_score = output->data.int8[0];
+             info("person_score: %d no_person_score: %d\n",person_score,no_person_score);
+-           
+-            uint8_t grey_img[96*96]={0};
+-            const uint8_t* image = get_img_array(ctx.Get<uint32_t>("imgIndex"));
+-            RgbToGrayscale(image,grey_img,96*96);
+-            platform.data_psn->present_data_image(
+-                (uint8_t*) grey_img,
+-                nCols, nRows, nChannels,
+-                dataPsnImgStartX, dataPsnImgStartY, dataPsnImgDownscaleFactor);
+-            
++
++            // Pad the verdict to cover the previous "Running..." text.
++            const char* verdict = person_score > no_person_score ? "Person    " :
++                                  person_score < no_person_score ? "No person " : "Tie       ";
++            platform.data_psn->set_text_color(COLOR_GREEN);
++            platform.data_psn->present_data_text(verdict, sizeof(running) - 1, resultX, resultY, false);
++
++            char scoreText[24];
++            std::snprintf(scoreText, sizeof(scoreText), "Person: %d", person_score);
++            platform.data_psn->present_data_text(scoreText, std::strlen(scoreText), resultX, resultY + lineHeight, false);
++            std::snprintf(scoreText, sizeof(scoreText), "No person: %d", no_person_score);
++            platform.data_psn->present_data_text(scoreText, std::strlen(scoreText), resultX, resultY + 2 * lineHeight, false);
+ 
+ #if VERIFY_TEST_OUTPUT
+             arm::app::DumpTensor(outputTensor);
+ #endif /* VERIFY_TEST_OUTPUT */
+ 
+-            if (!PresentInferenceResult(platform,results)) {
+-                return false;
+-            }
+-
+             profiler.PrintProfilingResult();
+ 
+             IncrementAppCtxImageIdx(ctx);

@@ -1,0 +1,41 @@
+{
+  "ML_FVP_EVALUATION": {
+    "url": "https://github.com/HimaxWiseEyePlus/ML_FVP_EVALUATION.git",
+    "commit": "bb77a7664a717c96b7a1031a684702660670b28b"
+  },
+  "Seeed_Grove_Vision_AI_Module_V2": {
+    "url": "https://github.com/HimaxWiseEyePlus/Seeed_Grove_Vision_AI_Module_V2.git",
+    "commit": "d3265e20d75fe20faccbf185d24454ad08b2fda8"
+  },
+  "SSCMA-Micro": {
+    "url": "https://github.com/Seeed-Studio/SSCMA-Micro.git",
+    "commit": "e830d545200ef28406bb765483909928ec2e1baa"
+  },
+  "mlek-mc": {
+    "url": "https://github.com/Yoru3103/ml-embedded-evaluation-kit.git",
+    "commit": "f0a115a5a26c539f384db773c0afe8a732adfc5c",
+    "executorch_commit": "3b60683923245cf472b7323426920e15623ba361",
+    "dependencies/core-driver": {
+      "commit": "5f0b9d1e17b245aefc308ee0d5a4543833b96b11"
+    },
+    "dependencies/core-platform": {
+      "commit": "cec1a0ae3f05b2cf9a1518c7087cda96aed322a0"
+    },
+    "dependencies/tensorflow": {
+      "commit": "90b983c2b3f1480642e040bbd2ddb37b998f3424"
+    }
+  },
+  "mlek-22.02": {
+    "url": "https://gitlab.arm.com/artificial-intelligence/ethos-u/ml-embedded-evaluation-kit/-/archive/22.02/ml-embedded-evaluation-kit-22.02.tar.gz",
+    "sha256": "5e31e7005e6de1fb834a29dc92f7db52de9e0427617cff2831c3dfc8a1ddb387"
+  },
+  "pt2pte-executorch": {
+    "commit": "e4d02f41f7909e8ed5bf4a14ffc520d733453d9f"
+  },
+  "tools": {
+    "vela": "5.2.0",
+    "gnu": "13.3.1",
+    "corstone300": "11.27.42",
+    "python": "3.12"
+  }
+}

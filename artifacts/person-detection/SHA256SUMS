@@ -1,0 +1,4 @@
+e4a5440d74d371839793a1a8f2a07cbcb5dece375d1a60ba61a90c3f14578372  vela/person_int8_model_vela.tflite
+bd226e2ff1e2e61bc07d6d4b1fc5248ac3b4047ac042ae34825005511dc3572b  build-official-npu-batch/bin/ethos-u-img_person_detect.axf
+23a04a0e92f3dbaf1ecc4145b310a9b0ee8cceaa2645454e01105686bb824962  build-rebuilt-npu-batch/bin/ethos-u-img_person_detect.axf
+3f352eeb399ec0f9c39c910295fe0299f37034f87dbc992fd34c4c24d2d4ed48  build-cpu-batch/bin/ethos-u-img_person_detect.axf

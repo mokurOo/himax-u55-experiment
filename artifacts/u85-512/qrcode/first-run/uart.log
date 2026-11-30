@@ -1,0 +1,101 @@
+INFO - WARN - SCC CFG_ACLK at 0x48200014 reads 0. Assuming default clock of 25000000Hz
+Processor internal clock: 25000000Hz
+INFO - V2M-MPS4 revision A
+
+INFO - Application Note AN22b, Revision C
+INFO - MPS4 build 3
+INFO - MPS4 core clock used for profiling: 25000000Hz
+INFO - CPU ID: 0x411fd230
+INFO - CPU: Cortex-M85 r1p0
+
+INFO - Enabling I-cache.
+INFO - Enabling D-cache.
+INFO - Relocating vector table to 0x10000000
+INFO - TA_SRAM readback: MAXR=8 MAXW=8 MAXRW=0 RLATENCY=32 WLATENCY=32 PULSE_ON=3999 PULSE_OFF=1 BWCAP=4000 MODE=1
+INFO - Configured TA_SRAM	@0x50006000
+INFO - TA_EXT readback: MAXR=2 MAXW=2 MAXRW=0 RLATENCY=54 WLATENCY=54 PULSE_ON=15999 PULSE_OFF=1 BWCAP=832 MODE=1
+INFO - Configured TA_EXT	@0x50006800
+INFO - Initialising Ethos-U device@0x50004000
+INFO - Using Sram_Only/Shared_Sram memory mode
+INFO - Ethos-U device initialised
+INFO - Ethos-U version info:
+INFO - 	Arch:       v2.0.0
+INFO - 	Driver:     v2.0.0
+INFO - 	MACs/cc:    512
+INFO - 	Cmd stream: v1
+INFO - Target system design: Arm Corstone-320
+INFO - ARM ML Embedded Evaluation Kit
+INFO - Version 26.09.0 Build date: Nov 20 2026 @ 13:49:55
+INFO - Compiler: GNU-13.3.1
+INFO - Copyright 2021-2026 Arm Limited and/or its affiliates <open-source-office@arm.com>
+
+INFO - Model pointer: 0x90000000
+INFO - Creating allocator using tensor arena at 0x0x31000000
+INFO - Allocating tensors
+INFO - Model INPUT tensors: 
+INFO - 	tensor type is int8
+INFO - 	tensor occupies 65536 bytes with dimensions
+INFO - 		0:   1
+INFO - 		1: 256
+INFO - 		2: 256
+INFO - 		3:   1
+INFO - Scale = 0.003922
+INFO - ZeroPoint = -128
+INFO - Model OUTPUT tensors: 
+INFO - 	tensor type is fp32
+INFO - 	tensor occupies 192512 bytes with dimensions
+INFO - 		0:   1
+INFO - 		1:  32
+INFO - 		2:  32
+INFO - 		3:  47
+INFO - Scale = 0.000000
+INFO - ZeroPoint = 0
+INFO - 	tensor type is fp32
+INFO - 	tensor occupies 48128 bytes with dimensions
+INFO - 		0:   1
+INFO - 		1:  16
+INFO - 		2:  16
+INFO - 		3:  47
+INFO - Scale = 0.000000
+INFO - ZeroPoint = 0
+INFO - 	tensor type is fp32
+INFO - 	tensor occupies 12032 bytes with dimensions
+INFO - 		0:   1
+INFO - 		1:   8
+INFO - 		2:   8
+INFO - 		3:  47
+INFO - Scale = 0.000000
+INFO - ZeroPoint = 0
+INFO - 	tensor type is fp32
+INFO - 	tensor occupies 5376 bytes with dimensions
+INFO - 		0:   1
+INFO - 		1:   1
+INFO - 		2: 1344
+INFO - Scale = 0.000000
+INFO - ZeroPoint = 0
+INFO - Activation buffer (a.k.a tensor arena) size used: 471968
+INFO - Number of operators: 5
+INFO - 	Operator 0: ethos-u
+INFO - 	Operator 1: DEQUANTIZE
+INFO - 	Operator 2: DEQUANTIZE
+INFO - 	Operator 3: DEQUANTIZE
+INFO - 	Operator 4: DEQUANTIZE
+INFO - NPU memory mode likely to be: Sram_Only/Shared_Sram
+INFO - 1 input tensor/s populated with 65536 bytes with data read from 0x92000000
+INFO - Final results:
+INFO - Total number of inferences: 1
+INFO - Profile for Inference:
+INFO - NPU ACTIVE: 2083136 cycles
+INFO - NPU MAC_ACTIVE: 888741 cycles
+INFO - NPU MAC_DPU_ACTIVE: 830548 cycles
+INFO - NPU MAC_STALLED_BY_IB: 178398 cycles
+INFO - NPU MAC_STALLED_BY_W: 816155 cycles
+INFO - NPU MAC_STALLED_BY_ACC: 53207 cycles
+INFO - NPU AO_STALLED_BY_OB: 13467 cycles
+INFO - NPU CC_STALLED_ON_BLOCKDEP: 360709 cycles
+INFO - NPU IDLE: 953 cycles
+INFO - NPU TOTAL: 2084089 cycles
+INFO - CPU TOTAL: 2615979 cycles
+INFO - DURATION: 104 milliseconds
+INFO - 4 output tensor/s worth 258048 bytes copied to 0x93000000
+INFO - Inference completed.

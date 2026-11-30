@@ -1,0 +1,26 @@
+
+    Ethos-U rev 136b7d75 --- Apr  8 2024 21:45:17
+    (C) COPYRIGHT 2019-2024 Arm Limited
+    ALL RIGHTS RESERVED
+
+[critical][u_dut.u_npu.u_npu_cc.u_npu_cc_tsu.proc][18455686 ns] If LUT is not used, activation and OFM type must match
+[critical][u_dut.u_npu.u_npu_cc.u_npu_cc_tsu.proc][18462014 ns] If LUT is not used, activation and OFM type must match
+[critical][u_dut.u_npu.u_npu_cc.u_npu_cc_tsu.proc][18482034 ns] If LUT is not used, activation and OFM type must match
+[critical][u_dut.u_npu.u_npu_cc.u_npu_cc_tsu.proc][18488374 ns] If LUT is not used, activation and OFM type must match
+[critical][u_dut.u_npu.u_npu_cc.u_npu_cc_tsu.proc][18508395 ns] If LUT is not used, activation and OFM type must match
+[critical][u_dut.u_npu.u_npu_cc.u_npu_cc_tsu.proc][18514735 ns] If LUT is not used, activation and OFM type must match
+[critical][u_dut.u_npu.u_npu_cc.u_npu_cc_tsu.proc][18534755 ns] If LUT is not used, activation and OFM type must match
+[critical][u_dut.u_npu.u_npu_cc.u_npu_cc_tsu.proc][18541095 ns] If LUT is not used, activation and OFM type must match
+[critical][u_dut.u_npu.u_npu_cc.u_npu_cc_tsu.proc][18561116 ns] If LUT is not used, activation and OFM type must match
+[critical][u_dut.u_npu.u_npu_cc.u_npu_cc_tsu.proc][18567456 ns] If LUT is not used, activation and OFM type must match
+[critical][u_dut.u_npu.u_npu_cc.u_npu_cc_tsu.proc][18587476 ns] If LUT is not used, activation and OFM type must match
+[critical][u_dut.u_npu.u_npu_cc.u_npu_cc_tsu.proc][18593816 ns] If LUT is not used, activation and OFM type must match
+[critical][u_dut.u_npu.u_npu_cc.u_npu_cc_tsu.proc][18613837 ns] If LUT is not used, activation and OFM type must match
+[critical][u_dut.u_npu.u_npu_cc.u_npu_cc_tsu.proc][18620177 ns] If LUT is not used, activation and OFM type must match
+[critical][u_dut.u_npu.u_npu_cc.u_npu_cc_tsu.proc][18640197 ns] If LUT is not used, activation and OFM type must match
+[critical][u_dut.u_npu.u_npu_cc.u_npu_cc_tsu.proc][18646537 ns] If LUT is not used, activation and OFM type must match
+[critical][u_dut.u_npu.u_npu_cc.u_npu_cc_tsu.proc][18660215 ns] Op=4: Invalid data type, ifm=5 ofm=3
+[critical][u_dut.u_npu.u_npu_cc.u_npu_cc_tsu.proc][19313708 ns] If LUT is not used, activation and OFM type must match
+
+Info: /OSCI/SystemC: Simulation stopped by user.
+[warning ][main@0][28022761 ns] Simulation stopped by user

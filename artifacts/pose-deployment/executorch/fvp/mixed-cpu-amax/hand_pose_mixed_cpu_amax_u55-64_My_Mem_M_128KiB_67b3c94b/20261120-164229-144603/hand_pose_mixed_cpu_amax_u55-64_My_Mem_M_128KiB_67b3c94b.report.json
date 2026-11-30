@@ -1,0 +1,31 @@
+{
+  "config": null,
+  "input": "/mnt/c/Users/MC/Documents/mlek-client/ml-embedded-evaluation-kit/resources_downloaded/yolov8_pose/hand_pose_u85-1024-ded-384KiB-mixed-20261117/hand_pose_mixed_pt2e.pt2",
+  "target": "ethos-u55-64",
+  "memory_mode": "My_Mem_Mode_Parent",
+  "cache_bytes": 131072,
+  "system_config": "My_Sys_Cfg",
+  "optimise": "Size",
+  "original_ini": "/home/mokuroo/documents/himax_test/ML_FVP_EVALUATION/vela/himax_vela.ini",
+  "ini_snapshot": "/home/mokuroo/documents/himax_test/artifacts/pose-deployment/executorch/fvp/mixed-cpu-amax/hand_pose_mixed_cpu_amax_u55-64_My_Mem_M_128KiB_67b3c94b/20261120-164229-144603/vela.ini",
+  "status": "running",
+  "command": [
+    "/tmp/himax-pose-cpu-amax.py",
+    "/mnt/c/Users/MC/Documents/mlek-client/ml-embedded-evaluation-kit/resources_downloaded/yolov8_pose/hand_pose_u85-1024-ded-384KiB-mixed-20261117/hand_pose_mixed_pt2e.pt2",
+    "--target",
+    "ethos-u55-64",
+    "--vela-ini",
+    "/home/mokuroo/documents/himax_test/ML_FVP_EVALUATION/vela/himax_vela.ini",
+    "--system-config",
+    "My_Sys_Cfg",
+    "--memory-mode",
+    "My_Mem_Mode_Parent",
+    "--optimise",
+    "Size",
+    "--name",
+    "hand_pose_mixed_cpu_amax",
+    "--output-dir",
+    "/home/mokuroo/documents/himax_test/artifacts/pose-deployment/executorch/fvp/mixed-cpu-amax"
+  ],
+  "output_dir": "/home/mokuroo/documents/himax_test/artifacts/pose-deployment/executorch/fvp/mixed-cpu-amax/hand_pose_mixed_cpu_amax_u55-64_My_Mem_M_128KiB_67b3c94b/20261120-164229-144603"
+}

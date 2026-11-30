@@ -1,0 +1,7 @@
+# Preserve archived evidence and patch context byte for byte.
+artifacts/** -whitespace
+patches/** -whitespace
+*.md whitespace=-blank-at-eol
+*.cmake whitespace=cr-at-eol
+
+configs/** -whitespace

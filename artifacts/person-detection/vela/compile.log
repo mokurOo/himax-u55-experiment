@@ -1,0 +1,31 @@
+
+Network summary for person_int8_model
+Accelerator configuration                Ethos_U55_64
+System configuration                       My_Sys_Cfg
+Memory mode                        My_Mem_Mode_Parent
+Accelerator clock                                 400 MHz
+Design peak SRAM bandwidth                       2.98 GB/s
+Design peak Off-chip Flash bandwidth             0.05 GB/s
+
+Total SRAM used                                 72.73 KiB
+Total Off-chip Flash used                      228.69 KiB
+
+CPU operators = 0 (0.0%)
+NPU operators = 57 (100.0%)
+
+Average SRAM bandwidth                           0.38 GB/s
+Input   SRAM bandwidth                           0.40 MB/batch
+Weight  SRAM bandwidth                           0.39 MB/batch
+Output  SRAM bandwidth                           0.26 MB/batch
+Total   SRAM bandwidth                           1.11 MB/batch
+Total   SRAM bandwidth            per input      1.11 MB/inference (batch size 1)
+
+Average Off-chip Flash bandwidth                 0.08 GB/s
+Input   Off-chip Flash bandwidth                 0.00 MB/batch
+Weight  Off-chip Flash bandwidth                 0.21 MB/batch
+Output  Off-chip Flash bandwidth                 0.00 MB/batch
+Total   Off-chip Flash bandwidth                 0.22 MB/batch
+Total   Off-chip Flash bandwidth  per input      0.22 MB/inference (batch size 1)
+
+Neural network macs                           7160196 MACs/batch
+
