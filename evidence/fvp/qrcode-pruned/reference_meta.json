@@ -1,0 +1,63 @@
+{
+  "input": "/home/mokuroo/documents/himax_test/artifacts/qrcode-pruned/sample.bmp",
+  "input_bytes": 30720,
+  "output_bytes": 26460,
+  "fixture_size": [
+    192,
+    160
+  ],
+  "outputs": [
+    {
+      "name": "pt2e_ethosu85_zint.ForwardTensor/ultralytics.nn.tasks.OBBModel_net/pt2e_ethosu85_zint.RawOBB_22;3",
+      "shape": [
+        1,
+        20,
+        24,
+        41
+      ],
+      "scale": 0.09069397300481796,
+      "zero_point": -40
+    },
+    {
+      "name": "pt2e_ethosu85_zint.ForwardTensor/ultralytics.nn.tasks.OBBModel_net/pt2e_ethosu85_zint.RawOBB_22;4",
+      "shape": [
+        1,
+        10,
+        12,
+        41
+      ],
+      "scale": 0.08179481327533722,
+      "zero_point": -30
+    },
+    {
+      "name": "pt2e_ethosu85_zint.ForwardTensor/ultralytics.nn.tasks.OBBModel_net/pt2e_ethosu85_zint.RawOBB_22;5",
+      "shape": [
+        1,
+        5,
+        6,
+        41
+      ],
+      "scale": 0.075869120657444,
+      "zero_point": -23
+    },
+    {
+      "name": "serving_default_output_3_output",
+      "shape": [
+        1,
+        1,
+        630
+      ],
+      "scale": 0.056682832539081573,
+      "zero_point": -35
+    }
+  ],
+  "cpu_top_detection": {
+    "class_id": 0,
+    "score": 0.6535901427268982,
+    "cx": 106.55642559609764,
+    "cy": 89.36019215399084,
+    "w": 26.303053855895996,
+    "h": 16.273118019104004,
+    "angle": 1.6235806581370253
+  }
+}

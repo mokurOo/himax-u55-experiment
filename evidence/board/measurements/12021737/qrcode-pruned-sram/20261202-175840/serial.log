@@ -1,0 +1,1858 @@
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=V�
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=527
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+SERIAL_RECONNECT ClearCommError failed (PermissionError(13, '设备不识别此命令。', None, 22))
+SERIAL_RECONNECT could not open port 'COM9': FileNotFoundError(2, '系统找不到指定的文件。', None, 2)
+1st BL Modem Build DATE=Nov 30 2023, 0x0002000b
+Please input any key to enter X-Modem mode in 100 ms
+waiting input key...
+slot flash_offset 0x00100000
+New MemDesp himax_sec_SB_image_process PASS
+set_memory_s_ns
+bl_status = 0x800000, HX_DSP_FLAG 1
+bl_status = 0x800000
+jump_addr=0x10000000
+Compiler Version: ARM GNU, 13.3.1 20240614
+wakeup_event=0x0,WakeupEvt1=0x0, freq=400000000
+ori_clk src info, 0x56100030=4077
+ori_clk src info, 0x56100034=0
+ori_clk src info, 0x56100038=c1a4
+clk src info, 0x56100030=4037
+clk src info, 0x56100034=0
+clk src info, 0x56100038=c1b8
+__GNUC
+__mm_start_addr__ address: 3401f000
+WE2_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 qspi_sck_hz=0 mode=2
+WE2_SRAM_LOAD src=0x3a3bb000 dst=0x34028300 bytes=357680 us=13979
+QRCODE_READY model=0x34028300 arena_used=185024
+cis_OV5647_init
+mclk DIV3, xshutdown_pin=82
+Set PA1(AON_GPIO1) to High
+hx_drv_cis_set_slaveID(0x36)
+OV5647 Init Stream by app
+WD1[340cf8a4], WD2_J[340cf8a4], WD3_RAW[340d43a4], JPAuto[340cf840]
+MIPI TX CLK: 96M
+MIPI CSI Init Enable
+MIPI TX CLK: 96M
+MIPI BITRATE 1LANE: 440M
+MIPI DATA LANE: 2
+MIPI PIXEL DEPTH: 10
+MIPI LINE LENGTH: 640
+MIPI FRAME LENGTH: 480
+MIPI CONTINUOUSOUT: 1
+MIPI DESKEW: 0
+t_input: 7387ns
+t_output: 6666ns
+t_preload: 385ns
+MIPI RX FIFO FILL: 10
+MIPI TX FIFO FILL: 0
+RESET MIPI CSI RX/TX
+VMUTE: 0x00000000
+0x53061000: 0x0606070D
+0x53061004: 0x2B07201C
+0x53061008: 0x00000505
+0x5306100C: 0x00005500
+0x53061010: 0x00000000
+sensor_type: 15
+Event loop init done
+OV5647 on by app done
+g_cursensorstream: 0
+Event loop start
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=0
+QRCODE_COMPLETE detections=0
+WE2_COLD invoke_us=8748 cpu_pre_us=121 npu_us=8626 cpu_post_us=1
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=1961455138
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13771 invoke_us=8748 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1311 wait_us=0
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=1
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=278193155
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1311 wait_us=77130
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=2
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=355517210
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8748 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1310 wait_us=77908
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=3
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=3133840270
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1311 wait_us=77910
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=4
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=3246970924
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1311 wait_us=77897
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=5
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=3639881412
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1311 wait_us=77899
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=6
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=1082702501
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1311 wait_us=77897
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=7
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=1886796353
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1312 wait_us=77897
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=8
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=2769334965
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1311 wait_us=77897
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=9
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=2359651377
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1311 wait_us=77898
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=10
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=2113899759
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1322 wait_us=77899
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=11
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=1185867321
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1323 wait_us=77887
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=12
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=512068847
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1323 wait_us=77887
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=13
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=3676068652
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1323 wait_us=77899
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=14
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=619044400
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8748 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1323 wait_us=77887
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=15
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=3514021901
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1323 wait_us=77898
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=16
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=1688388776
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8748 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1323 wait_us=77887
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=17
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=1884292062
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8748 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1323 wait_us=77885
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=18
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=3576834474
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1322 wait_us=77886
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=19
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=320773461
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1323 wait_us=77887
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=20
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=16899408
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1323 wait_us=77899
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=21
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=4259433436
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1322 wait_us=77913
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=22
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=2755872308
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8748 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1324 wait_us=77887
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=23
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=2701877078
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8748 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1323 wait_us=77886
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=24
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=587362369
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1323 wait_us=77886
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=25
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=2065836123
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1322 wait_us=77898
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=26
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=2725130356
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1322 wait_us=77885
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=27
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=1667142051
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1323 wait_us=77887
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=28
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=2774826292
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1323 wait_us=77884
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=29
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=47728474
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1324 wait_us=77887
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=30
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=3364252063
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8748 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1324 wait_us=77909
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=31
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=3733115904
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1323 wait_us=77885
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=32
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=3799340661
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8748 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1324 wait_us=77884
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=33
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=2088651336
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1324 wait_us=77887
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=34
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=2057933946
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1322 wait_us=77886
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=35
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=4267406384
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8748 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1323 wait_us=77888
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=36
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=1951101935
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1323 wait_us=77883
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=37
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=1579449544
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1323 wait_us=77885
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=38
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=2832921074
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8748 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1323 wait_us=77886
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=39
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=1643814344
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1324 wait_us=77885
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=40
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=1648586848
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1323 wait_us=77884
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=41
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=3984306189
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1322 wait_us=77885
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=42
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=4106370908
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1323 wait_us=77885
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=43
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=1190964938
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1323 wait_us=77888
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=44
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=172562813
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1323 wait_us=77886
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=45
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=2485461801
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1324 wait_us=77896
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=46
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=3575061094
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8749 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1323 wait_us=77886
+WE2_FRAME model=qrcode-pruned-sram width=192 height=160 sequence=47
+QRCODE_COMPLETE detections=0
+WE2_IMAGE_BEGIN width=120 height=100 channels=1 bytes=12000 checksum=2413844260
+WE2_IMAGE_DATA encoded_bytes=541
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=543
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=544
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=545
+WE2_IMAGE_DATA encoded_bytes=161
+WE2_IMAGE_END
+WE2_END pre_us=13772 invoke_us=8748 cpu_pre_us=121 npu_us=8626 cpu_post_us=1 post_us=1323 wait_us=77887

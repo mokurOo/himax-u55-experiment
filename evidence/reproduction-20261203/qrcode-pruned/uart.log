@@ -1,0 +1,84 @@
+INFO - WARN - MPS3_SCC->CFG_ACLK reads 0. Assuming default clock of 32000000
+Processor internal clock: 32000000Hz
+INFO - V2M-MPS3 revision A
+INFO - Application Note AN228, Revision C
+INFO - MPS3 build 3
+INFO - MPS3 core clock has been set to: 32000000Hz
+INFO - CPU ID: 0x411fd220
+INFO - CPU: Cortex-M55 r1p0
+INFO - Ethos-U device initialised
+INFO - Ethos-U version info:
+INFO - 	Arch:       v1.1.0
+INFO - 	Driver:     v0.16.0
+INFO - 	MACs/cc:    64
+INFO - 	Cmd stream: v0
+INFO - Target system design: Arm Corstone-300 - AN552
+INFO - Arm Corstone-300 - AN552 platform initialised
+INFO - ARM ML Embedded Evaluation Kit
+INFO - Version 22.2.0 Build date: Dec  3 2026 @ 16:33:09
+INFO - Copyright (C) ARM Ltd 2021-2022. All rights reserved.
+INFO - Model pointer: 0x90000000
+INFO - Creating allocator using tensor arena in SRAM
+INFO - Allocating tensors
+INFO - Model INPUT tensors: 
+INFO - 	tensor type is INT8
+INFO - 	tensor occupies 30720 bytes with dimensions
+INFO - 		0:   1
+INFO - 		1: 160
+INFO - 		2: 192
+INFO - 		3:   1
+INFO - Quant dimension: 0
+INFO - Scale[0] = 0.003922
+INFO - ZeroPoint[0] = -128
+INFO - Model OUTPUT tensors: 
+INFO - 	tensor type is INT8
+INFO - 	tensor occupies 19680 bytes with dimensions
+INFO - 		0:   1
+INFO - 		1:  20
+INFO - 		2:  24
+INFO - 		3:  41
+INFO - Quant dimension: 0
+INFO - Scale[0] = 0.090694
+INFO - ZeroPoint[0] = -40
+INFO - 	tensor type is INT8
+INFO - 	tensor occupies 4920 bytes with dimensions
+INFO - 		0:   1
+INFO - 		1:  10
+INFO - 		2:  12
+INFO - 		3:  41
+INFO - Quant dimension: 0
+INFO - Scale[0] = 0.081795
+INFO - ZeroPoint[0] = -30
+INFO - 	tensor type is INT8
+INFO - 	tensor occupies 1230 bytes with dimensions
+INFO - 		0:   1
+INFO - 		1:   5
+INFO - 		2:   6
+INFO - 		3:  41
+INFO - Quant dimension: 0
+INFO - Scale[0] = 0.075869
+INFO - ZeroPoint[0] = -23
+INFO - 	tensor type is INT8
+INFO - 	tensor occupies 630 bytes with dimensions
+INFO - 		0:   1
+INFO - 		1:   1
+INFO - 		2: 630
+INFO - Quant dimension: 0
+INFO - Scale[0] = 0.056683
+INFO - ZeroPoint[0] = -35
+INFO - Activation buffer (a.k.a tensor arena) size used: 185728
+INFO - Number of operators: 1
+INFO - 	Operator 0: ethos-u
+INFO - 1 input tensor/s populated with 30720 bytes with data read from 0x92000000
+INFO - QRCODE_PRUNED_INVOKE_BEGIN
+INFO - Final results:
+INFO - Total number of inferences: 1
+INFO - Profile for Inference:
+INFO - NPU AXI0_RD_DATA_BEAT_RECEIVED beats: 508380
+INFO - NPU AXI0_WR_DATA_BEAT_WRITTEN beats: 188134
+INFO - NPU AXI1_RD_DATA_BEAT_RECEIVED beats: 47465
+INFO - NPU ACTIVE cycles: 3466102
+INFO - NPU IDLE cycles: 964
+INFO - NPU TOTAL cycles: 3467066
+INFO - 4 output tensor/s worth 26460 bytes copied to 0x93000000
+INFO - Inference completed.

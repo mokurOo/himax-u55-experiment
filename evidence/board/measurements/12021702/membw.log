@@ -1,0 +1,43 @@
+PS C:\Users\MC\Downloads\12021702\grove-v2-membw> .\.venv\Scripts\python.exe -m serial.tools.miniterm --raw COM9 921600
+--- Miniterm on COM9  921600,8,N,1 ---
+--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H ---
+1st BL Modem Build DATE=Nov 30 2023, 0x0002000b
+Please input any key to enter X-Modem mode in 100 ms
+waiting input key...
+slot flash_offset 0x00100000
+New MemDesp himax_sec_SB_image_process PASS
+set_memory_s_ns
+bl_status = 0x800000, HX_DSP_FLAG 1
+bl_status = 0x800000
+jump_addr=0x10000000
+Compiler Version: ARM GNU, 13.3.1 20240614
+wakeup_event=0x0,WakeupEvt1=0x0, freq=400000000
+ori_clk src info, 0x56100030=4077
+ori_clk src info, 0x56100034=0
+ori_clk src info, 0x56100038=c1a4
+clk src info, 0x56100030=4037
+clk src info, 0x56100034=0
+clk src info, 0x56100038=c1b8
+__GNUC
+__mm_start_addr__ address: 3401f000
+WE2_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 qspi_sck_hz=0 mode=3
+WE2_MEMBW_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 qspi_sck_hz=0 sram_a=0x3401f000 sram_b=0x3409f000 flash_addr=0x3a3bb000
+WE2_MEMBW name=dtcm_seq_read_8k bytes=40960 us=55 mbps_x100=74219 ops=10240 cyc_per_op_x100=215 ns_per_op_x10=53
+WE2_MEMBW name=dtcm_seq_write_8k bytes=40960 us=51 mbps_x100=79092 ops=10240 cyc_per_op_x100=202 ns_per_op_x10=50
+WE2_MEMBW name=dtcm_memcpy_8k bytes=40960 us=307 mbps_x100=13307 ops=5 cyc_per_op_x100=2462300 ns_per_op_x10=615575
+WE2_MEMBW name=sram_l1_warm_read_16k bytes=81920 us=123 mbps_x100=66151 ops=20480 cyc_per_op_x100=241 ns_per_op_x10=60
+WE2_MEMBW name=sram_cold_seq_read_512k bytes=1572864 us=2339 mbps_x100=67241 ops=393216 cyc_per_op_x100=237 ns_per_op_x10=59
+WE2_MEMBW name=sram_cold_seq_write_512k bytes=1572864 us=2950 mbps_x100=53315 ops=393216 cyc_per_op_x100=300 ns_per_op_x10=75
+WE2_MEMBW name=sram_cold_memcpy_512k bytes=1572864 us=12789 mbps_x100=12298 ops=3 cyc_per_op_x100=170523900 ns_per_op_x10=42630975
+WE2_MEMBW name=sram_rand_ptrchase_512k_64b bytes=32768 us=163 mbps_x100=19990 ops=8192 cyc_per_op_x100=800 ns_per_op_x10=200
+WE2_MEMBW name=flash_xip_cold_seq_read_512k bytes=1572864 us=59967 mbps_x100=2622 ops=393216 cyc_per_op_x100=6100 ns_per_op_x10=1525
+WE2_MEMBW name=flash_xip_cold_seq_read_1m bytes=2097152 us=79956 mbps_x100=2622 ops=524288 cyc_per_op_x100=6100 ns_per_op_x10=1525
+WE2_MEMBW name=flash_to_sram_memcpy_384k bytes=1179648 us=579165 mbps_x100=203 ops=3 cyc_per_op_x100=3427236337 ns_per_op_x10=1930550908
+WE2_MEMBW name=flash_to_sram_memcpy_512k bytes=1572864 us=772213 mbps_x100=203 ops=3 cyc_per_op_x100=1706247574 ns_per_op_x10=2574045541
+WE2_MEMBW name=flash_xip_stride64_read_512k bytes=32768 us=4915 mbps_x100=666 ops=8192 cyc_per_op_x100=24000 ns_per_op_x10=6000
+WE2_MEMBW name=flash_xip_stride4k_read_1m bytes=1024 us=153 mbps_x100=666 ops=256 cyc_per_op_x100=24014 ns_per_op_x10=6003
+WE2_MEMBW_COMPLETE sink=866147613
+
+_[TEST COMPLETE]_________________________________________________
+
+

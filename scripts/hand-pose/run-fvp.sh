@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-FileCopyrightText: Copyright 2026 Arm Limited and/or its affiliates <open-source-office@arm.com>
+# SPDX-License-Identifier: Apache-2.0
 set -euo pipefail
 
 root=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)
@@ -54,7 +56,7 @@ if ! cmake -S "$deps/mlek-22.02" -B "$build" -DUSE_CASE_BUILD=inference_runner \
     tail -n 40 "$build/configure.log"
     exit 1
 fi
-if ! cmake --build "$build" --parallel 8 > "$build/build.log" 2>&1; then
+if ! cmake --build "$build" --parallel "${HIMAX_BUILD_JOBS:-4}" > "$build/build.log" 2>&1; then
     tail -n 45 "$build/build.log"
     exit 1
 fi

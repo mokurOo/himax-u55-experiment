@@ -1,0 +1,93 @@
+{
+  "pose": [
+    {
+      "session": "20261202-150910",
+      "clock_lines": [],
+      "batches": 0,
+      "measured_frames": 0,
+      "preview_frame_ends": 0,
+      "jpeg_messages": 0,
+      "pose_detections": 0,
+      "obb_detections": 0,
+      "errors": [
+        "HAND_POSE_ERROR input or output count mismatch",
+        "HAND_POSE_ERROR input or output count mismatch",
+        "HAND_POSE_ERROR input or output count mismatch"
+      ]
+    },
+    {
+      "session": "20261202-151227",
+      "clock_lines": [
+        "WE2_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 mode=1"
+      ],
+      "batches": 6,
+      "measured_frames": 600,
+      "preview_frame_ends": 0,
+      "jpeg_messages": 0,
+      "pose_detections": 0,
+      "obb_detections": 0,
+      "errors": [],
+      "performance": {
+        "pre_mean_us": 26784.0,
+        "invoke_mean_us": 127993.0,
+        "post_mean_us": 24.0,
+        "pipeline_fps": 5.334833307295735,
+        "invoke_only_fps": 7.812927269460048,
+        "invoke_min_us": 127993,
+        "invoke_max_us": 127994,
+        "pipeline_period_ms": 187.4472813672424,
+        "outside_processing_ms": 32.64628136724241
+      }
+    },
+    {
+      "session": "20261202-151648",
+      "clock_lines": [
+        "WE2_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 mode=2"
+      ],
+      "batches": 0,
+      "measured_frames": 0,
+      "preview_frame_ends": 683,
+      "jpeg_messages": 684,
+      "pose_detections": 0,
+      "obb_detections": 0,
+      "errors": []
+    }
+  ],
+  "qrcode": [
+    {
+      "session": "20261202-145258",
+      "clock_lines": [],
+      "batches": 30,
+      "measured_frames": 3000,
+      "preview_frame_ends": 0,
+      "jpeg_messages": 0,
+      "pose_detections": 0,
+      "obb_detections": 0,
+      "errors": [],
+      "performance": {
+        "pre_mean_us": 24348.0,
+        "invoke_mean_us": 43316.0,
+        "post_mean_us": 1260.0,
+        "pipeline_fps": 8.002966662639913,
+        "invoke_only_fps": 23.08615753993905,
+        "invoke_min_us": 43315,
+        "invoke_max_us": 43316,
+        "pipeline_period_ms": 124.95366307950272,
+        "outside_processing_ms": 56.02966307950271
+      }
+    },
+    {
+      "session": "20261202-150447",
+      "clock_lines": [
+        "WE2_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 mode=2"
+      ],
+      "batches": 0,
+      "measured_frames": 0,
+      "preview_frame_ends": 1420,
+      "jpeg_messages": 1422,
+      "pose_detections": 0,
+      "obb_detections": 79,
+      "errors": []
+    }
+  ]
+}

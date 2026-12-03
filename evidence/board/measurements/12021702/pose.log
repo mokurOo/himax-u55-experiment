@@ -1,0 +1,60 @@
+PS C:\Users\MC\Downloads\12021702\grove-v2-pose> .\.venv\Scripts\python.exe -m serial.tools.miniterm --raw COM9 921600
+--- Miniterm on COM9  921600,8,N,1 ---
+--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H ---
+1st BL Modem Build DATE=Nov 30 2023, 0x0002000b
+Please input any key to enter X-Modem mode in 100 ms
+waiting input key...
+slot flash_offset 0x00000000
+New MemDesp himax_sec_SB_image_process PASS
+set_memory_s_ns
+bl_status = 0x800000, HX_DSP_FLAG 1
+bl_status = 0x800000
+jump_addr=0x10000000
+Compiler Version: ARM GNU, 13.3.1 20240614
+wakeup_event=0x0,WakeupEvt1=0x0, freq=400000000
+ori_clk src info, 0x56100030=4077
+ori_clk src info, 0x56100034=0
+ori_clk src info, 0x56100038=c1a4
+clk src info, 0x56100030=4037
+clk src info, 0x56100034=0
+clk src info, 0x56100038=c1b8
+__GNUC
+__mm_start_addr__ address: 34043c00
+HAND_POSE_READY model=0x3a3bb000 arena=1137024
+WE2_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 qspi_sck_hz=0 mode=0
+HAND_POSE_BOX index=885 score_milli=943 cx_milli=55248 cy_milli=121734 w_milli=87087 h_milli=140462
+HAND_POSE_POINT 0 x_milli=37028 y_milli=180783 score_milli=977
+HAND_POSE_POINT 1 x_milli=57720 y_milli=173159 score_milli=984
+HAND_POSE_POINT 2 x_milli=72967 y_milli=153556 score_milli=992
+HAND_POSE_POINT 3 x_milli=81679 y_milli=133954 score_milli=992
+HAND_POSE_POINT 4 x_milli=88213 y_milli=119796 score_milli=988
+HAND_POSE_POINT 5 x_milli=65343 y_milli=120885 score_milli=996
+HAND_POSE_POINT 6 x_milli=70788 y_milli=99104 score_milli=996
+HAND_POSE_POINT 7 x_milli=72967 y_milli=81679 score_milli=996
+HAND_POSE_POINT 8 x_milli=72967 y_milli=68610 score_milli=992
+HAND_POSE_POINT 9 x_milli=52275 y_milli=119796 score_milli=996
+HAND_POSE_POINT 10 x_milli=57720 y_milli=93659 score_milli=996
+HAND_POSE_POINT 11 x_milli=59898 y_milli=75145 score_milli=996
+HAND_POSE_POINT 12 x_milli=62076 y_milli=62076 score_milli=992
+HAND_POSE_POINT 13 x_milli=39206 y_milli=120885 score_milli=996
+HAND_POSE_POINT 14 x_milli=41384 y_milli=94748 score_milli=996
+HAND_POSE_POINT 15 x_milli=46829 y_milli=76234 score_milli=996
+HAND_POSE_POINT 16 x_milli=50096 y_milli=65343 score_milli=992
+HAND_POSE_POINT 17 x_milli=23959 y_milli=127419 score_milli=992
+HAND_POSE_POINT 18 x_milli=26137 y_milli=106727 score_milli=996
+HAND_POSE_POINT 19 x_milli=26137 y_milli=93659 score_milli=992
+HAND_POSE_POINT 20 x_milli=29404 y_milli=80590 score_milli=992
+HAND_POSE_COMPLETE points=21
+WE2_SINGLE pass=0 pre_us=9051 invoke_us=127951 cpu_pre_us=12443 npu_us=110193 cpu_post_us=5315 post_us=18059 npu_calls=1
+WE2_PMU group=0 samples=1 ccntr_mean=44077091 c0_mean=44076706 c1_mean=386 c2_mean=13103304 c3_mean=9757002
+WE2_COLD invoke_us=127951 cpu_pre_us=12443 npu_us=110193 cpu_post_us=5315
+WE2_SINGLE pass=1 pre_us=9051 invoke_us=127951 cpu_pre_us=12443 npu_us=110193 cpu_post_us=5315 post_us=45 npu_calls=1
+WE2_PMU group=1 samples=1 ccntr_mean=44077091 c0_mean=7524942 c1_mean=393108 c2_mean=3768142 c3_mean=8396677
+WE2_SINGLE pass=2 pre_us=9051 invoke_us=127951 cpu_pre_us=12443 npu_us=110193 cpu_post_us=5315 post_us=45 npu_calls=1
+WE2_PMU group=2 samples=1 ccntr_mean=44077091 c0_mean=3635141 c1_mean=1805889 c2_mean=3866536 c3_mean=397748
+WE2_SINGLE pass=3 pre_us=9051 invoke_us=127951 cpu_pre_us=12443 npu_us=110193 cpu_post_us=5315 post_us=45 npu_calls=1
+WE2_PMU group=3 samples=1 ccntr_mean=44077091 c0_mean=422928 c1_mean=28002005 c2_mean=0 c3_mean=0
+
+_[TEST COMPLETE]_________________________________________________
+
+

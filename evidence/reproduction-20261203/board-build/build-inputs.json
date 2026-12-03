@@ -1,0 +1,15 @@
+{
+  "target": "qrcode-pruned-sram",
+  "mode": "fixed",
+  "qr_arena_kib": 192,
+  "model_sha256": "7221f62b75c991dac124eacb3333f7bb46efb072e8c94ce3111bbdd123effbb3",
+  "firmware_elf_sha256": "adf035f43f0e1e5e9a9b4174bdd66f64002b22917f4b9c6c6614928b6c63907b",
+  "source_commit": "2925766b7530afdcde7f64c88be91c7323cf0a74",
+  "board_validation": "not performed for this rebuild",
+  "memory_metrics": {
+    "arena_used_bytes": "runtime QRCODE_READY / HAND_POSE log",
+    "heap_peak": "unmeasured",
+    "stack_peak": "unmeasured",
+    "npu_scratch_peak": "not separately instrumented; shared inside arena"
+  }
+}

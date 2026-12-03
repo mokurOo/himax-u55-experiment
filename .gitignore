@@ -10,3 +10,8 @@ artifacts/
 __pycache__/
 *.py[cod]
 .vscode/
+
+dist/
+.verification/
+*.pyc
+.mpl/

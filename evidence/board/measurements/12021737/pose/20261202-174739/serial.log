@@ -1,0 +1,91 @@
+SERIAL_RECONNECT could not open port 'COM9': FileNotFoundError(2, '系统找不到指定的文件。', None, 2)
+1st BL Modem Build DATE=Nov 30 2023, 0x0002000b
+Please input any key to enter X-Modem mode in 100 ms
+waiting input key...
+slot flash_offset 0x00000000
+New MemDesp himax_sec_SB_image_process PASS
+set_memory_s_ns
+bl_status = 0x800000, HX_DSP_FLAG 1
+bl_status = 0x800000
+jump_addr=0x10000000
+Compiler Version: ARM GNU, 13.3.1 20240614
+wakeup_event=0x0,WakeupEvt1=0x0, freq=400000000
+ori_clk src info, 0x56100030=4077
+ori_clk src info, 0x56100034=0
+ori_clk src info, 0x56100038=c1a4
+clk src info, 0x56100030=4037
+clk src info, 0x56100034=0
+clk src info, 0x56100038=c1b8
+__GNUC
+__mm_start_addr__ address: 3401f000
+HAND_POSE_READY model=0x3a3bb000 arena=1137024
+WE2_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 qspi_sck_hz=0 mode=1
+cis_OV5647_init
+mclk DIV3, xshutdown_pin=82
+Set PA1(AON_GPIO1) to High
+hx_drv_cis_set_slaveID(0x36)
+OV5647 Init Stream by app
+WD1[3415f064], WD2_J[3415f064], WD3_RAW[34163b64], JPAuto[3415f000]
+MIPI TX CLK: 96M
+MIPI CSI Init Enable
+MIPI TX CLK: 96M
+MIPI BITRATE 1LANE: 440M
+MIPI DATA LANE: 2
+MIPI PIXEL DEPTH: 10
+MIPI LINE LENGTH: 640
+MIPI FRAME LENGTH: 480
+MIPI CONTINUOUSOUT: 1
+MIPI DESKEW: 0
+t_input: 7387ns
+t_output: 6666ns
+t_preload: 385ns
+MIPI RX FIFO FILL: 10
+MIPI TX FIFO FILL: 0
+RESET MIPI CSI RX/TX
+VMUTE: 0x00000000
+0x53061000: 0x0606070D
+0x53061004: 0x2B07201C
+0x53061008: 0x00000505
+0x5306100C: 0x00005500
+0x53061010: 0x00000000
+sensor_type: 15
+Event loop init done
+OV5647 on by app done
+g_cursensorstream: 0
+Event loop start
+WE2_COLD invoke_us=127994 cpu_pre_us=12445 npu_us=110233 cpu_post_us=5315
+WE2_PERF samples=100 wait_mean_us=31252 pre_mean_us=28165 invoke_mean_us=127995 invoke_min_us=127994 invoke_max_us=127995 cpu_pre_mean_us=12445 npu_mean_us=110233 cpu_post_mean_us=5315 post_mean_us=24 pipeline_millifps=5334
+WE2_PMU group=0 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=44092952 c1_mean=386 c2_mean=13103304 c3_mean=9757002
+WE2_PMU group=1 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=7524942 c1_mean=393108 c2_mean=3768142 c3_mean=8396695
+WE2_PMU group=2 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=3635141 c1_mean=1805889 c2_mean=3885756 c3_mean=422300
+WE2_PMU group=3 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=422928 c1_mean=28001922 c2_mean=0 c3_mean=0
+WE2_PERF samples=100 wait_mean_us=31168 pre_mean_us=28165 invoke_mean_us=127995 invoke_min_us=127994 invoke_max_us=127995 cpu_pre_mean_us=12445 npu_mean_us=110233 cpu_post_mean_us=5315 post_mean_us=24 pipeline_millifps=5337
+WE2_PMU group=0 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=44092952 c1_mean=386 c2_mean=13103304 c3_mean=9757002
+WE2_PMU group=1 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=7524942 c1_mean=393108 c2_mean=3768142 c3_mean=8396695
+WE2_PMU group=2 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=3635141 c1_mean=1805889 c2_mean=3885756 c3_mean=422300
+WE2_PMU group=3 axi_mode=0 samples=25 ccntr_mean=44093338 c0_mean=422928 c1_mean=28001922 c2_mean=0 c3_mean=0
+WE2_PERF samples=100 wait_mean_us=31168 pre_mean_us=28165 invoke_mean_us=127995 invoke_min_us=127994 invoke_max_us=127995 cpu_pre_mean_us=12445 npu_mean_us=110233 cpu_post_mean_us=5315 post_mean_us=24 pipeline_millifps=5337
+WE2_PMU group=0 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=44092952 c1_mean=386 c2_mean=13103304 c3_mean=9757002
+WE2_PMU group=1 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=7524942 c1_mean=393108 c2_mean=3768142 c3_mean=8396695
+WE2_PMU group=2 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=3635141 c1_mean=1805889 c2_mean=3885756 c3_mean=422300
+WE2_PMU group=3 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=422928 c1_mean=28001922 c2_mean=0 c3_mean=0
+WE2_PERF samples=100 wait_mean_us=31168 pre_mean_us=28165 invoke_mean_us=127995 invoke_min_us=127994 invoke_max_us=127995 cpu_pre_mean_us=12445 npu_mean_us=110233 cpu_post_mean_us=5315 post_mean_us=24 pipeline_millifps=5337
+WE2_PMU group=0 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=44092952 c1_mean=386 c2_mean=13103304 c3_mean=9757002
+WE2_PMU group=1 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=7524942 c1_mean=393108 c2_mean=3768142 c3_mean=8396695
+WE2_PMU group=2 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=3635141 c1_mean=1805889 c2_mean=3885756 c3_mean=422300
+WE2_PMU group=3 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=422928 c1_mean=28001922 c2_mean=0 c3_mean=0
+WE2_PERF samples=100 wait_mean_us=31168 pre_mean_us=28165 invoke_mean_us=127995 invoke_min_us=127994 invoke_max_us=127995 cpu_pre_mean_us=12445 npu_mean_us=110233 cpu_post_mean_us=5315 post_mean_us=24 pipeline_millifps=5337
+WE2_PMU group=0 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=44092952 c1_mean=386 c2_mean=13103304 c3_mean=9757002
+WE2_PMU group=1 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=7524942 c1_mean=393108 c2_mean=3768142 c3_mean=8396695
+WE2_PMU group=2 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=3635141 c1_mean=1805889 c2_mean=3885756 c3_mean=422300
+WE2_PMU group=3 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=422928 c1_mean=28001922 c2_mean=0 c3_mean=0
+WE2_PERF samples=100 wait_mean_us=31168 pre_mean_us=28165 invoke_mean_us=127995 invoke_min_us=127994 invoke_max_us=127995 cpu_pre_mean_us=12445 npu_mean_us=110233 cpu_post_mean_us=5315 post_mean_us=24 pipeline_millifps=5337
+WE2_PMU group=0 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=44092952 c1_mean=386 c2_mean=13103304 c3_mean=9757002
+WE2_PMU group=1 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=7524942 c1_mean=393108 c2_mean=3768142 c3_mean=8396695
+WE2_PMU group=2 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=3635141 c1_mean=1805889 c2_mean=3885756 c3_mean=422300
+WE2_PMU group=3 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=422928 c1_mean=28001922 c2_mean=0 c3_mean=0
+WE2_PERF samples=100 wait_mean_us=31169 pre_mean_us=28165 invoke_mean_us=127995 invoke_min_us=127994 invoke_max_us=127995 cpu_pre_mean_us=12445 npu_mean_us=110233 cpu_post_mean_us=5315 post_mean_us=24 pipeline_millifps=5337
+WE2_PMU group=0 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=44092952 c1_mean=386 c2_mean=13103304 c3_mean=9757002
+WE2_PMU group=1 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=7524942 c1_mean=393108 c2_mean=3768142 c3_mean=8396695
+WE2_PMU group=2 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=3635141 c1_mean=1805889 c2_mean=3885756 c3_mean=422300
+WE2_PMU group=3 axi_mode=0 samples=25 ccntr_mean=44093337 c0_mean=422928 c1_mean=28001922 c2_mean=0 c3_mean=0

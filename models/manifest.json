@@ -26,5 +26,12 @@
     "original_path": "/home/mokuroo/documents/python/yolo_hand/results/runs/yolo_hand_pose_224/export/model_int8_pixel_split.tflite",
     "bytes": 3752728,
     "sha256": "b484456bf6762361af239b52b946d7725f06bec510fae3341b2f35b09eb18ae3"
+  },
+  {
+    "name": "qrcode-pruned",
+    "file": "models/qrcode_pruned.tflite",
+    "original_path": "artifacts/qrcode-pruned/source/model_int8_out.tflite",
+    "bytes": 1077736,
+    "sha256": "0c1046f47cf20c932b5f881d0ee454c5a16c3fe674d27309d39ac79939fe9683"
   }
 ]
