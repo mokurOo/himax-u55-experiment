@@ -15,3 +15,8 @@ dist/
 .verification/
 *.pyc
 .mpl/
+
+# Ignore both cloned directories and local validation symlinks.
+/ML_FVP_EVALUATION
+/Seeed_Grove_Vision_AI_Module_V2
+/SSCMA-Micro
