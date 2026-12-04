@@ -1,0 +1,305 @@
+WE2_SINGLE pass=0 window=1 pre_us=30690 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=0 pass=0 window=1 cycle=20445027 calls=1 c0=20444646 c1=382 c2=9547776 c3=9046704 active=20444646 idle=382
+ASR_FIXED pass=0 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=1 window=0 pre_us=42054 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=1 pass=1 window=0 cycle=20445027 calls=1 c0=30 c1=30798 c2=0 c3=14862
+WE2_SINGLE pass=1 window=1 pre_us=30671 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=1 pass=1 window=1 cycle=20445025 calls=1 c0=30 c1=30798 c2=0 c3=14862
+ASR_FIXED pass=1 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=2 window=0 pre_us=42062 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=2 pass=2 window=0 cycle=20445025 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+WE2_SINGLE pass=2 window=1 pre_us=30683 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=2 pass=2 window=1 cycle=20445025 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+ASR_FIXED pass=2 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=3 window=0 pre_us=42054 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=3 pass=3 window=0 cycle=20445025 calls=1 c0=299002 c1=19995306 c2=0 c3=0
+WE2_SINGLE pass=3 window=1 pre_us=30701 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=3 pass=3 window=1 cycle=20445025 calls=1 c0=299002 c1=19995306 c2=0 c3=0
+ASR_FIXED pass=3 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_PERF samples=8 pre_mean_us=36370 invoke_mean_us=51381 cpu_pre_mean_us=267 npu_mean_us=51113 cpu_post_mean_us=1 post_mean_us=59 invoke_min_us=51381 invoke_max_us=51382
+WE2_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 qspi_sck_hz=0 lsc_ref_hz=24000000 pdm_hz=24000000 uart_baud=921600 mode=0
+WE2_SINGLE pass=4 window=0 pre_us=42049 invoke_us=51382 cpu_pre_us=268 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=0 pass=4 window=0 cycle=20445027 calls=1 c0=20444646 c1=382 c2=9547776 c3=9046704 active=20444646 idle=382
+WE2_SINGLE pass=4 window=1 pre_us=30682 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=0 pass=4 window=1 cycle=20445025 calls=1 c0=20444644 c1=382 c2=9547776 c3=9046704 active=20444644 idle=382
+ASR_FIXED pass=4 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=5 window=0 pre_us=42061 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=1 pass=5 window=0 cycle=20445027 calls=1 c0=30 c1=30798 c2=0 c3=14862
+WE2_SINGLE pass=5 window=1 pre_us=30681 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=1 pass=5 window=1 cycle=20445025 calls=1 c0=30 c1=30798 c2=0 c3=14862
+ASR_FIXED pass=5 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=6 window=0 pre_us=42056 invoke_us=51382 cpu_pre_us=268 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=2 pass=6 window=0 cycle=20445027 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+WE2_SINGLE pass=6 window=1 pre_us=30676 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=2 pass=6 window=1 cycle=20445025 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+ASR_FIXED pass=6 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=7 window=0 pre_us=42062 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=3 pass=7 window=0 cycle=20445025 calls=1 c0=299002 c1=19995306 c2=0 c3=0
+WE2_SINGLE pass=7 window=1 pre_us=30686 invoke_us=51382 cpu_pre_us=268 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=3 pass=7 window=1 cycle=20445027 calls=1 c0=299002 c1=19995308 c2=0 c3=0
+ASR_FIXED pass=7 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_PERF samples=8 pre_mean_us=36369 invoke_mean_us=51381 cpu_pre_mean_us=267 npu_mean_us=51113 cpu_post_mean_us=1 post_mean_us=59 invoke_min_us=51381 invoke_max_us=51382
+WE2_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 qspi_sck_hz=0 lsc_ref_hz=24000000 pdm_hz=24000000 uart_baud=921600 mode=0
+WE2_SINGLE pass=8 window=0 pre_us=42047 invoke_us=51382 cpu_pre_us=268 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=0 pass=8 window=0 cycle=20445025 calls=1 c0=20444644 c1=382 c2=9547776 c3=9046704 active=20444644 idle=382
+WE2_SINGLE pass=8 window=1 pre_us=30677 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=0 pass=8 window=1 cycle=20445025 calls=1 c0=20444644 c1=382 c2=9547776 c3=9046704 active=20444644 idle=382
+ASR_FIXED pass=8 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=9 window=0 pre_us=42051 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=1 pass=9 window=0 cycle=20445027 calls=1 c0=30 c1=30798 c2=0 c3=14862
+WE2_SINGLE pass=9 window=1 pre_us=30690 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=1 pass=9 window=1 cycle=20445027 calls=1 c0=30 c1=30798 c2=0 c3=14862
+ASR_FIXED pass=9 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=10 window=0 pre_us=42052 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=2 pass=10 window=0 cycle=20445025 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+WE2_SINGLE pass=10 window=1 pre_us=30684 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=2 pass=10 window=1 cycle=20445025 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+ASR_FIXED pass=10 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=11 window=0 pre_us=42059 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=3 pass=11 window=0 cycle=20445025 calls=1 c0=299002 c1=19995306 c2=0 c3=0
+WE2_SINGLE pass=11 window=1 pre_us=30676 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=3 pass=11 window=1 cycle=20445027 calls=1 c0=299002 c1=19995308 c2=0 c3=0
+ASR_FIXED pass=11 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_PERF samples=8 pre_mean_us=36367 invoke_mean_us=51381 cpu_pre_mean_us=267 npu_mean_us=51113 cpu_post_mean_us=1 post_mean_us=59 invoke_min_us=51381 invoke_max_us=51382
+WE2_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 qspi_sck_hz=0 lsc_ref_hz=24000000 pdm_hz=24000000 uart_baud=921600 mode=0
+WE2_SINGLE pass=12 window=0 pre_us=42056 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=0 pass=12 window=0 cycle=20445025 calls=1 c0=20444644 c1=382 c2=9547776 c3=9046704 active=20444644 idle=382
+WE2_SINGLE pass=12 window=1 pre_us=30695 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=0 pass=12 window=1 cycle=20445027 calls=1 c0=20444646 c1=382 c2=9547776 c3=9046704 active=20444646 idle=382
+ASR_FIXED pass=12 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=13 window=0 pre_us=42045 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=1 pass=13 window=0 cycle=20445027 calls=1 c0=30 c1=30798 c2=0 c3=14862
+WE2_SINGLE pass=13 window=1 pre_us=30683 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=1 pass=13 window=1 cycle=20445025 calls=1 c0=30 c1=30798 c2=0 c3=14862
+ASR_FIXED pass=13 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=14 window=0 pre_us=42044 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=2 pass=14 window=0 cycle=20445025 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+WE2_SINGLE pass=14 window=1 pre_us=30676 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=2 pass=14 window=1 cycle=20445027 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+ASR_FIXED pass=14 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=15 window=0 pre_us=42068 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=3 pass=15 window=0 cycle=20445025 calls=1 c0=299002 c1=19995306 c2=0 c3=0
+WE2_SINGLE pass=15 window=1 pre_us=30682 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=3 pass=15 window=1 cycle=20445027 calls=1 c0=299002 c1=19995308 c2=0 c3=0
+ASR_FIXED pass=15 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_PERF samples=8 pre_mean_us=36368 invoke_mean_us=51381 cpu_pre_mean_us=267 npu_mean_us=51113 cpu_post_mean_us=1 post_mean_us=59 invoke_min_us=51381 invoke_max_us=51382
+WE2_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 qspi_sck_hz=0 lsc_ref_hz=24000000 pdm_hz=24000000 uart_baud=921600 mode=0
+WE2_SINGLE pass=16 window=0 pre_us=42066 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=0 pass=16 window=0 cycle=20445025 calls=1 c0=20444644 c1=382 c2=9547776 c3=9046704 active=20444644 idle=382
+WE2_SINGLE pass=16 window=1 pre_us=30686 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=0 pass=16 window=1 cycle=20445027 calls=1 c0=20444646 c1=382 c2=9547776 c3=9046704 active=20444646 idle=382
+ASR_FIXED pass=16 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=17 window=0 pre_us=42065 invoke_us=51382 cpu_pre_us=268 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=1 pass=17 window=0 cycle=20445025 calls=1 c0=30 c1=30798 c2=0 c3=14862
+WE2_SINGLE pass=17 window=1 pre_us=30687 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=1 pass=17 window=1 cycle=20445027 calls=1 c0=30 c1=30798 c2=0 c3=14862
+ASR_FIXED pass=17 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=18 window=0 pre_us=42039 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=2 pass=18 window=0 cycle=20445027 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+WE2_SINGLE pass=18 window=1 pre_us=30683 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=2 pass=18 window=1 cycle=20445027 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+ASR_FIXED pass=18 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=19 window=0 pre_us=42059 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=3 pass=19 window=0 cycle=20445027 calls=1 c0=299002 c1=19995308 c2=0 c3=0
+WE2_SINGLE pass=19 window=1 pre_us=30691 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=3 pass=19 window=1 cycle=20445025 calls=1 c0=299002 c1=19995306 c2=0 c3=0
+ASR_FIXED pass=19 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_PERF samples=8 pre_mean_us=36372 invoke_mean_us=51381 cpu_pre_mean_us=267 npu_mean_us=51113 cpu_post_mean_us=1 post_mean_us=59 invoke_min_us=51381 invoke_max_us=51382
+WE2_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 qspi_sck_hz=0 lsc_ref_hz=24000000 pdm_hz=24000000 uart_baud=921600 mode=0
+WE2_SINGLE pass=20 window=0 pre_us=42059 invoke_us=51382 cpu_pre_us=268 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=0 pass=20 window=0 cycle=20445025 calls=1 c0=20444644 c1=382 c2=9547776 c3=9046704 active=20444644 idle=382
+WE2_SINGLE pass=20 window=1 pre_us=30674 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=0 pass=20 window=1 cycle=20445025 calls=1 c0=20444644 c1=382 c2=9547776 c3=9046704 active=20444644 idle=382
+ASR_FIXED pass=20 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=21 window=0 pre_us=42065 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=1 pass=21 window=0 cycle=20445027 calls=1 c0=30 c1=30798 c2=0 c3=14862
+WE2_SINGLE pass=21 window=1 pre_us=30673 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=1 pass=21 window=1 cycle=20445025 calls=1 c0=30 c1=30798 c2=0 c3=14862
+ASR_FIXED pass=21 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=22 window=0 pre_us=42071 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=2 pass=22 window=0 cycle=20445025 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+WE2_SINGLE pass=22 window=1 pre_us=30697 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=2 pass=22 window=1 cycle=20445027 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+ASR_FIXED pass=22 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=23 window=0 pre_us=42061 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=3 pass=23 window=0 cycle=20445025 calls=1 c0=299002 c1=19995306 c2=0 c3=0
+WE2_SINGLE pass=23 window=1 pre_us=30683 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=3 pass=23 window=1 cycle=20445027 calls=1 c0=299002 c1=19995308 c2=0 c3=0
+ASR_FIXED pass=23 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_PERF samples=8 pre_mean_us=36372 invoke_mean_us=51381 cpu_pre_mean_us=267 npu_mean_us=51113 cpu_post_mean_us=1 post_mean_us=59 invoke_min_us=51381 invoke_max_us=51382
+WE2_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 qspi_sck_hz=0 lsc_ref_hz=24000000 pdm_hz=24000000 uart_baud=921600 mode=0
+WE2_SINGLE pass=24 window=0 pre_us=42065 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=0 pass=24 window=0 cycle=20445027 calls=1 c0=20444646 c1=382 c2=9547776 c3=9046704 active=20444646 idle=382
+WE2_SINGLE pass=24 window=1 pre_us=30681 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=0 pass=24 window=1 cycle=20445025 calls=1 c0=20444644 c1=382 c2=9547776 c3=9046704 active=20444644 idle=382
+ASR_FIXED pass=24 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=25 window=0 pre_us=42054 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=1 pass=25 window=0 cycle=20445025 calls=1 c0=30 c1=30798 c2=0 c3=14862
+WE2_SINGLE pass=25 window=1 pre_us=30680 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=1 pass=25 window=1 cycle=20445025 calls=1 c0=30 c1=30798 c2=0 c3=14862
+ASR_FIXED pass=25 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=26 window=0 pre_us=42064 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=2 pass=26 window=0 cycle=20445027 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+WE2_SINGLE pass=26 window=1 pre_us=30685 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=2 pass=26 window=1 cycle=20445025 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+ASR_FIXED pass=26 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=27 window=0 pre_us=42047 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=3 pass=27 window=0 cycle=20445025 calls=1 c0=299002 c1=19995306 c2=0 c3=0
+WE2_SINGLE pass=27 window=1 pre_us=30672 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=3 pass=27 window=1 cycle=20445025 calls=1 c0=299002 c1=19995306 c2=0 c3=0
+ASR_FIXED pass=27 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_PERF samples=8 pre_mean_us=36368 invoke_mean_us=51381 cpu_pre_mean_us=267 npu_mean_us=51113 cpu_post_mean_us=1 post_mean_us=59 invoke_min_us=51381 invoke_max_us=51382
+WE2_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 qspi_sck_hz=0 lsc_ref_hz=24000000 pdm_hz=24000000 uart_baud=921600 mode=0
+WE2_SINGLE pass=28 window=0 pre_us=42055 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=0 pass=28 window=0 cycle=20445027 calls=1 c0=20444646 c1=382 c2=9547776 c3=9046704 active=20444646 idle=382
+WE2_SINGLE pass=28 window=1 pre_us=30686 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=0 pass=28 window=1 cycle=20445027 calls=1 c0=20444646 c1=382 c2=9547776 c3=9046704 active=20444646 idle=382
+ASR_FIXED pass=28 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=29 window=0 pre_us=42064 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=1 pass=29 window=0 cycle=20445025 calls=1 c0=30 c1=30798 c2=0 c3=14862
+WE2_SINGLE pass=29 window=1 pre_us=30673 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=1 pass=29 window=1 cycle=20445025 calls=1 c0=30 c1=30798 c2=0 c3=14862
+ASR_FIXED pass=29 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=30 window=0 pre_us=42059 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=2 pass=30 window=0 cycle=20445025 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+WE2_SINGLE pass=30 window=1 pre_us=30680 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=2 pass=30 window=1 cycle=20445025 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+ASR_FIXED pass=30 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=31 window=0 pre_us=42061 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=3 pass=31 window=0 cycle=20445025 calls=1 c0=299002 c1=19995306 c2=0 c3=0
+WE2_SINGLE pass=31 window=1 pre_us=30697 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=3 pass=31 window=1 cycle=20445027 calls=1 c0=299002 c1=19995308 c2=0 c3=0
+ASR_FIXED pass=31 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_PERF samples=8 pre_mean_us=36371 invoke_mean_us=51381 cpu_pre_mean_us=267 npu_mean_us=51113 cpu_post_mean_us=1 post_mean_us=59 invoke_min_us=51381 invoke_max_us=51382
+WE2_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 qspi_sck_hz=0 lsc_ref_hz=24000000 pdm_hz=24000000 uart_baud=921600 mode=0
+WE2_SINGLE pass=32 window=0 pre_us=42069 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=0 pass=32 window=0 cycle=20445027 calls=1 c0=20444646 c1=382 c2=9547776 c3=9046704 active=20444646 idle=382
+WE2_SINGLE pass=32 window=1 pre_us=30688 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=0 pass=32 window=1 cycle=20445025 calls=1 c0=20444644 c1=382 c2=9547776 c3=9046704 active=20444644 idle=382
+ASR_FIXED pass=32 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=33 window=0 pre_us=42059 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=1 pass=33 window=0 cycle=20445027 calls=1 c0=30 c1=30798 c2=0 c3=14862
+WE2_SINGLE pass=33 window=1 pre_us=30681 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=1 pass=33 window=1 cycle=20445027 calls=1 c0=30 c1=30798 c2=0 c3=14862
+ASR_FIXED pass=33 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=34 window=0 pre_us=42058 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=2 pass=34 window=0 cycle=20445025 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+WE2_SINGLE pass=34 window=1 pre_us=30683 invoke_us=51382 cpu_pre_us=268 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=2 pass=34 window=1 cycle=20445027 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+ASR_FIXED pass=34 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=35 window=0 pre_us=42061 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=3 pass=35 window=0 cycle=20445025 calls=1 c0=299002 c1=19995306 c2=0 c3=0
+WE2_SINGLE pass=35 window=1 pre_us=30695 invoke_us=51382 cpu_pre_us=268 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=3 pass=35 window=1 cycle=20445025 calls=1 c0=299002 c1=19995306 c2=0 c3=0
+ASR_FIXED pass=35 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_PERF samples=8 pre_mean_us=36374 invoke_mean_us=51381 cpu_pre_mean_us=267 npu_mean_us=51113 cpu_post_mean_us=1 post_mean_us=59 invoke_min_us=51381 invoke_max_us=51382
+WE2_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 qspi_sck_hz=0 lsc_ref_hz=24000000 pdm_hz=24000000 uart_baud=921600 mode=0
+WE2_SINGLE pass=36 window=0 pre_us=42032 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=0 pass=36 window=0 cycle=20445025 calls=1 c0=20444644 c1=382 c2=9547776 c3=9046704 active=20444644 idle=382
+WE2_SINGLE pass=36 window=1 pre_us=30683 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=0 pass=36 window=1 cycle=20445025 calls=1 c0=20444644 c1=382 c2=9547776 c3=9046704 active=20444644 idle=382
+ASR_FIXED pass=36 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=37 window=0 pre_us=42051 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=1 pass=37 window=0 cycle=20445027 calls=1 c0=30 c1=30798 c2=0 c3=14862
+WE2_SINGLE pass=37 window=1 pre_us=30685 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=1 pass=37 window=1 cycle=20445025 calls=1 c0=30 c1=30798 c2=0 c3=14862
+ASR_FIXED pass=37 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=38 window=0 pre_us=42051 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=2 pass=38 window=0 cycle=20445027 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+WE2_SINGLE pass=38 window=1 pre_us=30687 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=2 pass=38 window=1 cycle=20445027 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+ASR_FIXED pass=38 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=39 window=0 pre_us=42046 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=3 pass=39 window=0 cycle=20445025 calls=1 c0=299002 c1=19995306 c2=0 c3=0
+WE2_SINGLE pass=39 window=1 pre_us=30691 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=3 pass=39 window=1 cycle=20445025 calls=1 c0=299002 c1=19995306 c2=0 c3=0
+ASR_FIXED pass=39 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_PERF samples=8 pre_mean_us=36365 invoke_mean_us=51382 cpu_pre_mean_us=267 npu_mean_us=51113 cpu_post_mean_us=1 post_mean_us=59 invoke_min_us=51382 invoke_max_us=51382
+WE2_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 qspi_sck_hz=0 lsc_ref_hz=24000000 pdm_hz=24000000 uart_baud=921600 mode=0
+WE2_SINGLE pass=40 window=0 pre_us=42052 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=0 pass=40 window=0 cycle=20445027 calls=1 c0=20444646 c1=382 c2=9547776 c3=9046704 active=20444646 idle=382
+WE2_SINGLE pass=40 window=1 pre_us=30689 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=0 pass=40 window=1 cycle=20445027 calls=1 c0=20444646 c1=382 c2=9547776 c3=9046704 active=20444646 idle=382
+ASR_FIXED pass=40 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=41 window=0 pre_us=42053 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=1 pass=41 window=0 cycle=20445027 calls=1 c0=30 c1=30798 c2=0 c3=14862
+WE2_SINGLE pass=41 window=1 pre_us=30675 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=1 pass=41 window=1 cycle=20445027 calls=1 c0=30 c1=30798 c2=0 c3=14862
+ASR_FIXED pass=41 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=42 window=0 pre_us=42058 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=2 pass=42 window=0 cycle=20445027 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+WE2_SINGLE pass=42 window=1 pre_us=30688 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=2 pass=42 window=1 cycle=20445025 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+ASR_FIXED pass=42 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=43 window=0 pre_us=42045 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=3 pass=43 window=0 cycle=20445025 calls=1 c0=299002 c1=19995306 c2=0 c3=0
+WE2_SINGLE pass=43 window=1 pre_us=30683 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=3 pass=43 window=1 cycle=20445025 calls=1 c0=299002 c1=19995306 c2=0 c3=0
+ASR_FIXED pass=43 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_PERF samples=8 pre_mean_us=36367 invoke_mean_us=51381 cpu_pre_mean_us=267 npu_mean_us=51113 cpu_post_mean_us=1 post_mean_us=59 invoke_min_us=51381 invoke_max_us=51382
+WE2_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 qspi_sck_hz=0 lsc_ref_hz=24000000 pdm_hz=24000000 uart_baud=921600 mode=0
+WE2_SINGLE pass=44 window=0 pre_us=42055 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=0 pass=44 window=0 cycle=20445027 calls=1 c0=20444646 c1=382 c2=9547776 c3=9046704 active=20444646 idle=382
+WE2_SINGLE pass=44 window=1 pre_us=30683 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=0 pass=44 window=1 cycle=20445025 calls=1 c0=20444644 c1=382 c2=9547776 c3=9046704 active=20444644 idle=382
+ASR_FIXED pass=44 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=45 window=0 pre_us=42052 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=1 pass=45 window=0 cycle=20445025 calls=1 c0=30 c1=30798 c2=0 c3=14862
+WE2_SINGLE pass=45 window=1 pre_us=30691 invoke_us=51382 cpu_pre_us=268 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=1 pass=45 window=1 cycle=20445025 calls=1 c0=30 c1=30798 c2=0 c3=14862
+ASR_FIXED pass=45 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=46 window=0 pre_us=42056 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=2 pass=46 window=0 cycle=20445025 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+WE2_SINGLE pass=46 window=1 pre_us=30679 invoke_us=51382 cpu_pre_us=268 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=2 pass=46 window=1 cycle=20445025 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+ASR_FIXED pass=46 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=47 window=0 pre_us=42039 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=3 pass=47 window=0 cycle=20445027 calls=1 c0=299002 c1=19995308 c2=0 c3=0
+WE2_SINGLE pass=47 window=1 pre_us=30678 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=3 pass=47 window=1 cycle=20445027 calls=1 c0=299002 c1=19995308 c2=0 c3=0
+ASR_FIXED pass=47 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_PERF samples=8 pre_mean_us=36366 invoke_mean_us=51381 cpu_pre_mean_us=267 npu_mean_us=51113 cpu_post_mean_us=1 post_mean_us=59 invoke_min_us=51381 invoke_max_us=51382
+WE2_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 qspi_sck_hz=0 lsc_ref_hz=24000000 pdm_hz=24000000 uart_baud=921600 mode=0
+WE2_SINGLE pass=48 window=0 pre_us=42060 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=0 pass=48 window=0 cycle=20445027 calls=1 c0=20444646 c1=382 c2=9547776 c3=9046704 active=20444646 idle=382
+WE2_SINGLE pass=48 window=1 pre_us=30681 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=0 pass=48 window=1 cycle=20445027 calls=1 c0=20444646 c1=382 c2=9547776 c3=9046704 active=20444646 idle=382
+ASR_FIXED pass=48 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=49 window=0 pre_us=42044 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=1 pass=49 window=0 cycle=20445027 calls=1 c0=30 c1=30798 c2=0 c3=14862
+WE2_SINGLE pass=49 window=1 pre_us=30690 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=1 pass=49 window=1 cycle=20445025 calls=1 c0=30 c1=30798 c2=0 c3=14862
+ASR_FIXED pass=49 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=50 window=0 pre_us=42052 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=2 pass=50 window=0 cycle=20445027 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+WE2_SINGLE pass=50 window=1 pre_us=30686 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=2 pass=50 window=1 cycle=20445027 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+ASR_FIXED pass=50 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=51 window=0 pre_us=42055 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=3 pass=51 window=0 cycle=20445025 calls=1 c0=299002 c1=19995306 c2=0 c3=0
+WE2_SINGLE pass=51 window=1 pre_us=30690 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=3 pass=51 window=1 cycle=20445027 calls=1 c0=299002 c1=19995308 c2=0 c3=0
+ASR_FIXED pass=51 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_PERF samples=8 pre_mean_us=36369 invoke_mean_us=51381 cpu_pre_mean_us=267 npu_mean_us=51113 cpu_post_mean_us=1 post_mean_us=59 invoke_min_us=51381 invoke_max_us=51382
+WE2_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 qspi_sck_hz=0 lsc_ref_hz=24000000 pdm_hz=24000000 uart_baud=921600 mode=0
+WE2_SINGLE pass=52 window=0 pre_us=42054 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=0 pass=52 window=0 cycle=20445027 calls=1 c0=20444646 c1=382 c2=9547776 c3=9046704 active=20444646 idle=382
+WE2_SINGLE pass=52 window=1 pre_us=30673 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=0 pass=52 window=1 cycle=20445027 calls=1 c0=20444646 c1=382 c2=9547776 c3=9046704 active=20444646 idle=382
+ASR_FIXED pass=52 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=53 window=0 pre_us=42070 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=1 pass=53 window=0 cycle=20445027 calls=1 c0=30 c1=30798 c2=0 c3=14862
+WE2_SINGLE pass=53 window=1 pre_us=30697 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=1 pass=53 window=1 cycle=20445027 calls=1 c0=30 c1=30798 c2=0 c3=14862
+ASR_FIXED pass=53 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=54 window=0 pre_us=42068 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=2 pass=54 window=0 cycle=20445027 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+WE2_SINGLE pass=54 window=1 pre_us=30686 invoke_us=51382 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=2 pass=54 window=1 cycle=20445025 calls=1 c0=2064084 c1=341759 c2=2024491 c3=12460
+ASR_FIXED pass=54 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_SINGLE pass=55 window=0 pre_us=42043 invoke_us=51382 cpu_pre_us=268 npu_us=51113 cpu_post_us=1 post_us=60
+WE2_PMU group=3 pass=55 window=0 cycle=20445027 calls=1 c0=299002 c1=19995308 c2=0 c3=0
+WE2_SINGLE pass=55 window=1 pre_us=30676 invoke_us=51381 cpu_pre_us=267 npu_us=51113 cpu_post_us=1 post_us=59
+WE2_PMU group=3 pass=55 window=1 cycle=20445027 calls=1 c0=299002 c1=19995308 c2=0 c3=0
+ASR_FIXED pass=55 rms=2965 peak=21637 windows=2 text="nisus  maudte o cheusteng  the usic"
+WE2_PERF samples=8 pre_mean_us=36370 invoke_mean_us=51381 cpu_pre_mean_us=267 npu_mean_us=51113 cpu_post_mean_us=1 post_mean_us=59 invoke_min_us=51381 invoke_max_us=51382

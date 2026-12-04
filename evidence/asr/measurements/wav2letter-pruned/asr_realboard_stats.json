@@ -1,0 +1,233 @@
+{
+  "tiny_fixed": {
+    "label": "Tiny Wav2Letter (fixed 2-win)",
+    "windows_count": 111,
+    "live_count": 0,
+    "fixed_count": 56,
+    "dropped_max": 0,
+    "rms_range": [
+      0,
+      0
+    ],
+    "peak_range": [
+      0,
+      0
+    ],
+    "dc_range": [
+      0,
+      0
+    ],
+    "clip_max": 0,
+    "clocks": {
+      "cpu_hz": 400000000,
+      "npu_hz": 400000000,
+      "qspi_hz": 200000000,
+      "qspi_sck_hz": 0,
+      "lsc_ref_hz": 24000000,
+      "pdm_hz": 24000000,
+      "uart_baud": 921600,
+      "mode": 0
+    },
+    "arena_used_bytes": null,
+    "arena_reserved_bytes": 524288,
+    "sram_total_elf_bytes": 686880,
+    "timings_us": {
+      "pre_us": 36318.52252252252,
+      "invoke_us": 51381.68468468468,
+      "cpu_pre_us": 267.0990990990991,
+      "npu_us": 51113.0,
+      "cpu_post_us": 1.0,
+      "post_us": 59.4954954954955,
+      "total_compute_us": 87759.70270270269,
+      "invoke_min_us": 51381,
+      "invoke_max_us": 51382
+    },
+    "fvp_npu_ms_at_400mhz": 23.94879,
+    "npu_slowdown_vs_fvp": 2.1342623155491363,
+    "effective_gmac_per_s": 11.313618844520965,
+    "pmu": {
+      "counts_per_group": {
+        "0": 27,
+        "1": 28,
+        "2": 28,
+        "3": 28
+      },
+      "cycle": 20445026.111111112,
+      "npu_active": 20444645.111111112,
+      "npu_idle": 382.0,
+      "mac_active": 9547776.0,
+      "mac_active_pct": 46.699749602232785,
+      "mac_dpu_active": 9046704.0,
+      "mac_dpu_pct": 44.24892367872034,
+      "mac_stalled_wd": 30.0,
+      "mac_stalled_ib": 30798.0,
+      "mac_stalled_acc": 0.0,
+      "wd_stalled_ws": 14862.0,
+      "axi0_rd_beats": 2064084.0,
+      "axi0_wr_beats": 341759.0,
+      "axi0_bytes": 19246744.0,
+      "axi0_mb_per_s": 376.55281435251305,
+      "axi0_rd_stall_pct": 9.90211990436033,
+      "axi0_wr_stall_pct": 0.060943918253195346,
+      "axi1_rd_beats": 299002.0,
+      "axi1_bytes": 2392016.0,
+      "axi1_mb_per_s": 46.79858353060865,
+      "axi1_rd_stall": 19995306.785714287,
+      "axi1_rd_stall_pct": 97.80034849086145
+    }
+  },
+  "tiny_live": {
+    "label": "Tiny Wav2Letter (live PDM)",
+    "windows_count": 19,
+    "live_count": 19,
+    "fixed_count": 0,
+    "dropped_max": 0,
+    "rms_range": [
+      1930,
+      10097
+    ],
+    "peak_range": [
+      4977,
+      28322
+    ],
+    "dc_range": [
+      0,
+      0
+    ],
+    "clip_max": 0,
+    "clocks": {
+      "cpu_hz": 400000000,
+      "npu_hz": 400000000,
+      "qspi_hz": 200000000,
+      "qspi_sck_hz": 0,
+      "lsc_ref_hz": 24000000,
+      "pdm_hz": 2000000,
+      "uart_baud": 921600,
+      "mode": 1
+    },
+    "arena_used_bytes": 377124,
+    "arena_reserved_bytes": 524288,
+    "sram_total_elf_bytes": 810144,
+    "timings_us": {
+      "pre_us": 42026.10526315789,
+      "invoke_us": 51381.84210526316,
+      "cpu_pre_us": 267.05263157894734,
+      "npu_us": 51112.73684210526,
+      "cpu_post_us": 1.0,
+      "post_us": 114.42105263157895,
+      "total_compute_us": 93522.36842105263,
+      "invoke_min_us": 51381,
+      "invoke_max_us": 51382
+    },
+    "fvp_npu_ms_at_400mhz": 23.94879,
+    "npu_slowdown_vs_fvp": 2.134251327190445,
+    "effective_gmac_per_s": 11.313677093566133,
+    "pmu": {
+      "counts_per_group": {
+        "0": 5,
+        "1": 5,
+        "2": 5,
+        "3": 4
+      },
+      "cycle": 20445078.2,
+      "npu_active": 20444697.0,
+      "npu_idle": 382.2,
+      "mac_active": 9547776.0,
+      "mac_active_pct": 46.699630623080715,
+      "mac_dpu_active": 9046704.0,
+      "mac_dpu_pct": 44.248810943652934,
+      "mac_stalled_wd": 12.0,
+      "mac_stalled_ib": 30919.0,
+      "mac_stalled_acc": 0.0,
+      "wd_stalled_ws": 13916.2,
+      "axi0_rd_beats": 2064084.0,
+      "axi0_wr_beats": 341759.0,
+      "axi0_bytes": 19246744.0,
+      "axi0_mb_per_s": 376.55475306391855,
+      "axi0_rd_stall_pct": 9.90420667601066,
+      "axi0_wr_stall_pct": 0.061160930164600696,
+      "axi1_rd_beats": 299002.0,
+      "axi1_bytes": 2392016.0,
+      "axi1_mb_per_s": 46.798824476750056,
+      "axi1_rd_stall": 19995323.25,
+      "axi1_rd_stall_pct": 97.80017984964225
+    }
+  },
+  "full_live": {
+    "label": "Full Wav2Letter (live PDM, 2 runs = 40 windows)",
+    "windows_count": 40,
+    "live_count": 40,
+    "fixed_count": 0,
+    "dropped_max": 0,
+    "rms_range": [
+      1037,
+      18483
+    ],
+    "peak_range": [
+      2988,
+      32768
+    ],
+    "dc_range": [
+      -3292,
+      2566
+    ],
+    "clip_max": 1249,
+    "clocks": {
+      "cpu_hz": 400000000,
+      "npu_hz": 400000000,
+      "qspi_hz": 200000000,
+      "qspi_sck_hz": 0,
+      "lsc_ref_hz": 24000000,
+      "pdm_hz": 2000000,
+      "uart_baud": 921600,
+      "mode": 1
+    },
+    "arena_used_bytes": 750004,
+    "arena_reserved_bytes": 819200,
+    "sram_total_elf_bytes": 1105056,
+    "timings_us": {
+      "pre_us": 42025.575,
+      "invoke_us": 292904.1,
+      "cpu_pre_us": 500.225,
+      "npu_us": 292402.0,
+      "cpu_post_us": 1.0,
+      "post_us": 114.35,
+      "total_compute_us": 335044.02499999997,
+      "invoke_min_us": 292904,
+      "invoke_max_us": 292905
+    },
+    "fvp_npu_ms_at_400mhz": 140.099475,
+    "npu_slowdown_vs_fvp": 2.0871027532401527,
+    "effective_gmac_per_s": 11.939407336475128,
+    "pmu": {
+      "counts_per_group": {
+        "0": 11,
+        "1": 10,
+        "2": 9,
+        "3": 10
+      },
+      "cycle": 116960920.0909091,
+      "npu_active": 116960539.0909091,
+      "npu_idle": 382.0,
+      "mac_active": 55930532.0,
+      "mac_active_pct": 47.8198461131525,
+      "mac_dpu_active": 53675252.0,
+      "mac_dpu_pct": 45.891612308008824,
+      "mac_stalled_wd": 2634.0,
+      "mac_stalled_ib": 130093.0,
+      "mac_stalled_acc": 0.0,
+      "wd_stalled_ws": 119264.0,
+      "axi0_rd_beats": 11496879.0,
+      "axi0_wr_beats": 1843922.0,
+      "axi0_bytes": 106726408.0,
+      "axi0_mb_per_s": 364.9988987763422,
+      "axi0_rd_stall_pct": 8.003367272354058,
+      "axi0_wr_stall_pct": 0.0308154210585775,
+      "axi1_rd_beats": 1724898.0,
+      "axi1_bytes": 13799184.0,
+      "axi1_mb_per_s": 47.19250894316728,
+      "axi1_rd_stall": 115385803.8,
+      "axi1_rd_stall_pct": 98.65329693911025
+    }
+  }
+}

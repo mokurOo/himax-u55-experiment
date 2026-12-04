@@ -1,0 +1,3094 @@
+{
+  "port": "COM9",
+  "baudrate": 921600,
+  "mode": "fixed",
+  "duration_requested_seconds": 30.0,
+  "mode_records": 56,
+  "pmu_groups": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "serial_errors": [],
+  "counts": {
+    "ASR_FIXED": 56,
+    "WE2_CLOCK": 13,
+    "WE2_PERF": 14,
+    "WE2_PMU": 111,
+    "WE2_SINGLE": 111
+  },
+  "telemetry": {
+    "ASR_FIXED": [
+      {
+        "pass": 0,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 1,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 2,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 3,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 4,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 5,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 6,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 7,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 8,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 9,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 10,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 11,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 12,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 13,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 14,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 15,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 16,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 17,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 18,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 19,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 20,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 21,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 22,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 23,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 24,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 25,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 26,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 27,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 28,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 29,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 30,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 31,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 32,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 33,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 34,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 35,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 36,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 37,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 38,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 39,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 40,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 41,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 42,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 43,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 44,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 45,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 46,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 47,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 48,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 49,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 50,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 51,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 52,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 53,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 54,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      },
+      {
+        "pass": 55,
+        "rms": 2965,
+        "peak": 21637,
+        "windows": 2,
+        "text": "nisus  maudte o cheusteng  the usic"
+      }
+    ],
+    "WE2_CLOCK": [
+      {
+        "cpu_hz": 400000000,
+        "npu_hz": 400000000,
+        "qspi_hz": 200000000,
+        "qspi_sck_hz": 0,
+        "lsc_ref_hz": 24000000,
+        "pdm_hz": 24000000,
+        "uart_baud": 921600,
+        "mode": 0
+      },
+      {
+        "cpu_hz": 400000000,
+        "npu_hz": 400000000,
+        "qspi_hz": 200000000,
+        "qspi_sck_hz": 0,
+        "lsc_ref_hz": 24000000,
+        "pdm_hz": 24000000,
+        "uart_baud": 921600,
+        "mode": 0
+      },
+      {
+        "cpu_hz": 400000000,
+        "npu_hz": 400000000,
+        "qspi_hz": 200000000,
+        "qspi_sck_hz": 0,
+        "lsc_ref_hz": 24000000,
+        "pdm_hz": 24000000,
+        "uart_baud": 921600,
+        "mode": 0
+      },
+      {
+        "cpu_hz": 400000000,
+        "npu_hz": 400000000,
+        "qspi_hz": 200000000,
+        "qspi_sck_hz": 0,
+        "lsc_ref_hz": 24000000,
+        "pdm_hz": 24000000,
+        "uart_baud": 921600,
+        "mode": 0
+      },
+      {
+        "cpu_hz": 400000000,
+        "npu_hz": 400000000,
+        "qspi_hz": 200000000,
+        "qspi_sck_hz": 0,
+        "lsc_ref_hz": 24000000,
+        "pdm_hz": 24000000,
+        "uart_baud": 921600,
+        "mode": 0
+      },
+      {
+        "cpu_hz": 400000000,
+        "npu_hz": 400000000,
+        "qspi_hz": 200000000,
+        "qspi_sck_hz": 0,
+        "lsc_ref_hz": 24000000,
+        "pdm_hz": 24000000,
+        "uart_baud": 921600,
+        "mode": 0
+      },
+      {
+        "cpu_hz": 400000000,
+        "npu_hz": 400000000,
+        "qspi_hz": 200000000,
+        "qspi_sck_hz": 0,
+        "lsc_ref_hz": 24000000,
+        "pdm_hz": 24000000,
+        "uart_baud": 921600,
+        "mode": 0
+      },
+      {
+        "cpu_hz": 400000000,
+        "npu_hz": 400000000,
+        "qspi_hz": 200000000,
+        "qspi_sck_hz": 0,
+        "lsc_ref_hz": 24000000,
+        "pdm_hz": 24000000,
+        "uart_baud": 921600,
+        "mode": 0
+      },
+      {
+        "cpu_hz": 400000000,
+        "npu_hz": 400000000,
+        "qspi_hz": 200000000,
+        "qspi_sck_hz": 0,
+        "lsc_ref_hz": 24000000,
+        "pdm_hz": 24000000,
+        "uart_baud": 921600,
+        "mode": 0
+      },
+      {
+        "cpu_hz": 400000000,
+        "npu_hz": 400000000,
+        "qspi_hz": 200000000,
+        "qspi_sck_hz": 0,
+        "lsc_ref_hz": 24000000,
+        "pdm_hz": 24000000,
+        "uart_baud": 921600,
+        "mode": 0
+      },
+      {
+        "cpu_hz": 400000000,
+        "npu_hz": 400000000,
+        "qspi_hz": 200000000,
+        "qspi_sck_hz": 0,
+        "lsc_ref_hz": 24000000,
+        "pdm_hz": 24000000,
+        "uart_baud": 921600,
+        "mode": 0
+      },
+      {
+        "cpu_hz": 400000000,
+        "npu_hz": 400000000,
+        "qspi_hz": 200000000,
+        "qspi_sck_hz": 0,
+        "lsc_ref_hz": 24000000,
+        "pdm_hz": 24000000,
+        "uart_baud": 921600,
+        "mode": 0
+      },
+      {
+        "cpu_hz": 400000000,
+        "npu_hz": 400000000,
+        "qspi_hz": 200000000,
+        "qspi_sck_hz": 0,
+        "lsc_ref_hz": 24000000,
+        "pdm_hz": 24000000,
+        "uart_baud": 921600,
+        "mode": 0
+      }
+    ],
+    "WE2_PERF": [
+      {
+        "samples": 8,
+        "pre_mean_us": 36370,
+        "invoke_mean_us": 51381,
+        "cpu_pre_mean_us": 267,
+        "npu_mean_us": 51113,
+        "cpu_post_mean_us": 1,
+        "post_mean_us": 59,
+        "invoke_min_us": 51381,
+        "invoke_max_us": 51382
+      },
+      {
+        "samples": 8,
+        "pre_mean_us": 36369,
+        "invoke_mean_us": 51381,
+        "cpu_pre_mean_us": 267,
+        "npu_mean_us": 51113,
+        "cpu_post_mean_us": 1,
+        "post_mean_us": 59,
+        "invoke_min_us": 51381,
+        "invoke_max_us": 51382
+      },
+      {
+        "samples": 8,
+        "pre_mean_us": 36367,
+        "invoke_mean_us": 51381,
+        "cpu_pre_mean_us": 267,
+        "npu_mean_us": 51113,
+        "cpu_post_mean_us": 1,
+        "post_mean_us": 59,
+        "invoke_min_us": 51381,
+        "invoke_max_us": 51382
+      },
+      {
+        "samples": 8,
+        "pre_mean_us": 36368,
+        "invoke_mean_us": 51381,
+        "cpu_pre_mean_us": 267,
+        "npu_mean_us": 51113,
+        "cpu_post_mean_us": 1,
+        "post_mean_us": 59,
+        "invoke_min_us": 51381,
+        "invoke_max_us": 51382
+      },
+      {
+        "samples": 8,
+        "pre_mean_us": 36372,
+        "invoke_mean_us": 51381,
+        "cpu_pre_mean_us": 267,
+        "npu_mean_us": 51113,
+        "cpu_post_mean_us": 1,
+        "post_mean_us": 59,
+        "invoke_min_us": 51381,
+        "invoke_max_us": 51382
+      },
+      {
+        "samples": 8,
+        "pre_mean_us": 36372,
+        "invoke_mean_us": 51381,
+        "cpu_pre_mean_us": 267,
+        "npu_mean_us": 51113,
+        "cpu_post_mean_us": 1,
+        "post_mean_us": 59,
+        "invoke_min_us": 51381,
+        "invoke_max_us": 51382
+      },
+      {
+        "samples": 8,
+        "pre_mean_us": 36368,
+        "invoke_mean_us": 51381,
+        "cpu_pre_mean_us": 267,
+        "npu_mean_us": 51113,
+        "cpu_post_mean_us": 1,
+        "post_mean_us": 59,
+        "invoke_min_us": 51381,
+        "invoke_max_us": 51382
+      },
+      {
+        "samples": 8,
+        "pre_mean_us": 36371,
+        "invoke_mean_us": 51381,
+        "cpu_pre_mean_us": 267,
+        "npu_mean_us": 51113,
+        "cpu_post_mean_us": 1,
+        "post_mean_us": 59,
+        "invoke_min_us": 51381,
+        "invoke_max_us": 51382
+      },
+      {
+        "samples": 8,
+        "pre_mean_us": 36374,
+        "invoke_mean_us": 51381,
+        "cpu_pre_mean_us": 267,
+        "npu_mean_us": 51113,
+        "cpu_post_mean_us": 1,
+        "post_mean_us": 59,
+        "invoke_min_us": 51381,
+        "invoke_max_us": 51382
+      },
+      {
+        "samples": 8,
+        "pre_mean_us": 36365,
+        "invoke_mean_us": 51382,
+        "cpu_pre_mean_us": 267,
+        "npu_mean_us": 51113,
+        "cpu_post_mean_us": 1,
+        "post_mean_us": 59,
+        "invoke_min_us": 51382,
+        "invoke_max_us": 51382
+      },
+      {
+        "samples": 8,
+        "pre_mean_us": 36367,
+        "invoke_mean_us": 51381,
+        "cpu_pre_mean_us": 267,
+        "npu_mean_us": 51113,
+        "cpu_post_mean_us": 1,
+        "post_mean_us": 59,
+        "invoke_min_us": 51381,
+        "invoke_max_us": 51382
+      },
+      {
+        "samples": 8,
+        "pre_mean_us": 36366,
+        "invoke_mean_us": 51381,
+        "cpu_pre_mean_us": 267,
+        "npu_mean_us": 51113,
+        "cpu_post_mean_us": 1,
+        "post_mean_us": 59,
+        "invoke_min_us": 51381,
+        "invoke_max_us": 51382
+      },
+      {
+        "samples": 8,
+        "pre_mean_us": 36369,
+        "invoke_mean_us": 51381,
+        "cpu_pre_mean_us": 267,
+        "npu_mean_us": 51113,
+        "cpu_post_mean_us": 1,
+        "post_mean_us": 59,
+        "invoke_min_us": 51381,
+        "invoke_max_us": 51382
+      },
+      {
+        "samples": 8,
+        "pre_mean_us": 36370,
+        "invoke_mean_us": 51381,
+        "cpu_pre_mean_us": 267,
+        "npu_mean_us": 51113,
+        "cpu_post_mean_us": 1,
+        "post_mean_us": 59,
+        "invoke_min_us": 51381,
+        "invoke_max_us": 51382
+      }
+    ],
+    "WE2_PMU": [
+      {
+        "group": 0,
+        "pass": 0,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 20444646,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444646,
+        "idle": 382
+      },
+      {
+        "group": 1,
+        "pass": 1,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 1,
+        "pass": 1,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 2,
+        "pass": 2,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 2,
+        "pass": 2,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 3,
+        "pass": 3,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995306,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 3,
+        "pass": 3,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995306,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 0,
+        "pass": 4,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 20444646,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444646,
+        "idle": 382
+      },
+      {
+        "group": 0,
+        "pass": 4,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 20444644,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444644,
+        "idle": 382
+      },
+      {
+        "group": 1,
+        "pass": 5,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 1,
+        "pass": 5,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 2,
+        "pass": 6,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 2,
+        "pass": 6,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 3,
+        "pass": 7,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995306,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 3,
+        "pass": 7,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995308,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 0,
+        "pass": 8,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 20444644,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444644,
+        "idle": 382
+      },
+      {
+        "group": 0,
+        "pass": 8,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 20444644,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444644,
+        "idle": 382
+      },
+      {
+        "group": 1,
+        "pass": 9,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 1,
+        "pass": 9,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 2,
+        "pass": 10,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 2,
+        "pass": 10,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 3,
+        "pass": 11,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995306,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 3,
+        "pass": 11,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995308,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 0,
+        "pass": 12,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 20444644,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444644,
+        "idle": 382
+      },
+      {
+        "group": 0,
+        "pass": 12,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 20444646,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444646,
+        "idle": 382
+      },
+      {
+        "group": 1,
+        "pass": 13,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 1,
+        "pass": 13,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 2,
+        "pass": 14,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 2,
+        "pass": 14,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 3,
+        "pass": 15,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995306,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 3,
+        "pass": 15,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995308,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 0,
+        "pass": 16,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 20444644,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444644,
+        "idle": 382
+      },
+      {
+        "group": 0,
+        "pass": 16,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 20444646,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444646,
+        "idle": 382
+      },
+      {
+        "group": 1,
+        "pass": 17,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 1,
+        "pass": 17,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 2,
+        "pass": 18,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 2,
+        "pass": 18,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 3,
+        "pass": 19,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995308,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 3,
+        "pass": 19,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995306,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 0,
+        "pass": 20,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 20444644,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444644,
+        "idle": 382
+      },
+      {
+        "group": 0,
+        "pass": 20,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 20444644,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444644,
+        "idle": 382
+      },
+      {
+        "group": 1,
+        "pass": 21,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 1,
+        "pass": 21,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 2,
+        "pass": 22,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 2,
+        "pass": 22,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 3,
+        "pass": 23,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995306,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 3,
+        "pass": 23,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995308,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 0,
+        "pass": 24,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 20444646,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444646,
+        "idle": 382
+      },
+      {
+        "group": 0,
+        "pass": 24,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 20444644,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444644,
+        "idle": 382
+      },
+      {
+        "group": 1,
+        "pass": 25,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 1,
+        "pass": 25,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 2,
+        "pass": 26,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 2,
+        "pass": 26,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 3,
+        "pass": 27,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995306,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 3,
+        "pass": 27,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995306,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 0,
+        "pass": 28,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 20444646,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444646,
+        "idle": 382
+      },
+      {
+        "group": 0,
+        "pass": 28,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 20444646,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444646,
+        "idle": 382
+      },
+      {
+        "group": 1,
+        "pass": 29,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 1,
+        "pass": 29,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 2,
+        "pass": 30,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 2,
+        "pass": 30,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 3,
+        "pass": 31,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995306,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 3,
+        "pass": 31,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995308,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 0,
+        "pass": 32,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 20444646,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444646,
+        "idle": 382
+      },
+      {
+        "group": 0,
+        "pass": 32,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 20444644,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444644,
+        "idle": 382
+      },
+      {
+        "group": 1,
+        "pass": 33,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 1,
+        "pass": 33,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 2,
+        "pass": 34,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 2,
+        "pass": 34,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 3,
+        "pass": 35,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995306,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 3,
+        "pass": 35,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995306,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 0,
+        "pass": 36,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 20444644,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444644,
+        "idle": 382
+      },
+      {
+        "group": 0,
+        "pass": 36,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 20444644,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444644,
+        "idle": 382
+      },
+      {
+        "group": 1,
+        "pass": 37,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 1,
+        "pass": 37,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 2,
+        "pass": 38,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 2,
+        "pass": 38,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 3,
+        "pass": 39,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995306,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 3,
+        "pass": 39,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995306,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 0,
+        "pass": 40,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 20444646,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444646,
+        "idle": 382
+      },
+      {
+        "group": 0,
+        "pass": 40,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 20444646,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444646,
+        "idle": 382
+      },
+      {
+        "group": 1,
+        "pass": 41,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 1,
+        "pass": 41,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 2,
+        "pass": 42,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 2,
+        "pass": 42,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 3,
+        "pass": 43,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995306,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 3,
+        "pass": 43,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995306,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 0,
+        "pass": 44,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 20444646,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444646,
+        "idle": 382
+      },
+      {
+        "group": 0,
+        "pass": 44,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 20444644,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444644,
+        "idle": 382
+      },
+      {
+        "group": 1,
+        "pass": 45,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 1,
+        "pass": 45,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 2,
+        "pass": 46,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 2,
+        "pass": 46,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 3,
+        "pass": 47,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995308,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 3,
+        "pass": 47,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995308,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 0,
+        "pass": 48,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 20444646,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444646,
+        "idle": 382
+      },
+      {
+        "group": 0,
+        "pass": 48,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 20444646,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444646,
+        "idle": 382
+      },
+      {
+        "group": 1,
+        "pass": 49,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 1,
+        "pass": 49,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 2,
+        "pass": 50,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 2,
+        "pass": 50,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 3,
+        "pass": 51,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995306,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 3,
+        "pass": 51,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995308,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 0,
+        "pass": 52,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 20444646,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444646,
+        "idle": 382
+      },
+      {
+        "group": 0,
+        "pass": 52,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 20444646,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444646,
+        "idle": 382
+      },
+      {
+        "group": 1,
+        "pass": 53,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 1,
+        "pass": 53,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30798,
+        "c2": 0,
+        "c3": 14862
+      },
+      {
+        "group": 2,
+        "pass": 54,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 2,
+        "pass": 54,
+        "window": 1,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024491,
+        "c3": 12460
+      },
+      {
+        "group": 3,
+        "pass": 55,
+        "window": 0,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995308,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 3,
+        "pass": 55,
+        "window": 1,
+        "cycle": 20445027,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995308,
+        "c2": 0,
+        "c3": 0
+      }
+    ],
+    "WE2_SINGLE": [
+      {
+        "pass": 0,
+        "window": 1,
+        "pre_us": 30690,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 1,
+        "window": 0,
+        "pre_us": 42054,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 1,
+        "window": 1,
+        "pre_us": 30671,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 2,
+        "window": 0,
+        "pre_us": 42062,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 2,
+        "window": 1,
+        "pre_us": 30683,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 3,
+        "window": 0,
+        "pre_us": 42054,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 3,
+        "window": 1,
+        "pre_us": 30701,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 4,
+        "window": 0,
+        "pre_us": 42049,
+        "invoke_us": 51382,
+        "cpu_pre_us": 268,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 4,
+        "window": 1,
+        "pre_us": 30682,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 5,
+        "window": 0,
+        "pre_us": 42061,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 5,
+        "window": 1,
+        "pre_us": 30681,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 6,
+        "window": 0,
+        "pre_us": 42056,
+        "invoke_us": 51382,
+        "cpu_pre_us": 268,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 6,
+        "window": 1,
+        "pre_us": 30676,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 7,
+        "window": 0,
+        "pre_us": 42062,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 7,
+        "window": 1,
+        "pre_us": 30686,
+        "invoke_us": 51382,
+        "cpu_pre_us": 268,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 8,
+        "window": 0,
+        "pre_us": 42047,
+        "invoke_us": 51382,
+        "cpu_pre_us": 268,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 8,
+        "window": 1,
+        "pre_us": 30677,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 9,
+        "window": 0,
+        "pre_us": 42051,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 9,
+        "window": 1,
+        "pre_us": 30690,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 10,
+        "window": 0,
+        "pre_us": 42052,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 10,
+        "window": 1,
+        "pre_us": 30684,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 11,
+        "window": 0,
+        "pre_us": 42059,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 11,
+        "window": 1,
+        "pre_us": 30676,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 12,
+        "window": 0,
+        "pre_us": 42056,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 12,
+        "window": 1,
+        "pre_us": 30695,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 13,
+        "window": 0,
+        "pre_us": 42045,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 13,
+        "window": 1,
+        "pre_us": 30683,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 14,
+        "window": 0,
+        "pre_us": 42044,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 14,
+        "window": 1,
+        "pre_us": 30676,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 15,
+        "window": 0,
+        "pre_us": 42068,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 15,
+        "window": 1,
+        "pre_us": 30682,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 16,
+        "window": 0,
+        "pre_us": 42066,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 16,
+        "window": 1,
+        "pre_us": 30686,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 17,
+        "window": 0,
+        "pre_us": 42065,
+        "invoke_us": 51382,
+        "cpu_pre_us": 268,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 17,
+        "window": 1,
+        "pre_us": 30687,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 18,
+        "window": 0,
+        "pre_us": 42039,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 18,
+        "window": 1,
+        "pre_us": 30683,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 19,
+        "window": 0,
+        "pre_us": 42059,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 19,
+        "window": 1,
+        "pre_us": 30691,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 20,
+        "window": 0,
+        "pre_us": 42059,
+        "invoke_us": 51382,
+        "cpu_pre_us": 268,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 20,
+        "window": 1,
+        "pre_us": 30674,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 21,
+        "window": 0,
+        "pre_us": 42065,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 21,
+        "window": 1,
+        "pre_us": 30673,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 22,
+        "window": 0,
+        "pre_us": 42071,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 22,
+        "window": 1,
+        "pre_us": 30697,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 23,
+        "window": 0,
+        "pre_us": 42061,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 23,
+        "window": 1,
+        "pre_us": 30683,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 24,
+        "window": 0,
+        "pre_us": 42065,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 24,
+        "window": 1,
+        "pre_us": 30681,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 25,
+        "window": 0,
+        "pre_us": 42054,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 25,
+        "window": 1,
+        "pre_us": 30680,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 26,
+        "window": 0,
+        "pre_us": 42064,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 26,
+        "window": 1,
+        "pre_us": 30685,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 27,
+        "window": 0,
+        "pre_us": 42047,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 27,
+        "window": 1,
+        "pre_us": 30672,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 28,
+        "window": 0,
+        "pre_us": 42055,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 28,
+        "window": 1,
+        "pre_us": 30686,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 29,
+        "window": 0,
+        "pre_us": 42064,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 29,
+        "window": 1,
+        "pre_us": 30673,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 30,
+        "window": 0,
+        "pre_us": 42059,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 30,
+        "window": 1,
+        "pre_us": 30680,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 31,
+        "window": 0,
+        "pre_us": 42061,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 31,
+        "window": 1,
+        "pre_us": 30697,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 32,
+        "window": 0,
+        "pre_us": 42069,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 32,
+        "window": 1,
+        "pre_us": 30688,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 33,
+        "window": 0,
+        "pre_us": 42059,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 33,
+        "window": 1,
+        "pre_us": 30681,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 34,
+        "window": 0,
+        "pre_us": 42058,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 34,
+        "window": 1,
+        "pre_us": 30683,
+        "invoke_us": 51382,
+        "cpu_pre_us": 268,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 35,
+        "window": 0,
+        "pre_us": 42061,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 35,
+        "window": 1,
+        "pre_us": 30695,
+        "invoke_us": 51382,
+        "cpu_pre_us": 268,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 36,
+        "window": 0,
+        "pre_us": 42032,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 36,
+        "window": 1,
+        "pre_us": 30683,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 37,
+        "window": 0,
+        "pre_us": 42051,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 37,
+        "window": 1,
+        "pre_us": 30685,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 38,
+        "window": 0,
+        "pre_us": 42051,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 38,
+        "window": 1,
+        "pre_us": 30687,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 39,
+        "window": 0,
+        "pre_us": 42046,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 39,
+        "window": 1,
+        "pre_us": 30691,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 40,
+        "window": 0,
+        "pre_us": 42052,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 40,
+        "window": 1,
+        "pre_us": 30689,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 41,
+        "window": 0,
+        "pre_us": 42053,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 41,
+        "window": 1,
+        "pre_us": 30675,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 42,
+        "window": 0,
+        "pre_us": 42058,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 42,
+        "window": 1,
+        "pre_us": 30688,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 43,
+        "window": 0,
+        "pre_us": 42045,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 43,
+        "window": 1,
+        "pre_us": 30683,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 44,
+        "window": 0,
+        "pre_us": 42055,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 44,
+        "window": 1,
+        "pre_us": 30683,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 45,
+        "window": 0,
+        "pre_us": 42052,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 45,
+        "window": 1,
+        "pre_us": 30691,
+        "invoke_us": 51382,
+        "cpu_pre_us": 268,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 46,
+        "window": 0,
+        "pre_us": 42056,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 46,
+        "window": 1,
+        "pre_us": 30679,
+        "invoke_us": 51382,
+        "cpu_pre_us": 268,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 47,
+        "window": 0,
+        "pre_us": 42039,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 47,
+        "window": 1,
+        "pre_us": 30678,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 48,
+        "window": 0,
+        "pre_us": 42060,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 48,
+        "window": 1,
+        "pre_us": 30681,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 49,
+        "window": 0,
+        "pre_us": 42044,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 49,
+        "window": 1,
+        "pre_us": 30690,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 50,
+        "window": 0,
+        "pre_us": 42052,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 50,
+        "window": 1,
+        "pre_us": 30686,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 51,
+        "window": 0,
+        "pre_us": 42055,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 51,
+        "window": 1,
+        "pre_us": 30690,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 52,
+        "window": 0,
+        "pre_us": 42054,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 52,
+        "window": 1,
+        "pre_us": 30673,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 53,
+        "window": 0,
+        "pre_us": 42070,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 53,
+        "window": 1,
+        "pre_us": 30697,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 54,
+        "window": 0,
+        "pre_us": 42068,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 54,
+        "window": 1,
+        "pre_us": 30686,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      },
+      {
+        "pass": 55,
+        "window": 0,
+        "pre_us": 42043,
+        "invoke_us": 51382,
+        "cpu_pre_us": 268,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 60
+      },
+      {
+        "pass": 55,
+        "window": 1,
+        "pre_us": 30676,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 59
+      }
+    ]
+  }
+}

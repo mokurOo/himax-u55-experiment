@@ -1,0 +1,63 @@
+WE2_SINGLE pass=71 window=0 pre_us=42022 invoke_us=292904 cpu_pre_us=500 npu_us=292402 cpu_post_us=1 post_us=113
+WE2_PMU group=3 pass=71 window=0 cycle=116960921 calls=1 c0=1724898 c1=115385805 c2=0 c3=0
+ASR_LIVE pass=71 end_slot=296 rms=1492 peak=4684 dc=-47 clip=0 dropped=0 silent=0 text="nca" window="ewncal"
+WE2_PERF samples=4 pre_mean_us=42022 invoke_mean_us=292904 cpu_pre_mean_us=500 npu_mean_us=292402 cpu_post_mean_us=1 post_mean_us=113 invoke_min_us=292904 invoke_max_us=292904
+1st BL Modem Build DATE=Nov 30 2023, 0x0002000b
+Please input any key to enter X-Modem mode in 100 ms 
+waiting input key...
+slot flash_offset 0x00000000
+New MemDesp himax_sec_SB_image_process PASS
+set_memory_s_ns
+bl_status = 0x800000, HX_DSP_FLAG 1
+bl_status = 0x800000
+jump_addr=0x10000000
+Compiler Version: ARM GNU, 13.3.1 20240614
+WE2_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 qspi_sck_hz=0 lsc_ref_hz=24000000 pdm_hz=24000000 uart_baud=921600 mode=1
+ASR_READY model=0x3a200000 arena_used=750004 arena_bytes=819200 window_samples=47712
+WE2_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 qspi_sck_hz=0 lsc_ref_hz=24000000 pdm_hz=2000000 uart_baud=921600 mode=1
+ASR_READY sample_rate=16000 slot_bytes=8000 slots=16 hop_samples=16000 rms_threshold=0
+WE2_SINGLE pass=0 window=0 pre_us=42107 invoke_us=292904 cpu_pre_us=501 npu_us=292402 cpu_post_us=1 post_us=139
+WE2_PMU group=0 pass=0 window=0 cycle=116960919 calls=1 c0=116960538 c1=382 c2=55930532 c3=53675252 active=116960538 idle=382
+ASR_LIVE pass=0 end_slot=12 rms=1369 peak=4240 dc=454 clip=0 dropped=0 silent=0 text="aoi" window="aoi"
+WE2_SINGLE pass=1 window=0 pre_us=42022 invoke_us=292904 cpu_pre_us=500 npu_us=292402 cpu_post_us=1 post_us=113
+WE2_PMU group=1 pass=1 window=0 cycle=116960921 calls=1 c0=2634 c1=130093 c2=0 c3=119264
+ASR_LIVE pass=1 end_slot=16 rms=1037 peak=2988 dc=236 clip=0 dropped=0 silent=0 text="ne" window="etan oonetnae"
+WE2_SINGLE pass=2 window=0 pre_us=42027 invoke_us=292904 cpu_pre_us=500 npu_us=292402 cpu_post_us=1 post_us=113
+WE2_PMU group=2 pass=2 window=0 cycle=116960919 calls=1 c0=11496879 c1=1843922 c2=9360812 c3=36042
+ASR_LIVE pass=2 end_slot=20 rms=1168 peak=3500 dc=-44 clip=0 dropped=0 silent=0 text="" window="e"
+WE2_SINGLE pass=3 window=0 pre_us=42023 invoke_us=292905 cpu_pre_us=501 npu_us=292402 cpu_post_us=1 post_us=113
+WE2_PMU group=3 pass=3 window=0 cycle=116960919 calls=1 c0=1724898 c1=115385803 c2=0 c3=0
+ASR_LIVE pass=3 end_slot=24 rms=1530 peak=4917 dc=-155 clip=0 dropped=0 silent=0 text="" window="oore"
+WE2_PERF samples=4 pre_mean_us=42044 invoke_mean_us=292904 cpu_pre_mean_us=500 npu_mean_us=292402 cpu_post_mean_us=1 post_mean_us=119 invoke_min_us=292904 invoke_max_us=292905
+WE2_SINGLE pass=4 window=0 pre_us=42019 invoke_us=292904 cpu_pre_us=500 npu_us=292402 cpu_post_us=1 post_us=113
+WE2_PMU group=0 pass=4 window=0 cycle=116960919 calls=1 c0=116960538 c1=382 c2=55930532 c3=53675252 active=116960538 idle=382
+ASR_LIVE pass=4 end_slot=28 rms=1391 peak=3521 dc=11 clip=0 dropped=0 silent=0 text="c rhe" window="lc rhee"
+WE2_SINGLE pass=5 window=0 pre_us=42021 invoke_us=292904 cpu_pre_us=500 npu_us=292402 cpu_post_us=1 post_us=113
+WE2_PMU group=1 pass=5 window=0 cycle=116960921 calls=1 c0=2634 c1=130093 c2=0 c3=119264
+ASR_LIVE pass=5 end_slot=32 rms=1199 peak=3999 dc=-17 clip=0 dropped=0 silent=0 text="eta" window="oorecdetaane"
+WE2_SINGLE pass=6 window=0 pre_us=42026 invoke_us=292904 cpu_pre_us=500 npu_us=292402 cpu_post_us=1 post_us=113
+WE2_PMU group=2 pass=6 window=0 cycle=116960919 calls=1 c0=11496879 c1=1843922 c2=9360812 c3=36042
+ASR_LIVE pass=6 end_slot=36 rms=1351 peak=3848 dc=-46 clip=0 dropped=0 silent=0 text="eno" window="aeno oul"
+WE2_SINGLE pass=7 window=0 pre_us=42022 invoke_us=292904 cpu_pre_us=500 npu_us=292402 cpu_post_us=1 post_us=113
+WE2_PMU group=3 pass=7 window=0 cycle=116960919 calls=1 c0=1724898 c1=115385803 c2=0 c3=0
+ASR_LIVE pass=7 end_slot=40 rms=1205 peak=3694 dc=24 clip=0 dropped=0 silent=0 text="o'" window="anetodo'fi wihkda"
+WE2_PERF samples=4 pre_mean_us=42022 invoke_mean_us=292904 cpu_pre_mean_us=500 npu_mean_us=292402 cpu_post_mean_us=1 post_mean_us=113 invoke_min_us=292904 invoke_max_us=292904
+WE2_SINGLE pass=8 window=0 pre_us=42021 invoke_us=292904 cpu_pre_us=500 npu_us=292402 cpu_post_us=1 post_us=113
+WE2_PMU group=0 pass=8 window=0 cycle=116960921 calls=1 c0=116960540 c1=382 c2=55930532 c3=53675252 active=116960540 idle=382
+ASR_LIVE pass=8 end_slot=44 rms=1370 peak=3678 dc=-158 clip=0 dropped=0 silent=0 text="fi wihkate" window="wulo'fi wihkate"
+WE2_SINGLE pass=9 window=0 pre_us=42017 invoke_us=292904 cpu_pre_us=500 npu_us=292402 cpu_post_us=1 post_us=113
+WE2_PMU group=1 pass=9 window=0 cycle=116960919 calls=1 c0=2634 c1=130093 c2=0 c3=119264
+ASR_LIVE pass=9 end_slot=48 rms=1295 peak=4242 dc=150 clip=0 dropped=0 silent=0 text=" whoe" window=" bi ie whoetemi"
+WE2_SINGLE pass=10 window=0 pre_us=42029 invoke_us=292904 cpu_pre_us=500 npu_us=292402 cpu_post_us=1 post_us=113
+WE2_PMU group=2 pass=10 window=0 cycle=116960921 calls=1 c0=11496879 c1=1843922 c2=9360812 c3=36042
+ASR_LIVE pass=10 end_slot=52 rms=1273 peak=3904 dc=-4 clip=0 dropped=0 silent=0 text="dramav" window="odramave"
+WE2_SINGLE pass=11 window=0 pre_us=42023 invoke_us=292904 cpu_pre_us=500 npu_us=292402 cpu_post_us=1 post_us=113
+WE2_PMU group=3 pass=11 window=0 cycle=116960921 calls=1 c0=1724898 c1=115385805 c2=0 c3=0
+ASR_LIVE pass=11 end_slot=56 rms=1325 peak=4620 dc=-50 clip=0 dropped=0 silent=0 text="mreu" window="radamreu o"
+WE2_PERF samples=4 pre_mean_us=42022 invoke_mean_us=292904 cpu_pre_mean_us=500 npu_mean_us=292402 cpu_post_mean_us=1 post_mean_us=113 invoke_min_us=292904 invoke_max_us=292904
+WE2_SINGLE pass=12 window=0 pre_us=42017 invoke_us=292904 cpu_pre_us=500 npu_us=292402 cpu_post_us=1 post_us=113
+WE2_PMU group=0 pass=12 window=0 cycle=116960921 calls=1 c0=116960540 c1=382 c2=55930532 c3=53675252 active=116960540 idle=382
+ASR_LIVE pass=12 end_slot=60 rms=1407 peak=4194 dc=-14 clip=0 dropped=0 silent=0 text=" pepr" window="ie pepreoai"
+WE2_SINGLE pass=13 window=0 pre_us=42019 invoke_us=292904 cpu_pre_us=500 npu_us=292402 cpu_post_us=1 post_us=113
+WE2_PMU group=1 pass=13 window=0 cycle=116960919 calls=1 c0=2634 c1=130093 c2=0 c3=119264
+ASR_LIVE pass=13 end_slot=64 rms=1426 peak=5280 dc=71 clip=0 dropped=0 silent=0 text="ecnoetihe" window="al pe paecnoetihe' youwer"

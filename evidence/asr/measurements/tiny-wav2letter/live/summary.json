@@ -1,0 +1,712 @@
+{
+  "port": "COM9",
+  "baudrate": 921600,
+  "mode": "live",
+  "duration_requested_seconds": 30.0,
+  "mode_records": 19,
+  "pmu_groups": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "serial_errors": [],
+  "counts": {
+    "ASR_LIVE": 19,
+    "ASR_READY": 2,
+    "WE2_CLOCK": 2,
+    "WE2_PERF": 4,
+    "WE2_PMU": 19,
+    "WE2_SINGLE": 19
+  },
+  "telemetry": {
+    "ASR_LIVE": [
+      {
+        "pass": 0,
+        "end_slot": 12,
+        "rms": 8326,
+        "peak": 17852,
+        "dropped": 0,
+        "silent": 0,
+        "text": "unn t buhe inqua ",
+        "window": "unn t buhe inqua use"
+      },
+      {
+        "pass": 1,
+        "end_slot": 16,
+        "rms": 3139,
+        "peak": 10376,
+        "dropped": 0,
+        "silent": 0,
+        "text": "se",
+        "window": " kse"
+      },
+      {
+        "pass": 2,
+        "end_slot": 20,
+        "rms": 3810,
+        "peak": 8677,
+        "dropped": 0,
+        "silent": 0,
+        "text": "nte mur",
+        "window": "usente mur"
+      },
+      {
+        "pass": 3,
+        "end_slot": 24,
+        "rms": 1930,
+        "peak": 4977,
+        "dropped": 0,
+        "silent": 0,
+        "text": "us",
+        "window": "rnte orusn"
+      },
+      {
+        "pass": 4,
+        "end_slot": 28,
+        "rms": 4255,
+        "peak": 10802,
+        "dropped": 0,
+        "silent": 0,
+        "text": "nu",
+        "window": "terln sugetnu"
+      },
+      {
+        "pass": 5,
+        "end_slot": 32,
+        "rms": 4474,
+        "peak": 9709,
+        "dropped": 0,
+        "silent": 0,
+        "text": "  ",
+        "window": "utrnu  "
+      },
+      {
+        "pass": 6,
+        "end_slot": 36,
+        "rms": 4153,
+        "peak": 10566,
+        "dropped": 0,
+        "silent": 0,
+        "text": "a",
+        "window": "l a"
+      },
+      {
+        "pass": 7,
+        "end_slot": 40,
+        "rms": 9359,
+        "peak": 21495,
+        "dropped": 0,
+        "silent": 0,
+        "text": "e",
+        "window": "epeae"
+      },
+      {
+        "pass": 8,
+        "end_slot": 44,
+        "rms": 3899,
+        "peak": 10477,
+        "dropped": 0,
+        "silent": 0,
+        "text": "phea",
+        "window": "ephea"
+      },
+      {
+        "pass": 9,
+        "end_slot": 48,
+        "rms": 9073,
+        "peak": 26016,
+        "dropped": 0,
+        "silent": 0,
+        "text": "u ",
+        "window": "deaeu odshore"
+      },
+      {
+        "pass": 10,
+        "end_slot": 52,
+        "rms": 6255,
+        "peak": 13696,
+        "dropped": 0,
+        "silent": 0,
+        "text": "odshof",
+        "window": "u odshof"
+      },
+      {
+        "pass": 11,
+        "end_slot": 56,
+        "rms": 5291,
+        "peak": 11522,
+        "dropped": 0,
+        "silent": 0,
+        "text": "mm",
+        "window": "taodsoksmm"
+      },
+      {
+        "pass": 12,
+        "end_slot": 60,
+        "rms": 3529,
+        "peak": 10051,
+        "dropped": 0,
+        "silent": 0,
+        "text": "e a tp ",
+        "window": "etamte a tp op"
+      },
+      {
+        "pass": 13,
+        "end_slot": 64,
+        "rms": 5027,
+        "peak": 13035,
+        "dropped": 0,
+        "silent": 0,
+        "text": "orp",
+        "window": " lio tp orp "
+      },
+      {
+        "pass": 14,
+        "end_slot": 68,
+        "rms": 6482,
+        "peak": 23262,
+        "dropped": 0,
+        "silent": 0,
+        "text": "",
+        "window": "oop"
+      },
+      {
+        "pass": 15,
+        "end_slot": 72,
+        "rms": 10097,
+        "peak": 28322,
+        "dropped": 0,
+        "silent": 0,
+        "text": "o",
+        "window": "o lger"
+      },
+      {
+        "pass": 16,
+        "end_slot": 76,
+        "rms": 8232,
+        "peak": 22039,
+        "dropped": 0,
+        "silent": 0,
+        "text": "uage",
+        "window": "trouage"
+      },
+      {
+        "pass": 17,
+        "end_slot": 80,
+        "rms": 6707,
+        "peak": 13408,
+        "dropped": 0,
+        "silent": 0,
+        "text": " a u",
+        "window": " elagetr a u"
+      },
+      {
+        "pass": 18,
+        "end_slot": 84,
+        "rms": 5925,
+        "peak": 14866,
+        "dropped": 0,
+        "silent": 0,
+        "text": "en",
+        "window": "t an ot eeen o loh "
+      }
+    ],
+    "ASR_READY": [
+      {
+        "model": "0x3a3bb000",
+        "arena_used": 377124,
+        "arena_bytes": 524288,
+        "window_samples": 47712
+      },
+      {
+        "sample_rate": 16000,
+        "slot_bytes": 8000,
+        "slots": 16,
+        "hop_samples": 16000,
+        "rms_threshold": 0
+      }
+    ],
+    "WE2_CLOCK": [
+      {
+        "cpu_hz": 400000000,
+        "npu_hz": 400000000,
+        "qspi_hz": 200000000,
+        "qspi_sck_hz": 0,
+        "lsc_ref_hz": 24000000,
+        "pdm_hz": 24000000,
+        "uart_baud": 921600,
+        "mode": 1
+      },
+      {
+        "cpu_hz": 400000000,
+        "npu_hz": 400000000,
+        "qspi_hz": 200000000,
+        "qspi_sck_hz": 0,
+        "lsc_ref_hz": 24000000,
+        "pdm_hz": 2000000,
+        "uart_baud": 921600,
+        "mode": 1
+      }
+    ],
+    "WE2_PERF": [
+      {
+        "samples": 4,
+        "pre_mean_us": 42039,
+        "invoke_mean_us": 51382,
+        "cpu_pre_mean_us": 267,
+        "npu_mean_us": 51112,
+        "cpu_post_mean_us": 1,
+        "post_mean_us": 119,
+        "invoke_min_us": 51382,
+        "invoke_max_us": 51382
+      },
+      {
+        "samples": 4,
+        "pre_mean_us": 42022,
+        "invoke_mean_us": 51381,
+        "cpu_pre_mean_us": 267,
+        "npu_mean_us": 51112,
+        "cpu_post_mean_us": 1,
+        "post_mean_us": 113,
+        "invoke_min_us": 51381,
+        "invoke_max_us": 51382
+      },
+      {
+        "samples": 4,
+        "pre_mean_us": 42022,
+        "invoke_mean_us": 51382,
+        "cpu_pre_mean_us": 267,
+        "npu_mean_us": 51113,
+        "cpu_post_mean_us": 1,
+        "post_mean_us": 113,
+        "invoke_min_us": 51382,
+        "invoke_max_us": 51382
+      },
+      {
+        "samples": 4,
+        "pre_mean_us": 42024,
+        "invoke_mean_us": 51381,
+        "cpu_pre_mean_us": 267,
+        "npu_mean_us": 51112,
+        "cpu_post_mean_us": 1,
+        "post_mean_us": 113,
+        "invoke_min_us": 51381,
+        "invoke_max_us": 51382
+      }
+    ],
+    "WE2_PMU": [
+      {
+        "group": 0,
+        "pass": 0,
+        "window": 0,
+        "cycle": 20445101,
+        "calls": 1,
+        "c0": 20444719,
+        "c1": 383,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444719,
+        "idle": 383
+      },
+      {
+        "group": 1,
+        "pass": 1,
+        "window": 0,
+        "cycle": 20445201,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30977,
+        "c2": 0,
+        "c3": 14335
+      },
+      {
+        "group": 2,
+        "pass": 2,
+        "window": 0,
+        "cycle": 20445029,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024853,
+        "c3": 12482
+      },
+      {
+        "group": 3,
+        "pass": 3,
+        "window": 0,
+        "cycle": 20445015,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995301,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 0,
+        "pass": 4,
+        "window": 0,
+        "cycle": 20445015,
+        "calls": 1,
+        "c0": 20444634,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444634,
+        "idle": 382
+      },
+      {
+        "group": 1,
+        "pass": 5,
+        "window": 0,
+        "cycle": 20445061,
+        "calls": 1,
+        "c0": 0,
+        "c1": 30881,
+        "c2": 0,
+        "c3": 13679
+      },
+      {
+        "group": 2,
+        "pass": 6,
+        "window": 0,
+        "cycle": 20445015,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024883,
+        "c3": 12502
+      },
+      {
+        "group": 3,
+        "pass": 7,
+        "window": 0,
+        "cycle": 20445013,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995266,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 0,
+        "pass": 8,
+        "window": 0,
+        "cycle": 20445103,
+        "calls": 1,
+        "c0": 20444722,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444722,
+        "idle": 382
+      },
+      {
+        "group": 1,
+        "pass": 9,
+        "window": 0,
+        "cycle": 20445103,
+        "calls": 1,
+        "c0": 0,
+        "c1": 30933,
+        "c2": 0,
+        "c3": 13597
+      },
+      {
+        "group": 2,
+        "pass": 10,
+        "window": 0,
+        "cycle": 20445039,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2025049,
+        "c3": 12497
+      },
+      {
+        "group": 3,
+        "pass": 11,
+        "window": 0,
+        "cycle": 20445099,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995400,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 0,
+        "pass": 12,
+        "window": 0,
+        "cycle": 20445097,
+        "calls": 1,
+        "c0": 20444716,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444716,
+        "idle": 382
+      },
+      {
+        "group": 1,
+        "pass": 13,
+        "window": 0,
+        "cycle": 20445025,
+        "calls": 1,
+        "c0": 30,
+        "c1": 30830,
+        "c2": 0,
+        "c3": 15183
+      },
+      {
+        "group": 2,
+        "pass": 14,
+        "window": 0,
+        "cycle": 20445049,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2024816,
+        "c3": 12510
+      },
+      {
+        "group": 3,
+        "pass": 15,
+        "window": 0,
+        "cycle": 20445013,
+        "calls": 1,
+        "c0": 299002,
+        "c1": 19995326,
+        "c2": 0,
+        "c3": 0
+      },
+      {
+        "group": 0,
+        "pass": 16,
+        "window": 0,
+        "cycle": 20445075,
+        "calls": 1,
+        "c0": 20444694,
+        "c1": 382,
+        "c2": 9547776,
+        "c3": 9046704,
+        "active": 20444694,
+        "idle": 382
+      },
+      {
+        "group": 1,
+        "pass": 17,
+        "window": 0,
+        "cycle": 20445097,
+        "calls": 1,
+        "c0": 0,
+        "c1": 30974,
+        "c2": 0,
+        "c3": 12787
+      },
+      {
+        "group": 2,
+        "pass": 18,
+        "window": 0,
+        "cycle": 20445053,
+        "calls": 1,
+        "c0": 2064084,
+        "c1": 341759,
+        "c2": 2025013,
+        "c3": 12531
+      }
+    ],
+    "WE2_SINGLE": [
+      {
+        "pass": 0,
+        "window": 0,
+        "pre_us": 42089,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 140
+      },
+      {
+        "pass": 1,
+        "window": 0,
+        "pre_us": 42020,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 113
+      },
+      {
+        "pass": 2,
+        "window": 0,
+        "pre_us": 42027,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 113
+      },
+      {
+        "pass": 3,
+        "window": 0,
+        "pre_us": 42023,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51112,
+        "cpu_post_us": 1,
+        "post_us": 113
+      },
+      {
+        "pass": 4,
+        "window": 0,
+        "pre_us": 42019,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51112,
+        "cpu_post_us": 1,
+        "post_us": 113
+      },
+      {
+        "pass": 5,
+        "window": 0,
+        "pre_us": 42021,
+        "invoke_us": 51382,
+        "cpu_pre_us": 268,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 113
+      },
+      {
+        "pass": 6,
+        "window": 0,
+        "pre_us": 42025,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51112,
+        "cpu_post_us": 1,
+        "post_us": 113
+      },
+      {
+        "pass": 7,
+        "window": 0,
+        "pre_us": 42023,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51112,
+        "cpu_post_us": 1,
+        "post_us": 113
+      },
+      {
+        "pass": 8,
+        "window": 0,
+        "pre_us": 42020,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 113
+      },
+      {
+        "pass": 9,
+        "window": 0,
+        "pre_us": 42021,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 113
+      },
+      {
+        "pass": 10,
+        "window": 0,
+        "pre_us": 42029,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 113
+      },
+      {
+        "pass": 11,
+        "window": 0,
+        "pre_us": 42021,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 113
+      },
+      {
+        "pass": 12,
+        "window": 0,
+        "pre_us": 42021,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 113
+      },
+      {
+        "pass": 13,
+        "window": 0,
+        "pre_us": 42022,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 113
+      },
+      {
+        "pass": 14,
+        "window": 0,
+        "pre_us": 42031,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 113
+      },
+      {
+        "pass": 15,
+        "window": 0,
+        "pre_us": 42025,
+        "invoke_us": 51381,
+        "cpu_pre_us": 267,
+        "npu_us": 51112,
+        "cpu_post_us": 1,
+        "post_us": 113
+      },
+      {
+        "pass": 16,
+        "window": 0,
+        "pre_us": 42017,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 113
+      },
+      {
+        "pass": 17,
+        "window": 0,
+        "pre_us": 42020,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 113
+      },
+      {
+        "pass": 18,
+        "window": 0,
+        "pre_us": 42022,
+        "invoke_us": 51382,
+        "cpu_pre_us": 267,
+        "npu_us": 51113,
+        "cpu_post_us": 1,
+        "post_us": 113
+      }
+    ]
+  }
+}
