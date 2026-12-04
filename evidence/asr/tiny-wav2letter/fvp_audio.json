@@ -1,0 +1,147 @@
+{
+  "testing_routine": {
+    "samples": 50080,
+    "seconds": 3.13,
+    "ground_truth": "This isn't part of your testing routine is it",
+    "windows": [
+      {
+        "start_sample": 0,
+        "available_samples": 47712,
+        "output_rows": [
+          0,
+          99
+        ],
+        "npu_active_cycles": 9579516,
+        "first_window_fvp": "nisus  maudte o cheusteng  the us ic",
+        "fvp_vs_cpu": {
+          "max_abs_int8_diff": 0,
+          "mean_abs_int8_diff": 0.0,
+          "different_values": 0,
+          "values": 4292,
+          "raw_outputs_identical": true
+        },
+        "cpp_vs_python_ifm": {
+          "max_abs_int8_diff": 0,
+          "mean_abs_int8_diff": 0.0,
+          "different_values": 0,
+          "values": 11544,
+          "raw_outputs_identical": true
+        },
+        "cpp_fvp_vs_python_fvp": {
+          "max_abs_int8_diff": 0,
+          "mean_abs_int8_diff": 0.0,
+          "different_values": 0,
+          "values": 4292,
+          "raw_outputs_identical": true
+        },
+        "cpp_fvp_active_cycles": 9579516,
+        "cpp_full_window_decode": "nisus  maudte o cheusteng  the us ic"
+      },
+      {
+        "start_sample": 16000,
+        "available_samples": 34080,
+        "output_rows": [
+          49,
+          148
+        ],
+        "npu_active_cycles": 9579516,
+        "first_window_fvp": "e churtteng  the music",
+        "fvp_vs_cpu": {
+          "max_abs_int8_diff": 0,
+          "mean_abs_int8_diff": 0.0,
+          "different_values": 0,
+          "values": 4292,
+          "raw_outputs_identical": true
+        },
+        "cpp_vs_python_ifm": {
+          "max_abs_int8_diff": 0,
+          "mean_abs_int8_diff": 0.0,
+          "different_values": 0,
+          "values": 11544,
+          "raw_outputs_identical": true
+        },
+        "cpp_fvp_vs_python_fvp": {
+          "max_abs_int8_diff": 0,
+          "mean_abs_int8_diff": 0.0,
+          "different_values": 0,
+          "values": 4292,
+          "raw_outputs_identical": true
+        },
+        "cpp_fvp_active_cycles": 9579516,
+        "cpp_full_window_decode": "e churtteng  the music"
+      }
+    ],
+    "fvp": {
+      "text": "nisus  maudte o cheusteng  the usic",
+      "character_error_rate": 0.6222222222222222,
+      "character_similarity": 0.37777777777777777,
+      "word_error_rate": 1.0
+    },
+    "cpu": {
+      "text": "nisus  maudte o cheusteng  the usic",
+      "character_error_rate": 0.6222222222222222,
+      "character_similarity": 0.37777777777777777,
+      "word_error_rate": 1.0
+    },
+    "cpp_fvp": {
+      "text": "nisus  maudte o cheusteng  the usic",
+      "character_error_rate": 0.6222222222222222,
+      "character_similarity": 0.37777777777777777,
+      "word_error_rate": 1.0
+    },
+    "cpp_stitched_decoder": "nisus  maudte o cheusteng  the usic"
+  },
+  "i_tell_you": {
+    "samples": 59600,
+    "seconds": 3.725,
+    "ground_truth": "I tell you it is not poison she cried",
+    "windows": [
+      {
+        "start_sample": 0,
+        "available_samples": 47712,
+        "output_rows": [
+          0,
+          99
+        ],
+        "npu_active_cycles": 9579516,
+        "first_window_fvp": "igh te ue it es lud poioe she",
+        "fvp_vs_cpu": {
+          "max_abs_int8_diff": 0,
+          "mean_abs_int8_diff": 0.0,
+          "different_values": 0,
+          "values": 4292,
+          "raw_outputs_identical": true
+        }
+      },
+      {
+        "start_sample": 16000,
+        "available_samples": 43600,
+        "output_rows": [
+          49,
+          148
+        ],
+        "npu_active_cycles": 9579516,
+        "first_window_fvp": "ites loud poione he riet",
+        "fvp_vs_cpu": {
+          "max_abs_int8_diff": 0,
+          "mean_abs_int8_diff": 0.0,
+          "different_values": 0,
+          "values": 4292,
+          "raw_outputs_identical": true
+        }
+      }
+    ],
+    "fvp": {
+      "text": "igh te ue it es lud poione he riet",
+      "character_error_rate": 0.43243243243243246,
+      "character_similarity": 0.5675675675675675,
+      "word_error_rate": 0.8888888888888888
+    },
+    "cpu": {
+      "text": "igh te ue it es lud poione he riet",
+      "character_error_rate": 0.43243243243243246,
+      "character_similarity": 0.5675675675675675,
+      "word_error_rate": 0.8888888888888888
+    }
+  }
+}

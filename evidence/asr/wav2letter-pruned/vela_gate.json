@@ -1,0 +1,25 @@
+{
+  "vela_version": "5.2.0",
+  "cpu_operators": 0,
+  "npu_operators": 39,
+  "npu_offload_percent": 100,
+  "sram_kib": 731.98,
+  "off_chip_flash_kib": 13451.28,
+  "model_bytes": 13798960,
+  "flash_offset": "0x200000",
+  "flash_end_exclusive": "0xf28e30",
+  "model_sha256": "7e6734e70fbf9b78df763676768d5034a2a57ca8af8f593119df4091ee592338",
+  "input": {
+    "scale": 0.13394859433174133,
+    "zero_point": -1
+  },
+  "output": {
+    "scale": 0.00390625,
+    "zero_point": -128
+  },
+  "passes_before_fusing": 39,
+  "passes_after_fusing": 39,
+  "flash_headroom_bytes": 881104,
+  "expected_npu_operators": 39,
+  "passed": true
+}

@@ -1,0 +1,98 @@
+{
+  "tiny-wav2letter": {
+    "archive": "artifacts/tiny-wav2letter/grove-v2-tiny-wav2letter.zip",
+    "bytes": 2981479,
+    "sha256": "a7cacae82815503973d1136896a6d0321821dddbd35d74857f4d94e7a0894edf",
+    "zip_testzip_is_none": true,
+    "sha256sum_check": [
+      "README.md: OK",
+      "asr_monitor.py: OK",
+      "fixed/output.img: OK",
+      "flash.ps1: OK",
+      "live/output.img: OK",
+      "manifest.json: OK",
+      "model.tflite: OK",
+      "requirements.txt: OK",
+      "xmodem_send.py: OK"
+    ],
+    "flash_syntax": "PowerShell 5.1.26100.9818 AST parser",
+    "mock_fixed": {
+      "pass": 0,
+      "rms": 250,
+      "peak": 993,
+      "windows": 2,
+      "text": "test fixture"
+    },
+    "mock_live": {
+      "pass": 0,
+      "end_slot": 12,
+      "rms": 1940,
+      "peak": 5200,
+      "dc": -12,
+      "clip": 0,
+      "dropped": 0,
+      "silent": 0,
+      "text": "i tell you",
+      "window": "i tell you it is"
+    },
+    "mock_stdout": [
+      "Capturing COM9 at 921600 baud. Press the board Reset button.",
+      "ASR_TEXT pass=0 text=\"test fixture\"",
+      "Captured 1 ASR_FIXED records to fixed",
+      "Capturing COM9 at 921600 baud. Press the board Reset button.",
+      "ASR_LIVE pass=0 end_slot=12 rms=1940 peak=5200 dc=-12 clip=0 dropped=0 silent=0 text=\"i tell you\" window=\"i tell you it is\"",
+      "Captured 1 ASR_LIVE records to live"
+    ],
+    "audio_transcript_validation": "deployment held"
+  },
+  "wav2letter-pruned": {
+    "archive": "artifacts/wav2letter-pruned/grove-v2-wav2letter-pruned.zip",
+    "bytes": 14366149,
+    "sha256": "a6a331dc8e9b0613db8da3cfb3a67a6fe9cddc78d1b572351475e9154de74861",
+    "zip_testzip_is_none": true,
+    "sha256sum_check": [
+      "README.md: OK",
+      "asr_monitor.py: OK",
+      "fixed/output.img: OK",
+      "flash.ps1: OK",
+      "live/output.img: OK",
+      "manifest.json: OK",
+      "model.tflite: OK",
+      "requirements.txt: OK",
+      "xmodem_send.py: OK"
+    ],
+    "flash_syntax": "PowerShell 5.1.26100.9818 AST parser",
+    "mock_fixed": {
+      "pass": 0,
+      "rms": 250,
+      "peak": 993,
+      "windows": 2,
+      "text": "test fixture"
+    },
+    "mock_live": {
+      "pass": 0,
+      "end_slot": 12,
+      "rms": 1940,
+      "peak": 5200,
+      "dc": -12,
+      "clip": 0,
+      "dropped": 0,
+      "silent": 0,
+      "text": "i tell you",
+      "window": "i tell you it is"
+    },
+    "mock_stdout": [
+      "Capturing COM9 at 921600 baud. Press the board Reset button.",
+      "ASR_TEXT pass=0 text=\"test fixture\"",
+      "Captured 1 ASR_FIXED records to fixed",
+      "Capturing COM9 at 921600 baud. Press the board Reset button.",
+      "ASR_LIVE pass=0 end_slot=12 rms=1940 peak=5200 dc=-12 clip=0 dropped=0 silent=0 text=\"i tell you\" window=\"i tell you it is\"",
+      "Captured 1 ASR_LIVE records to live"
+    ],
+    "audio_transcript_validation": "passed"
+  },
+  "sdk": {
+    "head": "d3265e20d75fe20faccbf185d24454ad08b2fda8",
+    "status_short": ""
+  }
+}

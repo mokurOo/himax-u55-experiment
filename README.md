@@ -81,6 +81,7 @@ bash scripts/reproduce-board.sh qrcode-pruned-sram fixed rebuild
 - `baselines/fixtures/`：同一参考图生成的 C 数组；`baselines/manifest.json` 为不可变输入和原始证据的 SHA-256。
 - `evidence/board/measurements/`：12021702 与 12021737 的原始串口和 CSV；`evidence/fvp/` 为参考输出和已存仿真结果。
 - `scripts/board-yolo/`：非侵入 SDK overlay、PMU 钩子、带宽微基准、Windows viewer 与打包。
+- [Wav2Letter ASR 部署与复现](WAV2LETTER_ASR_REPRO.md)：`scripts/tiny-wav2letter/`（Alif 极简剪枝模型 + 共享 CMSIS-DSP 前端 / PDM DMA 驱动）、`scripts/wav2letter-pruned/`（Arm MLEK 22.02 完整剪枝版 @ `0x200000` / 800 KiB Arena）与 [ASR 验证证据](evidence/asr/)。
 - `dependencies.lock.json`、`patches/`、`requirements/`：依赖版本与本地差异；SDK、venv、缓存和构建树均不提交。
 - 原 Pose、Person Detection、ExecuTorch、U85 学习记录仍保留；额外实验依赖见 EXPERIMENTS.md，不能视为本次五个实板目标都已覆盖。
 
