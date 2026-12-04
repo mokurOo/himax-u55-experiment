@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-FileCopyrightText: Copyright 2026 Arm Limited and/or its affiliates <open-source-office@arm.com>
+# SPDX-License-Identifier: Apache-2.0
 set -euo pipefail
 
 root=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../.." && pwd)
@@ -10,7 +12,7 @@ fvp="$fvp_dir/models/Linux64_GCC-9.3/FVP_Corstone_SSE-300_Ethos-U55"
 python=${QRCODE_PYTHON:-"$root/.himax-deps/venv-reference/bin/python"}
 source_model=${QRCODE_MODEL:-"$root/models/qrcode.tflite"}
 image=${QRCODE_IMAGE:-"$root/samples/qrcode.bmp"}
-model="$out/vela/model_int8_vela.tflite"
+model="$out/vela/$(basename -- "$source_model" .tflite)_vela.tflite"
 
 unset LD_LIBRARY_PATH PYTHONHOME
 export PATH="$deps/venv-mlek/bin:${HIMAX_GCC:-$HOME/arm-gnu-toolchain-13.3.rel1-x86_64-arm-none-eabi/bin}:$PATH"
@@ -56,7 +58,7 @@ if ! cmake -S "$deps/mlek-22.02" -B "$build" -DUSE_CASE_BUILD=inference_runner \
     tail -n 40 "$build/configure.log"
     exit 1
 fi
-if ! cmake --build "$build" --parallel 8 > "$build/build.log" 2>&1; then
+if ! cmake --build "$build" --parallel "${HIMAX_BUILD_JOBS:-4}" > "$build/build.log" 2>&1; then
     tail -n 45 "$build/build.log"
     exit 1
 fi
@@ -80,4 +82,4 @@ fi
 grep -Fq 'Inference completed.' "$out/fvp/uart.log"
 awk '/NPU ACTIVE cycles:/ && $NF > 0 { found=1 } END { exit !found }' "$out/fvp/uart.log"
 "$python" "$root/scripts/qrcode/validate.py" compare "$out"
-(cd "$out" && sha256sum vela/model_int8_vela.tflite fvp-build/bin/ethos-u-inference_runner.axf > SHA256SUMS)
+(cd "$out" && sha256sum "${model#"$out/"}" fvp-build/bin/ethos-u-inference_runner.axf > SHA256SUMS)

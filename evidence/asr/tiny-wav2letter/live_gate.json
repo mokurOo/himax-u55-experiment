@@ -1,0 +1,57 @@
+{
+  "elf_bytes": 7538204,
+  "image_bytes": 479232,
+  "image_sha256": "bf05ec4cced0ff793eca35b192c3fceb5a54a8be400f3aaf2ed7e09f47977cb0",
+  "strong_symbols": {
+    "ethosu_inference_begin": {
+      "type": "T",
+      "address": "0x10008be0",
+      "bytes": 104
+    },
+    "ethosu_inference_end": {
+      "type": "T",
+      "address": "0x10008c48",
+      "bytes": 140
+    },
+    "hx_drv_pdm_init": {
+      "type": "T",
+      "address": "0x1000a7d8",
+      "bytes": 388
+    },
+    "hx_drv_pdm_dma_lli_transfer": {
+      "type": "T",
+      "address": "0x1000a50c",
+      "bytes": 396
+    }
+  },
+  "itcm": {
+    "bytes": 126928,
+    "budget_bytes": 262144,
+    "unallocated_bytes": 135216
+  },
+  "dtcm": {
+    "bytes": 217016,
+    "budget_bytes": 262144,
+    "unallocated_bytes": 45128
+  },
+  "sram": {
+    "bytes": 810144,
+    "budget_bytes": 1970176,
+    "unallocated_bytes": 1160032
+  },
+  "arena": {
+    "address": "0x340458a0",
+    "bytes": 524288,
+    "alignment": 32
+  },
+  "pdm_ring": {
+    "address": "0x340c58a0",
+    "bytes": 128000,
+    "alignment": 32
+  },
+  "snapshot": {
+    "address": "0x3401f000",
+    "bytes": 95424,
+    "alignment": 32
+  }
+}

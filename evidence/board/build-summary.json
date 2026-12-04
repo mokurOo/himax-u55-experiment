@@ -1,0 +1,94 @@
+{
+  "pose": {
+    "model_bytes": 3377184,
+    "model_flash_range": [
+      "0x3BB000",
+      "0x6f3820"
+    ],
+    "firmware": {
+      "fixed": {
+        "bytes": 438272,
+        "sha256": "91af6173b648c8a69a5add32c2ddac3c2621b334c47513b19776e20e2ad9ab50"
+      },
+      "perf": {
+        "bytes": 335872,
+        "sha256": "b7c83cd99e97138430e037a66ec08eb67ddf44191998401ba2108b3ad04933ac"
+      },
+      "preview": {
+        "bytes": 335872,
+        "sha256": "c14b7f66e1821ac0b3e11dae20dfb5dbec98cbe5ef1becd7d238474885a8646f"
+      }
+    }
+  },
+  "qrcode": {
+    "model_bytes": 1211904,
+    "model_flash_range": [
+      "0x3BB000",
+      "0x4e2e00"
+    ],
+    "firmware": {
+      "fixed": {
+        "bytes": 356352,
+        "sha256": "b7ca3fb6a5f5b3638a53e74a3d3080f746a26f81ebae08d566d203293ce49f41"
+      },
+      "perf": {
+        "bytes": 335872,
+        "sha256": "feb5e572c35d739e5d28c446bd6660328bf6effaef2184f34550b9553e3e28b9"
+      },
+      "preview": {
+        "bytes": 335872,
+        "sha256": "45a3479ae90c6bfde62fb4ae2eb3d3beb853766bf62e1ce53aa013956510f872"
+      }
+    }
+  },
+  "qrcode-pruned": {
+    "model_bytes": 361008,
+    "model_flash_range": [
+      "0x3BB000",
+      "0x413230"
+    ],
+    "firmware": {
+      "fixed": {
+        "bytes": 323584,
+        "sha256": "0637d10b40ead986ebc504296bfa1b18526e51b38507f22395203ddcd73726eb"
+      },
+      "perf": {
+        "bytes": 335872,
+        "sha256": "2e637a6b217dd0178c6ca30daa68e0e8d933566f6c4df5aebb29d9027695346a"
+      },
+      "preview": {
+        "bytes": 335872,
+        "sha256": "7224460ba7581d9c51a6108bacb172ecc52e1069e2aae67313c1cb622634af09"
+      }
+    }
+  },
+  "qrcode-pruned-sram": {
+    "model_bytes": 357680,
+    "model_flash_range": [
+      "0x3BB000",
+      "0x412530"
+    ],
+    "firmware": {
+      "fixed": {
+        "bytes": 323584,
+        "sha256": "2bc1e56506b428236f60a82b3402874698d0642650c7445d539aa82fcc27e8b1"
+      },
+      "perf": {
+        "bytes": 335872,
+        "sha256": "cf45a85eb79d29affbb76353234ec3beb27923db4d3df207aaf04c1c6d395c97"
+      },
+      "preview": {
+        "bytes": 335872,
+        "sha256": "513edd75b75a8494678f6b436e389a29183975986137958609d12d52cd8b9345"
+      }
+    }
+  },
+  "membw": {
+    "firmware": {
+      "fixed": {
+        "bytes": 258048,
+        "sha256": "fd70c25b58997ef0e74b232287084148eb41f6aeec23c6844fa9cb983d1357f0"
+      }
+    }
+  }
+}

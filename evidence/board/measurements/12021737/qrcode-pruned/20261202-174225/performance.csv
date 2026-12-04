@@ -1,0 +1,4 @@
+samples,wait_mean_us,pre_mean_us,invoke_mean_us,invoke_min_us,invoke_max_us,cpu_pre_mean_us,npu_mean_us,cpu_post_mean_us,post_mean_us,pipeline_millifps
+100,70345,13420,40715,40715,40715,154,40559,1,472,8002
+100,70263,13420,40715,40715,40715,154,40559,1,472,8007
+100,70262,13420,40715,40715,40715,154,40559,1,473,8007

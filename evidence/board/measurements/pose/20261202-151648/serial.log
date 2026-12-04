@@ -1,0 +1,3474 @@
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 385
+WE2_FRAME model=pose sequence=384
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2876
+WE2_END pre_us=26910 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 386
+WE2_FRAME model=pose sequence=385
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2876
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 387
+WE2_FRAME model=pose sequence=386
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2872
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 388
+WE2_FRAME model=pose sequence=387
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2872
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 389
+WE2_FRAME model=pose sequence=388
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2892
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 390
+WE2_FRAME model=pose sequence=389
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2904
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 391
+WE2_FRAME model=pose sequence=390
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2920
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 392
+WE2_FRAME model=pose sequence=391
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2912
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 393
+WE2_FRAME model=pose sequence=392
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2892
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 394
+WE2_FRAME model=pose sequence=393
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2908
+WE2_END pre_us=26908 invoke_us=127994 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 395
+WE2_FRAME model=pose sequence=394
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2856
+WE2_END pre_us=26908 invoke_us=127994 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 396
+WE2_FRAME model=pose sequence=395
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2872
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 397
+WE2_FRAME model=pose sequence=396
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2872
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 398
+WE2_FRAME model=pose sequence=397
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2912
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 399
+WE2_FRAME model=pose sequence=398
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2896
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 400
+WE2_FRAME model=pose sequence=399
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2608
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 401
+WE2_FRAME model=pose sequence=400
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2552
+WE2_END pre_us=26908 invoke_us=127994 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 402
+WE2_FRAME model=pose sequence=401
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2556
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 403
+WE2_FRAME model=pose sequence=402
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2760
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 404
+WE2_FRAME model=pose sequence=403
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2824
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 405
+WE2_FRAME model=pose sequence=404
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2560
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 406
+WE2_FRAME model=pose sequence=405
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2540
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 407
+WE2_FRAME model=pose sequence=406
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2968
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 408
+WE2_FRAME model=pose sequence=407
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=3269
+Please input any key to enter X-Modem mode in 100 ms
+waiting input key...
+slot flash_offset 0x00100000
+New MemDesp himax_sec_SB_image_process PASS
+set_memory_s_ns
+bl_status = 0x800000, HX_DSP_FLAG 1
+bl_status = 0x800000
+jump_addr=0x10000000
+Compiler Version: ARM GNU, 13.3.1 20240614
+wakeup_event=0x0,WakeupEvt1=0x0, freq=400000000
+ori_clk src info, 0x56100030=4077
+ori_clk src info, 0x56100034=0
+ori_clk src info, 0x56100038=c1a4
+clk src info, 0x56100030=4037
+clk src info, 0x56100034=0
+clk src info, 0x56100038=c1b8
+__GNUC
+__mm_start_addr__ address: 3401f000
+HAND_POSE_READY model=0x3a3bb000 arena=1137024
+WE2_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 mode=2
+cis_OV5647_init
+mclk DIV3, xshutdown_pin=82
+Set PA1(AON_GPIO1) to High
+hx_drv_cis_set_slaveID(0x36)
+OV5647 Init Stream by app
+WD1[3415f064], WD2_J[3415f064], WD3_RAW[34163b64], JPAuto[3415f000]
+MIPI TX CLK: 96M
+MIPI CSI Init Enable
+MIPI TX CLK: 96M
+MIPI BITRATE 1LANE: 440M
+MIPI DATA LANE: 2
+MIPI PIXEL DEPTH: 10
+MIPI LINE LENGTH: 640
+MIPI FRAME LENGTH: 480
+MIPI CONTINUOUSOUT: 1
+MIPI DESKEW: 0
+t_input: 7387ns
+t_output: 6666ns
+t_preload: 385ns
+MIPI RX FIFO FILL: 10
+MIPI TX FIFO FILL: 0
+RESET MIPI CSI RX/TX
+VMUTE: 0x00000000
+0x53061000: 0x0606070D
+0x53061004: 0x2B07201C
+0x53061008: 0x00000505
+0x5306100C: 0x00005500
+0x53061010: 0x00000000
+sensor_type: 15
+Event loop init done
+OV5647 on by app done
+g_cursensorstream: 0
+Event loop start
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 1
+WE2_FRAME model=pose sequence=0
+HAND_POSE_COMPLETE points=0
+WE2_COLD invoke_us=127993
+WE2_JPEG encoded_bytes=2508
+WE2_END pre_us=26909 invoke_us=127993 post_us=574
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 2
+WE2_FRAME model=pose sequence=1
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=3308
+WE2_END pre_us=26909 invoke_us=127993 post_us=575
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 3
+WE2_FRAME model=pose sequence=2
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=5120
+WE2_END pre_us=26909 invoke_us=127993 post_us=574
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 4
+WE2_FRAME model=pose sequence=3
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=5724
+WE2_END pre_us=26907 invoke_us=127993 post_us=574
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 5
+WE2_FRAME model=pose sequence=4
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=5852
+WE2_END pre_us=26908 invoke_us=127993 post_us=574
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 6
+WE2_FRAME model=pose sequence=5
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=4944
+WE2_END pre_us=26908 invoke_us=127994 post_us=574
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 7
+WE2_FRAME model=pose sequence=6
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=4300
+WE2_END pre_us=26908 invoke_us=127994 post_us=574
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 8
+WE2_FRAME model=pose sequence=7
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=4056
+WE2_END pre_us=26907 invoke_us=127994 post_us=574
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 9
+WE2_FRAME model=pose sequence=8
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=4168
+WE2_END pre_us=26908 invoke_us=127993 post_us=574
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 10
+WE2_FRAME model=pose sequence=9
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=3352
+WE2_END pre_us=26906 invoke_us=127993 post_us=574
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 11
+WE2_FRAME model=pose sequence=10
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=3560
+WE2_END pre_us=26908 invoke_us=127994 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 12
+WE2_FRAME model=pose sequence=11
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=3536
+WE2_END pre_us=26909 invoke_us=127994 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 13
+WE2_FRAME model=pose sequence=12
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=3336
+WE2_END pre_us=26909 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 14
+WE2_FRAME model=pose sequence=13
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2732
+WE2_END pre_us=26906 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 15
+WE2_FRAME model=pose sequence=14
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2608
+WE2_END pre_us=26909 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 16
+WE2_FRAME model=pose sequence=15
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2608
+WE2_END pre_us=26909 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 17
+WE2_FRAME model=pose sequence=16
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2560
+WE2_END pre_us=26908 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 18
+WE2_FRAME model=pose sequence=17
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 19
+WE2_FRAME model=pose sequence=18
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 20
+WE2_FRAME model=pose sequence=19
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2600
+WE2_END pre_us=26909 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 21
+WE2_FRAME model=pose sequence=20
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26909 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 22
+WE2_FRAME model=pose sequence=21
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2592
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 23
+WE2_FRAME model=pose sequence=22
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26909 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 24
+WE2_FRAME model=pose sequence=23
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26909 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 25
+WE2_FRAME model=pose sequence=24
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=585
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 26
+WE2_FRAME model=pose sequence=25
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2592
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 27
+WE2_FRAME model=pose sequence=26
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 28
+WE2_FRAME model=pose sequence=27
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127994 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 29
+WE2_FRAME model=pose sequence=28
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26907 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 30
+WE2_FRAME model=pose sequence=29
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127994 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 31
+WE2_FRAME model=pose sequence=30
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127994 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 32
+WE2_FRAME model=pose sequence=31
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26910 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 33
+WE2_FRAME model=pose sequence=32
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26910 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 34
+WE2_FRAME model=pose sequence=33
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 35
+WE2_FRAME model=pose sequence=34
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 36
+WE2_FRAME model=pose sequence=35
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26909 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 37
+WE2_FRAME model=pose sequence=36
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 38
+WE2_FRAME model=pose sequence=37
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26909 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 39
+WE2_FRAME model=pose sequence=38
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 40
+WE2_FRAME model=pose sequence=39
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26909 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 41
+WE2_FRAME model=pose sequence=40
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 42
+WE2_FRAME model=pose sequence=41
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2592
+WE2_END pre_us=26910 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 43
+WE2_FRAME model=pose sequence=42
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26909 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 44
+WE2_FRAME model=pose sequence=43
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26909 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 45
+WE2_FRAME model=pose sequence=44
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2592
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 46
+WE2_FRAME model=pose sequence=45
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 47
+WE2_FRAME model=pose sequence=46
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2592
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 48
+WE2_FRAME model=pose sequence=47
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2592
+WE2_END pre_us=26909 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 49
+WE2_FRAME model=pose sequence=48
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 50
+WE2_FRAME model=pose sequence=49
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2600
+WE2_END pre_us=26909 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 51
+WE2_FRAME model=pose sequence=50
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 52
+WE2_FRAME model=pose sequence=51
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 53
+WE2_FRAME model=pose sequence=52
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26907 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 54
+WE2_FRAME model=pose sequence=53
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127994 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 55
+WE2_FRAME model=pose sequence=54
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127994 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 56
+WE2_FRAME model=pose sequence=55
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 57
+WE2_FRAME model=pose sequence=56
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 58
+WE2_FRAME model=pose sequence=57
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 59
+WE2_FRAME model=pose sequence=58
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 60
+WE2_FRAME model=pose sequence=59
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26910 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 61
+WE2_FRAME model=pose sequence=60
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 62
+WE2_FRAME model=pose sequence=61
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 63
+WE2_FRAME model=pose sequence=62
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 64
+WE2_FRAME model=pose sequence=63
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26911 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 65
+WE2_FRAME model=pose sequence=64
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 66
+WE2_FRAME model=pose sequence=65
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 67
+WE2_FRAME model=pose sequence=66
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 68
+WE2_FRAME model=pose sequence=67
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 69
+WE2_FRAME model=pose sequence=68
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 70
+WE2_FRAME model=pose sequence=69
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 71
+WE2_FRAME model=pose sequence=70
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 72
+WE2_FRAME model=pose sequence=71
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 73
+WE2_FRAME model=pose sequence=72
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 74
+WE2_FRAME model=pose sequence=73
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 75
+WE2_FRAME model=pose sequence=74
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 76
+WE2_FRAME model=pose sequence=75
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 77
+WE2_FRAME model=pose sequence=76
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 78
+WE2_FRAME model=pose sequence=77
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2592
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 79
+WE2_FRAME model=pose sequence=78
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 80
+WE2_FRAME model=pose sequence=79
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 81
+WE2_FRAME model=pose sequence=80
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127994 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 82
+WE2_FRAME model=pose sequence=81
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 83
+WE2_FRAME model=pose sequence=82
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 84
+WE2_FRAME model=pose sequence=83
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 85
+WE2_FRAME model=pose sequence=84
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26910 invoke_us=127994 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 86
+WE2_FRAME model=pose sequence=85
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 87
+WE2_FRAME model=pose sequence=86
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 88
+WE2_FRAME model=pose sequence=87
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 89
+WE2_FRAME model=pose sequence=88
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 90
+WE2_FRAME model=pose sequence=89
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26910 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 91
+WE2_FRAME model=pose sequence=90
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 92
+WE2_FRAME model=pose sequence=91
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 93
+WE2_FRAME model=pose sequence=92
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 94
+WE2_FRAME model=pose sequence=93
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 95
+WE2_FRAME model=pose sequence=94
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26907 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 96
+WE2_FRAME model=pose sequence=95
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 97
+WE2_FRAME model=pose sequence=96
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26907 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 98
+WE2_FRAME model=pose sequence=97
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26907 invoke_us=127993 post_us=586
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 99
+WE2_FRAME model=pose sequence=98
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26907 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 100
+WE2_FRAME model=pose sequence=99
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=587
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 101
+WE2_FRAME model=pose sequence=100
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 102
+WE2_FRAME model=pose sequence=101
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 103
+WE2_FRAME model=pose sequence=102
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 104
+WE2_FRAME model=pose sequence=103
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 105
+WE2_FRAME model=pose sequence=104
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 106
+WE2_FRAME model=pose sequence=105
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26910 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 107
+WE2_FRAME model=pose sequence=106
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 108
+WE2_FRAME model=pose sequence=107
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 109
+WE2_FRAME model=pose sequence=108
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 110
+WE2_FRAME model=pose sequence=109
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 111
+WE2_FRAME model=pose sequence=110
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 112
+WE2_FRAME model=pose sequence=111
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 113
+WE2_FRAME model=pose sequence=112
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 114
+WE2_FRAME model=pose sequence=113
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 115
+WE2_FRAME model=pose sequence=114
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 116
+WE2_FRAME model=pose sequence=115
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26906 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 117
+WE2_FRAME model=pose sequence=116
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2592
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 118
+WE2_FRAME model=pose sequence=117
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 119
+WE2_FRAME model=pose sequence=118
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 120
+WE2_FRAME model=pose sequence=119
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 121
+WE2_FRAME model=pose sequence=120
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2592
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 122
+WE2_FRAME model=pose sequence=121
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2592
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 123
+WE2_FRAME model=pose sequence=122
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2592
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 124
+WE2_FRAME model=pose sequence=123
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 125
+WE2_FRAME model=pose sequence=124
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2592
+WE2_END pre_us=26909 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 126
+WE2_FRAME model=pose sequence=125
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26907 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 127
+WE2_FRAME model=pose sequence=126
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2592
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 128
+WE2_FRAME model=pose sequence=127
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2592
+WE2_END pre_us=26908 invoke_us=127994 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 129
+WE2_FRAME model=pose sequence=128
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 130
+WE2_FRAME model=pose sequence=129
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26910 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 131
+WE2_FRAME model=pose sequence=130
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 132
+WE2_FRAME model=pose sequence=131
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 133
+WE2_FRAME model=pose sequence=132
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 134
+WE2_FRAME model=pose sequence=133
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 135
+WE2_FRAME model=pose sequence=134
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 136
+WE2_FRAME model=pose sequence=135
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 137
+WE2_FRAME model=pose sequence=136
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 138
+WE2_FRAME model=pose sequence=137
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 139
+WE2_FRAME model=pose sequence=138
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 140
+WE2_FRAME model=pose sequence=139
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 141
+WE2_FRAME model=pose sequence=140
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2592
+WE2_END pre_us=26907 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 142
+WE2_FRAME model=pose sequence=141
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 143
+WE2_FRAME model=pose sequence=142
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 144
+WE2_FRAME model=pose sequence=143
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 145
+WE2_FRAME model=pose sequence=144
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26907 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 146
+WE2_FRAME model=pose sequence=145
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2592
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 147
+WE2_FRAME model=pose sequence=146
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 148
+WE2_FRAME model=pose sequence=147
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 149
+WE2_FRAME model=pose sequence=148
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 150
+WE2_FRAME model=pose sequence=149
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 151
+WE2_FRAME model=pose sequence=150
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 152
+WE2_FRAME model=pose sequence=151
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 153
+WE2_FRAME model=pose sequence=152
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 154
+WE2_FRAME model=pose sequence=153
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 155
+WE2_FRAME model=pose sequence=154
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 156
+WE2_FRAME model=pose sequence=155
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26910 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 157
+WE2_FRAME model=pose sequence=156
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 158
+WE2_FRAME model=pose sequence=157
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 159
+WE2_FRAME model=pose sequence=158
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 160
+WE2_FRAME model=pose sequence=159
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 161
+WE2_FRAME model=pose sequence=160
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 162
+WE2_FRAME model=pose sequence=161
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 163
+WE2_FRAME model=pose sequence=162
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 164
+WE2_FRAME model=pose sequence=163
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 165
+WE2_FRAME model=pose sequence=164
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 166
+WE2_FRAME model=pose sequence=165
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 167
+WE2_FRAME model=pose sequence=166
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 168
+WE2_FRAME model=pose sequence=167
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 169
+WE2_FRAME model=pose sequence=168
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 170
+WE2_FRAME model=pose sequence=169
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 171
+WE2_FRAME model=pose sequence=170
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 172
+WE2_FRAME model=pose sequence=171
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 173
+WE2_FRAME model=pose sequence=172
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 174
+WE2_FRAME model=pose sequence=173
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 175
+WE2_FRAME model=pose sequence=174
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 176
+WE2_FRAME model=pose sequence=175
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 177
+WE2_FRAME model=pose sequence=176
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 178
+WE2_FRAME model=pose sequence=177
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 179
+WE2_FRAME model=pose sequence=178
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 180
+WE2_FRAME model=pose sequence=179
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 181
+WE2_FRAME model=pose sequence=180
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127994 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 182
+WE2_FRAME model=pose sequence=181
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26910 invoke_us=127994 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 183
+WE2_FRAME model=pose sequence=182
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 184
+WE2_FRAME model=pose sequence=183
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 185
+WE2_FRAME model=pose sequence=184
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26910 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 186
+WE2_FRAME model=pose sequence=185
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 187
+WE2_FRAME model=pose sequence=186
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26910 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 188
+WE2_FRAME model=pose sequence=187
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 189
+WE2_FRAME model=pose sequence=188
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 190
+WE2_FRAME model=pose sequence=189
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 191
+WE2_FRAME model=pose sequence=190
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 192
+WE2_FRAME model=pose sequence=191
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 193
+WE2_FRAME model=pose sequence=192
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 194
+WE2_FRAME model=pose sequence=193
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 195
+WE2_FRAME model=pose sequence=194
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 196
+WE2_FRAME model=pose sequence=195
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 197
+WE2_FRAME model=pose sequence=196
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 198
+WE2_FRAME model=pose sequence=197
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 199
+WE2_FRAME model=pose sequence=198
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 200
+WE2_FRAME model=pose sequence=199
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 201
+WE2_FRAME model=pose sequence=200
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 202
+WE2_FRAME model=pose sequence=201
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 203
+WE2_FRAME model=pose sequence=202
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 204
+WE2_FRAME model=pose sequence=203
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 205
+WE2_FRAME model=pose sequence=204
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 206
+WE2_FRAME model=pose sequence=205
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 207
+WE2_FRAME model=pose sequence=206
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26910 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 208
+WE2_FRAME model=pose sequence=207
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 209
+WE2_FRAME model=pose sequence=208
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 210
+WE2_FRAME model=pose sequence=209
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 211
+WE2_FRAME model=pose sequence=210
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26910 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 212
+WE2_FRAME model=pose sequence=211
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 213
+WE2_FRAME model=pose sequence=212
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 214
+WE2_FRAME model=pose sequence=213
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 215
+WE2_FRAME model=pose sequence=214
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 216
+WE2_FRAME model=pose sequence=215
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 217
+WE2_FRAME model=pose sequence=216
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 218
+WE2_FRAME model=pose sequence=217
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 219
+WE2_FRAME model=pose sequence=218
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 220
+WE2_FRAME model=pose sequence=219
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 221
+WE2_FRAME model=pose sequence=220
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 222
+WE2_FRAME model=pose sequence=221
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 223
+WE2_FRAME model=pose sequence=222
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 224
+WE2_FRAME model=pose sequence=223
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 225
+WE2_FRAME model=pose sequence=224
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26910 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 226
+WE2_FRAME model=pose sequence=225
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 227
+WE2_FRAME model=pose sequence=226
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 228
+WE2_FRAME model=pose sequence=227
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 229
+WE2_FRAME model=pose sequence=228
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 230
+WE2_FRAME model=pose sequence=229
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26910 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 231
+WE2_FRAME model=pose sequence=230
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 232
+WE2_FRAME model=pose sequence=231
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 233
+WE2_FRAME model=pose sequence=232
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 234
+WE2_FRAME model=pose sequence=233
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 235
+WE2_FRAME model=pose sequence=234
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 236
+WE2_FRAME model=pose sequence=235
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 237
+WE2_FRAME model=pose sequence=236
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 238
+WE2_FRAME model=pose sequence=237
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 239
+WE2_FRAME model=pose sequence=238
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 240
+WE2_FRAME model=pose sequence=239
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 241
+WE2_FRAME model=pose sequence=240
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 242
+WE2_FRAME model=pose sequence=241
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 243
+WE2_FRAME model=pose sequence=242
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 244
+WE2_FRAME model=pose sequence=243
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 245
+WE2_FRAME model=pose sequence=244
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 246
+WE2_FRAME model=pose sequence=245
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 247
+WE2_FRAME model=pose sequence=246
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26909 invoke_us=127994 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 248
+WE2_FRAME model=pose sequence=247
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 249
+WE2_FRAME model=pose sequence=248
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127994 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 250
+WE2_FRAME model=pose sequence=249
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 251
+WE2_FRAME model=pose sequence=250
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26910 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 252
+WE2_FRAME model=pose sequence=251
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 253
+WE2_FRAME model=pose sequence=252
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 254
+WE2_FRAME model=pose sequence=253
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 255
+WE2_FRAME model=pose sequence=254
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 256
+WE2_FRAME model=pose sequence=255
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 257
+WE2_FRAME model=pose sequence=256
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 258
+WE2_FRAME model=pose sequence=257
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 259
+WE2_FRAME model=pose sequence=258
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 260
+WE2_FRAME model=pose sequence=259
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 261
+WE2_FRAME model=pose sequence=260
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26910 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 262
+WE2_FRAME model=pose sequence=261
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 263
+WE2_FRAME model=pose sequence=262
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 264
+WE2_FRAME model=pose sequence=263
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 265
+WE2_FRAME model=pose sequence=264
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26910 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 266
+WE2_FRAME model=pose sequence=265
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 267
+WE2_FRAME model=pose sequence=266
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 268
+WE2_FRAME model=pose sequence=267
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 269
+WE2_FRAME model=pose sequence=268
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 270
+WE2_FRAME model=pose sequence=269
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 271
+WE2_FRAME model=pose sequence=270
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 272
+WE2_FRAME model=pose sequence=271
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 273
+WE2_FRAME model=pose sequence=272
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 274
+WE2_FRAME model=pose sequence=273
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 275
+WE2_FRAME model=pose sequence=274
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 276
+WE2_FRAME model=pose sequence=275
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 277
+WE2_FRAME model=pose sequence=276
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 278
+WE2_FRAME model=pose sequence=277
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 279
+WE2_FRAME model=pose sequence=278
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127994 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 280
+WE2_FRAME model=pose sequence=279
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 281
+WE2_FRAME model=pose sequence=280
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 282
+WE2_FRAME model=pose sequence=281
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 283
+WE2_FRAME model=pose sequence=282
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 284
+WE2_FRAME model=pose sequence=283
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 285
+WE2_FRAME model=pose sequence=284
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 286
+WE2_FRAME model=pose sequence=285
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 287
+WE2_FRAME model=pose sequence=286
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 288
+WE2_FRAME model=pose sequence=287
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 289
+WE2_FRAME model=pose sequence=288
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 290
+WE2_FRAME model=pose sequence=289
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 291
+WE2_FRAME model=pose sequence=290
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 292
+WE2_FRAME model=pose sequence=291
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 293
+WE2_FRAME model=pose sequence=292
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 294
+WE2_FRAME model=pose sequence=293
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 295
+WE2_FRAME model=pose sequence=294
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 296
+WE2_FRAME model=pose sequence=295
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 297
+WE2_FRAME model=pose sequence=296
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 298
+WE2_FRAME model=pose sequence=297
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127994 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 299
+WE2_FRAME model=pose sequence=298
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 300
+WE2_FRAME model=pose sequence=299
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 301
+WE2_FRAME model=pose sequence=300
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26910 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 302
+WE2_FRAME model=pose sequence=301
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 303
+WE2_FRAME model=pose sequence=302
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 304
+WE2_FRAME model=pose sequence=303
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 305
+WE2_FRAME model=pose sequence=304
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26910 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 306
+WE2_FRAME model=pose sequence=305
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 307
+WE2_FRAME model=pose sequence=306
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 308
+WE2_FRAME model=pose sequence=307
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 309
+WE2_FRAME model=pose sequence=308
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 310
+WE2_FRAME model=pose sequence=309
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 311
+WE2_FRAME model=pose sequence=310
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 312
+WE2_FRAME model=pose sequence=311
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 313
+WE2_FRAME model=pose sequence=312
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 314
+WE2_FRAME model=pose sequence=313
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 315
+WE2_FRAME model=pose sequence=314
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 316
+WE2_FRAME model=pose sequence=315
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 317
+WE2_FRAME model=pose sequence=316
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 318
+WE2_FRAME model=pose sequence=317
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 319
+WE2_FRAME model=pose sequence=318
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 320
+WE2_FRAME model=pose sequence=319
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 321
+WE2_FRAME model=pose sequence=320
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 322
+WE2_FRAME model=pose sequence=321
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 323
+WE2_FRAME model=pose sequence=322
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26910 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 324
+WE2_FRAME model=pose sequence=323
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 325
+WE2_FRAME model=pose sequence=324
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 326
+WE2_FRAME model=pose sequence=325
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 327
+WE2_FRAME model=pose sequence=326
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 328
+WE2_FRAME model=pose sequence=327
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 329
+WE2_FRAME model=pose sequence=328
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 330
+WE2_FRAME model=pose sequence=329
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 331
+WE2_FRAME model=pose sequence=330
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26910 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 332
+WE2_FRAME model=pose sequence=331
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 333
+WE2_FRAME model=pose sequence=332
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 334
+WE2_FRAME model=pose sequence=333
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 335
+WE2_FRAME model=pose sequence=334
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 336
+WE2_FRAME model=pose sequence=335
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 337
+WE2_FRAME model=pose sequence=336
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 338
+WE2_FRAME model=pose sequence=337
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 339
+WE2_FRAME model=pose sequence=338
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 340
+WE2_FRAME model=pose sequence=339
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26910 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 341
+WE2_FRAME model=pose sequence=340
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 342
+WE2_FRAME model=pose sequence=341
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 343
+WE2_FRAME model=pose sequence=342
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 344
+WE2_FRAME model=pose sequence=343
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 345
+WE2_FRAME model=pose sequence=344
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 346
+WE2_FRAME model=pose sequence=345
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 347
+WE2_FRAME model=pose sequence=346
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 348
+WE2_FRAME model=pose sequence=347
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 349
+WE2_FRAME model=pose sequence=348
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 350
+WE2_FRAME model=pose sequence=349
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 351
+WE2_FRAME model=pose sequence=350
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 352
+WE2_FRAME model=pose sequence=351
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 353
+WE2_FRAME model=pose sequence=352
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 354
+WE2_FRAME model=pose sequence=353
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 355
+WE2_FRAME model=pose sequence=354
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 356
+WE2_FRAME model=pose sequence=355
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 357
+WE2_FRAME model=pose sequence=356
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 358
+WE2_FRAME model=pose sequence=357
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 359
+WE2_FRAME model=pose sequence=358
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 360
+WE2_FRAME model=pose sequence=359
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 361
+WE2_FRAME model=pose sequence=360
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 362
+WE2_FRAME model=pose sequence=361
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 363
+WE2_FRAME model=pose sequence=362
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26910 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 364
+WE2_FRAME model=pose sequence=363
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 365
+WE2_FRAME model=pose sequence=364
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 366
+WE2_FRAME model=pose sequence=365
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 367
+WE2_FRAME model=pose sequence=366
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 368
+WE2_FRAME model=pose sequence=367
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 369
+WE2_FRAME model=pose sequence=368
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 370
+WE2_FRAME model=pose sequence=369
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 371
+WE2_FRAME model=pose sequence=370
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 372
+WE2_FRAME model=pose sequence=371
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 373
+WE2_FRAME model=pose sequence=372
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 374
+WE2_FRAME model=pose sequence=373
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127994 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 375
+WE2_FRAME model=pose sequence=374
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26910 invoke_us=127994 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 376
+WE2_FRAME model=pose sequence=375
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 377
+WE2_FRAME model=pose sequence=376
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 378
+WE2_FRAME model=pose sequence=377
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 379
+WE2_FRAME model=pose sequence=378
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 380
+WE2_FRAME model=pose sequence=379
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 381
+WE2_FRAME model=pose sequence=380
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 382
+WE2_FRAME model=pose sequence=381
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 383
+WE2_FRAME model=pose sequence=382
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 384
+WE2_FRAME model=pose sequence=383
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 385
+WE2_FRAME model=pose sequence=384
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 386
+WE2_FRAME model=pose sequence=385
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 387
+WE2_FRAME model=pose sequence=386
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 388
+WE2_FRAME model=pose sequence=387
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 389
+WE2_FRAME model=pose sequence=388
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 390
+WE2_FRAME model=pose sequence=389
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 391
+WE2_FRAME model=pose sequence=390
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 392
+WE2_FRAME model=pose sequence=391
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 393
+WE2_FRAME model=pose sequence=392
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 394
+WE2_FRAME model=pose sequence=393
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26910 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 395
+WE2_FRAME model=pose sequence=394
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 396
+WE2_FRAME model=pose sequence=395
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 397
+WE2_FRAME model=pose sequence=396
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 398
+WE2_FRAME model=pose sequence=397
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 399
+WE2_FRAME model=pose sequence=398
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 400
+WE2_FRAME model=pose sequence=399
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 401
+WE2_FRAME model=pose sequence=400
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 402
+WE2_FRAME model=pose sequence=401
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 403
+WE2_FRAME model=pose sequence=402
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 404
+WE2_FRAME model=pose sequence=403
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 405
+WE2_FRAME model=pose sequence=404
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 406
+WE2_FRAME model=pose sequence=405
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 407
+WE2_FRAME model=pose sequence=406
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 408
+WE2_FRAME model=pose sequence=407
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26910 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 409
+WE2_FRAME model=pose sequence=408
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26910 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 410
+WE2_FRAME model=pose sequence=409
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 411
+WE2_FRAME model=pose sequence=410
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2560
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 412
+WE2_FRAME model=pose sequence=411
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 413
+WE2_FRAME model=pose sequence=412
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26907 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 414
+WE2_FRAME model=pose sequence=413
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 415
+WE2_FRAME model=pose sequence=414
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 416
+WE2_FRAME model=pose sequence=415
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 417
+WE2_FRAME model=pose sequence=416
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 418
+WE2_FRAME model=pose sequence=417
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 419
+WE2_FRAME model=pose sequence=418
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26909 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 420
+WE2_FRAME model=pose sequence=419
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 421
+WE2_FRAME model=pose sequence=420
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 422
+WE2_FRAME model=pose sequence=421
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 423
+WE2_FRAME model=pose sequence=422
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 424
+WE2_FRAME model=pose sequence=423
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 425
+WE2_FRAME model=pose sequence=424
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 426
+WE2_FRAME model=pose sequence=425
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 427
+WE2_FRAME model=pose sequence=426
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2560
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 428
+WE2_FRAME model=pose sequence=427
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2560
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 429
+WE2_FRAME model=pose sequence=428
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2560
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 430
+WE2_FRAME model=pose sequence=429
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2560
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 431
+WE2_FRAME model=pose sequence=430
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2560
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 432
+WE2_FRAME model=pose sequence=431
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2560
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 433
+WE2_FRAME model=pose sequence=432
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2560
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 434
+WE2_FRAME model=pose sequence=433
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 435
+WE2_FRAME model=pose sequence=434
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 436
+WE2_FRAME model=pose sequence=435
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 437
+WE2_FRAME model=pose sequence=436
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 438
+WE2_FRAME model=pose sequence=437
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 439
+WE2_FRAME model=pose sequence=438
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 440
+WE2_FRAME model=pose sequence=439
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 441
+WE2_FRAME model=pose sequence=440
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 442
+WE2_FRAME model=pose sequence=441
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 443
+WE2_FRAME model=pose sequence=442
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 444
+WE2_FRAME model=pose sequence=443
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 445
+WE2_FRAME model=pose sequence=444
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 446
+WE2_FRAME model=pose sequence=445
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 447
+WE2_FRAME model=pose sequence=446
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 448
+WE2_FRAME model=pose sequence=447
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 449
+WE2_FRAME model=pose sequence=448
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 450
+WE2_FRAME model=pose sequence=449
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 451
+WE2_FRAME model=pose sequence=450
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 452
+WE2_FRAME model=pose sequence=451
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 453
+WE2_FRAME model=pose sequence=452
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 454
+WE2_FRAME model=pose sequence=453
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 455
+WE2_FRAME model=pose sequence=454
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 456
+WE2_FRAME model=pose sequence=455
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 457
+WE2_FRAME model=pose sequence=456
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 458
+WE2_FRAME model=pose sequence=457
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 459
+WE2_FRAME model=pose sequence=458
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 460
+WE2_FRAME model=pose sequence=459
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 461
+WE2_FRAME model=pose sequence=460
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 462
+WE2_FRAME model=pose sequence=461
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 463
+WE2_FRAME model=pose sequence=462
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26910 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 464
+WE2_FRAME model=pose sequence=463
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 465
+WE2_FRAME model=pose sequence=464
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 466
+WE2_FRAME model=pose sequence=465
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 467
+WE2_FRAME model=pose sequence=466
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 468
+WE2_FRAME model=pose sequence=467
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127994 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 469
+WE2_FRAME model=pose sequence=468
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26910 invoke_us=127994 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 470
+WE2_FRAME model=pose sequence=469
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 471
+WE2_FRAME model=pose sequence=470
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 472
+WE2_FRAME model=pose sequence=471
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 473
+WE2_FRAME model=pose sequence=472
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 474
+WE2_FRAME model=pose sequence=473
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 475
+WE2_FRAME model=pose sequence=474
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 476
+WE2_FRAME model=pose sequence=475
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 477
+WE2_FRAME model=pose sequence=476
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 478
+WE2_FRAME model=pose sequence=477
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 479
+WE2_FRAME model=pose sequence=478
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 480
+WE2_FRAME model=pose sequence=479
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 481
+WE2_FRAME model=pose sequence=480
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 482
+WE2_FRAME model=pose sequence=481
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 483
+WE2_FRAME model=pose sequence=482
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26910 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 484
+WE2_FRAME model=pose sequence=483
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 485
+WE2_FRAME model=pose sequence=484
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 486
+WE2_FRAME model=pose sequence=485
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 487
+WE2_FRAME model=pose sequence=486
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 488
+WE2_FRAME model=pose sequence=487
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 489
+WE2_FRAME model=pose sequence=488
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 490
+WE2_FRAME model=pose sequence=489
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 491
+WE2_FRAME model=pose sequence=490
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 492
+WE2_FRAME model=pose sequence=491
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 493
+WE2_FRAME model=pose sequence=492
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127994 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 494
+WE2_FRAME model=pose sequence=493
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 495
+WE2_FRAME model=pose sequence=494
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 496
+WE2_FRAME model=pose sequence=495
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 497
+WE2_FRAME model=pose sequence=496
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 498
+WE2_FRAME model=pose sequence=497
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 499
+WE2_FRAME model=pose sequence=498
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 500
+WE2_FRAME model=pose sequence=499
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 501
+WE2_FRAME model=pose sequence=500
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 502
+WE2_FRAME model=pose sequence=501
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 503
+WE2_FRAME model=pose sequence=502
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 504
+WE2_FRAME model=pose sequence=503
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26906 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 505
+WE2_FRAME model=pose sequence=504
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 506
+WE2_FRAME model=pose sequence=505
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 507
+WE2_FRAME model=pose sequence=506
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 508
+WE2_FRAME model=pose sequence=507
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26910 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 509
+WE2_FRAME model=pose sequence=508
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 510
+WE2_FRAME model=pose sequence=509
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 511
+WE2_FRAME model=pose sequence=510
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 512
+WE2_FRAME model=pose sequence=511
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26907 invoke_us=127994 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 513
+WE2_FRAME model=pose sequence=512
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 514
+WE2_FRAME model=pose sequence=513
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 515
+WE2_FRAME model=pose sequence=514
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 516
+WE2_FRAME model=pose sequence=515
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 517
+WE2_FRAME model=pose sequence=516
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 518
+WE2_FRAME model=pose sequence=517
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 519
+WE2_FRAME model=pose sequence=518
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 520
+WE2_FRAME model=pose sequence=519
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 521
+WE2_FRAME model=pose sequence=520
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 522
+WE2_FRAME model=pose sequence=521
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 523
+WE2_FRAME model=pose sequence=522
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 524
+WE2_FRAME model=pose sequence=523
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 525
+WE2_FRAME model=pose sequence=524
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 526
+WE2_FRAME model=pose sequence=525
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 527
+WE2_FRAME model=pose sequence=526
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26910 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 528
+WE2_FRAME model=pose sequence=527
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 529
+WE2_FRAME model=pose sequence=528
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2560
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 530
+WE2_FRAME model=pose sequence=529
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 531
+WE2_FRAME model=pose sequence=530
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2560
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 532
+WE2_FRAME model=pose sequence=531
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 533
+WE2_FRAME model=pose sequence=532
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 534
+WE2_FRAME model=pose sequence=533
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 535
+WE2_FRAME model=pose sequence=534
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 536
+WE2_FRAME model=pose sequence=535
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 537
+WE2_FRAME model=pose sequence=536
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 538
+WE2_FRAME model=pose sequence=537
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 539
+WE2_FRAME model=pose sequence=538
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 540
+WE2_FRAME model=pose sequence=539
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 541
+WE2_FRAME model=pose sequence=540
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2560
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 542
+WE2_FRAME model=pose sequence=541
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 543
+WE2_FRAME model=pose sequence=542
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 544
+WE2_FRAME model=pose sequence=543
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 545
+WE2_FRAME model=pose sequence=544
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 546
+WE2_FRAME model=pose sequence=545
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 547
+WE2_FRAME model=pose sequence=546
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 548
+WE2_FRAME model=pose sequence=547
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 549
+WE2_FRAME model=pose sequence=548
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 550
+WE2_FRAME model=pose sequence=549
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 551
+WE2_FRAME model=pose sequence=550
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26907 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 552
+WE2_FRAME model=pose sequence=551
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26910 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 553
+WE2_FRAME model=pose sequence=552
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26910 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 554
+WE2_FRAME model=pose sequence=553
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 555
+WE2_FRAME model=pose sequence=554
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 556
+WE2_FRAME model=pose sequence=555
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 557
+WE2_FRAME model=pose sequence=556
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2560
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 558
+WE2_FRAME model=pose sequence=557
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 559
+WE2_FRAME model=pose sequence=558
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 560
+WE2_FRAME model=pose sequence=559
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 561
+WE2_FRAME model=pose sequence=560
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 562
+WE2_FRAME model=pose sequence=561
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 563
+WE2_FRAME model=pose sequence=562
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 564
+WE2_FRAME model=pose sequence=563
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 565
+WE2_FRAME model=pose sequence=564
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2560
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 566
+WE2_FRAME model=pose sequence=565
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26909 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 567
+WE2_FRAME model=pose sequence=566
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 568
+WE2_FRAME model=pose sequence=567
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 569
+WE2_FRAME model=pose sequence=568
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 570
+WE2_FRAME model=pose sequence=569
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 571
+WE2_FRAME model=pose sequence=570
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26910 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 572
+WE2_FRAME model=pose sequence=571
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 573
+WE2_FRAME model=pose sequence=572
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 574
+WE2_FRAME model=pose sequence=573
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 575
+WE2_FRAME model=pose sequence=574
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 576
+WE2_FRAME model=pose sequence=575
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2560
+WE2_END pre_us=26910 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 577
+WE2_FRAME model=pose sequence=576
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 578
+WE2_FRAME model=pose sequence=577
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 579
+WE2_FRAME model=pose sequence=578
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 580
+WE2_FRAME model=pose sequence=579
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 581
+WE2_FRAME model=pose sequence=580
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 582
+WE2_FRAME model=pose sequence=581
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2560
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 583
+WE2_FRAME model=pose sequence=582
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 584
+WE2_FRAME model=pose sequence=583
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 585
+WE2_FRAME model=pose sequence=584
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 586
+WE2_FRAME model=pose sequence=585
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 587
+WE2_FRAME model=pose sequence=586
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26910 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 588
+WE2_FRAME model=pose sequence=587
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26909 invoke_us=127994 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 589
+WE2_FRAME model=pose sequence=588
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 590
+WE2_FRAME model=pose sequence=589
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2560
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 591
+WE2_FRAME model=pose sequence=590
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 592
+WE2_FRAME model=pose sequence=591
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 593
+WE2_FRAME model=pose sequence=592
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 594
+WE2_FRAME model=pose sequence=593
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 595
+WE2_FRAME model=pose sequence=594
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 596
+WE2_FRAME model=pose sequence=595
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 597
+WE2_FRAME model=pose sequence=596
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26910 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 598
+WE2_FRAME model=pose sequence=597
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 599
+WE2_FRAME model=pose sequence=598
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 600
+WE2_FRAME model=pose sequence=599
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 601
+WE2_FRAME model=pose sequence=600
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 602
+WE2_FRAME model=pose sequence=601
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2592
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 603
+WE2_FRAME model=pose sequence=602
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 604
+WE2_FRAME model=pose sequence=603
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 605
+WE2_FRAME model=pose sequence=604
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 606
+WE2_FRAME model=pose sequence=605
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2592
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 607
+WE2_FRAME model=pose sequence=606
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 608
+WE2_FRAME model=pose sequence=607
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2592
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 609
+WE2_FRAME model=pose sequence=608
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2592
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 610
+WE2_FRAME model=pose sequence=609
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 611
+WE2_FRAME model=pose sequence=610
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 612
+WE2_FRAME model=pose sequence=611
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 613
+WE2_FRAME model=pose sequence=612
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2592
+WE2_END pre_us=26908 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 614
+WE2_FRAME model=pose sequence=613
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 615
+WE2_FRAME model=pose sequence=614
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26910 invoke_us=127994 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 616
+WE2_FRAME model=pose sequence=615
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2592
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 617
+WE2_FRAME model=pose sequence=616
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 618
+WE2_FRAME model=pose sequence=617
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 619
+WE2_FRAME model=pose sequence=618
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 620
+WE2_FRAME model=pose sequence=619
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 621
+WE2_FRAME model=pose sequence=620
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 622
+WE2_FRAME model=pose sequence=621
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 623
+WE2_FRAME model=pose sequence=622
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 624
+WE2_FRAME model=pose sequence=623
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 625
+WE2_FRAME model=pose sequence=624
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 626
+WE2_FRAME model=pose sequence=625
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 627
+WE2_FRAME model=pose sequence=626
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2592
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 628
+WE2_FRAME model=pose sequence=627
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 629
+WE2_FRAME model=pose sequence=628
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 630
+WE2_FRAME model=pose sequence=629
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 631
+WE2_FRAME model=pose sequence=630
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 632
+WE2_FRAME model=pose sequence=631
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 633
+WE2_FRAME model=pose sequence=632
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 634
+WE2_FRAME model=pose sequence=633
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 635
+WE2_FRAME model=pose sequence=634
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 636
+WE2_FRAME model=pose sequence=635
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 637
+WE2_FRAME model=pose sequence=636
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 638
+WE2_FRAME model=pose sequence=637
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 639
+WE2_FRAME model=pose sequence=638
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 640
+WE2_FRAME model=pose sequence=639
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 641
+WE2_FRAME model=pose sequence=640
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 642
+WE2_FRAME model=pose sequence=641
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26907 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 643
+WE2_FRAME model=pose sequence=642
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 644
+WE2_FRAME model=pose sequence=643
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 645
+WE2_FRAME model=pose sequence=644
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 646
+WE2_FRAME model=pose sequence=645
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 647
+WE2_FRAME model=pose sequence=646
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 648
+WE2_FRAME model=pose sequence=647
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2568
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 649
+WE2_FRAME model=pose sequence=648
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2572
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 650
+WE2_FRAME model=pose sequence=649
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 651
+WE2_FRAME model=pose sequence=650
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 652
+WE2_FRAME model=pose sequence=651
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 653
+WE2_FRAME model=pose sequence=652
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 654
+WE2_FRAME model=pose sequence=653
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2576
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 655
+WE2_FRAME model=pose sequence=654
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 656
+WE2_FRAME model=pose sequence=655
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26907 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 657
+WE2_FRAME model=pose sequence=656
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2584
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 658
+WE2_FRAME model=pose sequence=657
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26909 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 659
+WE2_FRAME model=pose sequence=658
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26908 invoke_us=127993 post_us=599
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 660
+WE2_FRAME model=pose sequence=659
+HAND_POSE_COMPLETE points=0
+WE2_JPEG encoded_bytes=2588
+WE2_END pre_us=26909 invoke_us=127993 post_us=598
+SENSORDPLIB_STATUS_XDMA_FRAME_READY 661

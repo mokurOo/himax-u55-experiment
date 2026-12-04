@@ -1,0 +1,21 @@
+{
+  "fixture": "testing_routine.wav",
+  "window_samples": 47712,
+  "alif_host_vs_python_ifm": {
+    "max_abs_int8_diff": 1,
+    "mean_abs_int8_diff": 0.0004331254331254331,
+    "different_values": 5,
+    "values": 11544,
+    "raw_outputs_identical": false
+  },
+  "alif_ifm_cpu_vs_python_ifm_fvp": {
+    "max_abs_int8_diff": 5,
+    "mean_abs_int8_diff": 0.9016775396085741,
+    "different_values": 2801,
+    "values": 4292,
+    "raw_outputs_identical": false
+  },
+  "alif_ifm_cpu_decode": "nisucs  paurte o chausteng thea nusic",
+  "python_ifm_fvp_decode": "nisus  maudte o cheusteng  the us ic",
+  "decoded_strings_identical": false
+}

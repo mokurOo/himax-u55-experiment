@@ -1,0 +1,43 @@
+{
+  "raw_outputs_identical": true,
+  "max_abs_error": 0.0,
+  "mean_abs_error": 0.0,
+  "outputs": [
+    {
+      "index": 0,
+      "elements": 48128,
+      "max_abs_error": 0.0,
+      "mean_abs_error": 0.0
+    },
+    {
+      "index": 1,
+      "elements": 12032,
+      "max_abs_error": 0.0,
+      "mean_abs_error": 0.0
+    },
+    {
+      "index": 2,
+      "elements": 3008,
+      "max_abs_error": 0.0,
+      "mean_abs_error": 0.0
+    },
+    {
+      "index": 3,
+      "elements": 1344,
+      "max_abs_error": 0.0,
+      "mean_abs_error": 0.0
+    }
+  ],
+  "detections_after_rotated_nms": [
+    {
+      "class_id": 0,
+      "label": "BARCODE",
+      "score": 0.7620406150817871,
+      "cx": 139.66352308023102,
+      "cy": 137.04840909229918,
+      "width": 43.09918975830078,
+      "height": 22.273099899291992,
+      "angle_degrees": 90.49813985824585
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+PS C:\Users\MC\Downloads\12021702\grove-v2-qrcode-pruned> .\.venv\Scripts\python.exe -m serial.tools.miniterm --raw COM9 921600
+--- Miniterm on COM9  921600,8,N,1 ---
+--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H ---
+1st BL Modem Build DATE=Nov 30 2023, 0x0002000b
+Please input any key to enter X-Modem mode in 100 ms
+waiting input key...
+slot flash_offset 0x00100000
+New MemDesp himax_sec_SB_image_process PASS
+set_memory_s_ns
+bl_status = 0x800000, HX_DSP_FLAG 1
+bl_status = 0x800000
+jump_addr=0x10000000
+Compiler Version: ARM GNU, 13.3.1 20240614
+wakeup_event=0x0,WakeupEvt1=0x0, freq=400000000
+ori_clk src info, 0x56100030=4077
+ori_clk src info, 0x56100034=0
+ori_clk src info, 0x56100038=c1a4
+clk src info, 0x56100030=4037
+clk src info, 0x56100034=0
+clk src info, 0x56100038=c1b8
+__GNUC
+__mm_start_addr__ address: 34026800
+QRCODE_READY model=0x3a3bb000 arena_used=185712
+WE2_CLOCK cpu_hz=400000000 npu_hz=400000000 qspi_hz=200000000 qspi_sck_hz=0 mode=0
+QRCODE_TOP class_id=0 score_milli=654 cx_milli=106556 cy_milli=89360 w_milli=26303 h_milli=16273 angle_millideg=93024
+QRCODE_COMPLETE top_candidate=1
+WE2_SINGLE pass=0 pre_us=49 invoke_us=13751 cpu_pre_us=150 npu_us=13599 cpu_post_us=1 post_us=2258 npu_calls=1
+WE2_PMU group=0 samples=1 ccntr_mean=5439731 c0_mean=5439312 c1_mean=420 c2_mean=2797036 c3_mean=2305571
+WE2_COLD invoke_us=13751 cpu_pre_us=150 npu_us=13599 cpu_post_us=1
+WE2_SINGLE pass=1 pre_us=47 invoke_us=13753 cpu_pre_us=152 npu_us=13599 cpu_post_us=1 post_us=588 npu_calls=1
+WE2_PMU group=1 samples=1 ccntr_mean=5439733 c0_mean=1498913 c1_mean=100699 c2_mean=283869 c3_mean=1895789
+WE2_SINGLE pass=2 pre_us=47 invoke_us=13753 cpu_pre_us=152 npu_us=13599 cpu_post_us=1 post_us=588 npu_calls=1
+WE2_PMU group=2 samples=1 ccntr_mean=5439733 c0_mean=508380 c1_mean=188134 c2_mean=609708 c3_mean=47279
+WE2_SINGLE pass=3 pre_us=47 invoke_us=13753 cpu_pre_us=152 npu_us=13599 cpu_post_us=1 post_us=588 npu_calls=1
+WE2_PMU group=3 samples=1 ccntr_mean=5439731 c0_mean=47465 c1_mean=3263199 c2_mean=0 c3_mean=0
+
+_[TEST COMPLETE]_________________________________________________
+
+
+
+--- exit ---

@@ -1,0 +1,42 @@
+{
+  "elf_bytes": 7663992,
+  "image_bytes": 573440,
+  "image_sha256": "146bc9faf4414e0655dbe8beffbcfbbd7ac47d8a3f435289ac82c84eeb5b96a4",
+  "strong_symbols": {
+    "ethosu_inference_begin": {
+      "type": "T",
+      "address": "0x10008abc",
+      "bytes": 104
+    },
+    "ethosu_inference_end": {
+      "type": "T",
+      "address": "0x10008b24",
+      "bytes": 140
+    }
+  },
+  "itcm": {
+    "bytes": 122452,
+    "budget_bytes": 262144,
+    "unallocated_bytes": 139692
+  },
+  "dtcm": {
+    "bytes": 214124,
+    "budget_bytes": 262144,
+    "unallocated_bytes": 48020
+  },
+  "sram": {
+    "bytes": 981792,
+    "budget_bytes": 1970176,
+    "unallocated_bytes": 988384
+  },
+  "arena": {
+    "address": "0x34046b20",
+    "bytes": 819200,
+    "alignment": 32
+  },
+  "pcm": {
+    "address": "0x3401f000",
+    "bytes": 100160,
+    "alignment": 32
+  }
+}

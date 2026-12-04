@@ -5,3 +5,12 @@ patches/** -whitespace
 *.cmake whitespace=cr-at-eol
 
 configs/** -whitespace
+
+evidence/** -whitespace
+baselines/** -whitespace
+*.png binary
+*.tflite binary
+*.bin binary
+
+# Matplotlib SVG path serialization is generated data.
+*.svg -whitespace

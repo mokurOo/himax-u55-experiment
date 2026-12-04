@@ -1,0 +1,7 @@
+{
+  "arena_used_bytes": 750004,
+  "arena_bytes": 819200,
+  "arena_headroom_bytes": 69196,
+  "sdk_tflm_archive_sha256": "0f33c9b2f49d58ba59c74d2e118bb92664838589ce5d394d9db7b7247badfcab",
+  "platform": "Cortex-M55 Corstone-300 FVP"
+}

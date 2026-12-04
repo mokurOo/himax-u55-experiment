@@ -1,0 +1,71 @@
+INFO - WARN - MPS3_SCC->CFG_ACLK reads 0. Assuming default clock of 32000000
+Processor internal clock: 32000000Hz
+INFO - V2M-MPS3 revision A
+INFO - Application Note AN228, Revision C
+INFO - MPS3 build 3
+INFO - MPS3 core clock has been set to: 32000000Hz
+INFO - CPU ID: 0x411fd220
+INFO - CPU: Cortex-M55 r1p0
+INFO - Ethos-U device initialised
+INFO - Ethos-U version info:
+INFO - 	Arch:       v1.1.0
+INFO - 	Driver:     v0.16.0
+INFO - 	MACs/cc:    64
+INFO - 	Cmd stream: v0
+INFO - Target system design: Arm Corstone-300 - AN552
+INFO - Arm Corstone-300 - AN552 platform initialised
+INFO - ARM ML Embedded Evaluation Kit
+INFO - Version 22.2.0 Build date: Nov 20 2026 @ 11:42:57
+INFO - Copyright (C) ARM Ltd 2021-2022. All rights reserved.
+INFO - Model pointer: 0x90000000
+INFO - Creating allocator using tensor arena in SRAM
+INFO - Allocating tensors
+INFO - Model INPUT tensors: 
+INFO - 	tensor type is FLOAT32
+INFO - 	tensor occupies 602112 bytes with dimensions
+INFO - 		0:   1
+INFO - 		1:   3
+INFO - 		2: 224
+INFO - 		3: 224
+INFO - Model OUTPUT tensors: 
+INFO - 	tensor type is FLOAT32
+INFO - 	tensor occupies 16464 bytes with dimensions
+INFO - 		0:   1
+INFO - 		1:   4
+INFO - 		2: 1029
+INFO - 	tensor type is FLOAT32
+INFO - 	tensor occupies 4116 bytes with dimensions
+INFO - 		0:   1
+INFO - 		1:   1
+INFO - 		2: 1029
+INFO - 	tensor type is FLOAT32
+INFO - 	tensor occupies 172872 bytes with dimensions
+INFO - 		0:   1
+INFO - 		1:  42
+INFO - 		2: 1029
+INFO - 	tensor type is FLOAT32
+INFO - 	tensor occupies 86436 bytes with dimensions
+INFO - 		0:   1
+INFO - 		1:  21
+INFO - 		2: 1029
+INFO - Activation buffer (a.k.a tensor arena) size used: 1137040
+INFO - Number of operators: 6
+INFO - 	Operator 0: QUANTIZE
+INFO - 	Operator 1: ethos-u
+INFO - 	Operator 2: DEQUANTIZE
+INFO - 	Operator 3: DEQUANTIZE
+INFO - 	Operator 4: DEQUANTIZE
+INFO - 	Operator 5: DEQUANTIZE
+INFO - 1 input tensor/s populated with 602112 bytes with data read from 0x92000000
+INFO - HAND_POSE_INVOKE_BEGIN
+INFO - Final results:
+INFO - Total number of inferences: 1
+INFO - Profile for Inference:
+INFO - NPU AXI0_RD_DATA_BEAT_RECEIVED beats: 3635141
+INFO - NPU AXI0_WR_DATA_BEAT_WRITTEN beats: 1805889
+INFO - NPU AXI1_RD_DATA_BEAT_RECEIVED beats: 422928
+INFO - NPU ACTIVE cycles: 22296845
+INFO - NPU IDLE cycles: 221
+INFO - NPU TOTAL cycles: 22297066
+INFO - 4 output tensor/s worth 279888 bytes copied to 0x93000000
+INFO - Inference completed.

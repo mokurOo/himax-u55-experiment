@@ -1,0 +1,20 @@
+{
+  "max_abs_int8_diff": 0,
+  "mean_abs_int8_diff": 0.0,
+  "different_values": 0,
+  "values": 4292,
+  "raw_outputs_identical": true,
+  "npu_active_cycles": 56039790,
+  "input_shape": [
+    1,
+    296,
+    39
+  ],
+  "output_shape": [
+    1,
+    1,
+    148,
+    29
+  ],
+  "mlek_arena_used_bytes": 750020
+}
