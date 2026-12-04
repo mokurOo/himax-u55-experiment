@@ -1,8 +1,8 @@
 {
   "tiny-wav2letter": {
     "archive": "artifacts/tiny-wav2letter/grove-v2-tiny-wav2letter.zip",
-    "bytes": 2981479,
-    "sha256": "a7cacae82815503973d1136896a6d0321821dddbd35d74857f4d94e7a0894edf",
+    "bytes": 2983131,
+    "sha256": "e6d8af1c69572cfa4eadca1796133382207171f60d4f384010718caa0a74658e",
     "zip_testzip_is_none": true,
     "sha256sum_check": [
       "README.md: OK",
@@ -15,7 +15,7 @@
       "requirements.txt: OK",
       "xmodem_send.py: OK"
     ],
-    "flash_syntax": "PowerShell 5.1.26100.9818 AST parser",
+    "flash_syntax": "strict flasher command and source check",
     "mock_fixed": {
       "pass": 0,
       "rms": 250,
@@ -47,8 +47,8 @@
   },
   "wav2letter-pruned": {
     "archive": "artifacts/wav2letter-pruned/grove-v2-wav2letter-pruned.zip",
-    "bytes": 14366149,
-    "sha256": "a6a331dc8e9b0613db8da3cfb3a67a6fe9cddc78d1b572351475e9154de74861",
+    "bytes": 14367471,
+    "sha256": "48abdaee6ecc58bb9280af7480ab0183179820baf966513ca4a61cb69c93d1f9",
     "zip_testzip_is_none": true,
     "sha256sum_check": [
       "README.md: OK",
@@ -61,7 +61,7 @@
       "requirements.txt: OK",
       "xmodem_send.py: OK"
     ],
-    "flash_syntax": "PowerShell 5.1.26100.9818 AST parser",
+    "flash_syntax": "strict flasher command and source check",
     "mock_fixed": {
       "pass": 0,
       "rms": 250,
